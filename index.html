@@ -3,416 +3,711 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>لوحة متابعة التاسكات — Go2Field</title>
+  <title>لوحة متابعة المهام — Go2Field</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-base: #090d16;
-      --bg-surface: #0f1624;
-      --bg-card: #151f32;
-      --bg-card-hover: #1b2840;
-      --border: rgba(148, 163, 184, 0.12);
-      --border-strong: rgba(148, 163, 184, 0.24);
-      --text-main: #f1f5f9;
-      --text-sub: #94a3b8;
-      --text-dim: #64748b;
+      --bg-page: #eef3fb;
+      --bg-sidebar: linear-gradient(180deg, #0b2545 0%, #0d3b66 55%, #124e87 100%);
+      --bg-panel: #ffffff;
+      --bg-soft: #f6f9fd;
+      --border: #e2e8f0;
+      --text-main: #0f172a;
+      --text-sub: #475569;
+      --text-muted: #94a3b8;
 
-      --c-new: #3b82f6;
+      --c-new: #2563eb;
       --c-assigned: #eab308;
-      --c-accepted: #22c55e;
+      --c-accepted: #16a34a;
       --c-processing: #f97316;
-      --c-done: #10b981;
+      --c-done: #059669;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Cairo', 'Inter', system-ui, sans-serif;
-      background:
-        radial-gradient(circle at 12% 0%, rgba(59, 130, 246, 0.11), transparent 35%),
-        radial-gradient(circle at 88% 0%, rgba(249, 115, 22, 0.09), transparent 35%),
-        var(--bg-base);
+      background: var(--bg-page);
       color: var(--text-main);
       min-height: 100vh;
+      display: grid;
+      grid-template-columns: 230px 1fr;
     }
 
-    .header {
+    /* Sidebar */
+    .sidebar {
+      background: var(--bg-sidebar);
+      color: #fff;
+      padding: 20px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: rgba(9, 13, 22, 0.86);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 20px;
+      height: 100vh;
+      box-shadow: 4px 0 24px rgba(11, 37, 69, 0.14);
     }
 
-    .header-inner {
-      max-width: 1800px;
-      margin: 0 auto;
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 4px 8px 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .logo-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #38bdf8, #2563eb);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    }
+
+    .brand-text h2 {
+      font-family: 'Inter', 'Cairo', sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      font-size: 0.72rem;
+      color: #bae6fd;
+    }
+
+    .nav-list {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .nav-btn {
+      width: 100%;
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 10px 12px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: all 0.18s;
+      text-align: right;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+    }
+
+    .nav-btn.active {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      box-shadow: inset -3px 0 0 #38bdf8;
+    }
+
+    .nav-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+
+    .sidebar-foot {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 12px;
+      font-size: 0.74rem;
+      color: #cbd5e1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .status-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #86efac;
+      font-weight: 700;
+    }
+
+    .status-dot::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+    }
+
+    /* Main Content */
+    .main {
+      padding: 18px 22px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .topbar {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 18px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
     }
 
-    .title-group {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .title-group h1 {
-      font-size: 1.05rem;
+    .greet h1 {
+      font-size: 1.15rem;
       font-weight: 800;
+      color: var(--text-main);
     }
 
-    .sync-pill {
-      font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 0.74rem;
+    .greet p {
+      font-size: 0.78rem;
       color: var(--text-sub);
-      background: rgba(30, 41, 59, 0.65);
-      border: 1px solid var(--border);
-      padding: 3px 10px;
-      border-radius: 999px;
-      direction: ltr;
     }
 
-    .toolbar {
+    .top-tools {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
     }
 
-    .search-input {
-      background: var(--bg-surface);
+    .search-wrap input {
+      background: var(--bg-soft);
       border: 1px solid var(--border);
-      color: var(--text-main);
-      padding: 7px 12px;
-      border-radius: 9px;
+      border-radius: 10px;
+      padding: 8px 13px;
       font-family: inherit;
       font-size: 0.82rem;
-      width: 230px;
+      color: var(--text-main);
+      width: 225px;
       outline: none;
-      transition: border-color 0.2s;
     }
 
-    .search-input:focus {
+    .search-wrap input:focus {
       border-color: var(--c-new);
+      background: #fff;
     }
 
-    .seg-group {
-      display: flex;
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 2px;
-    }
-
-    .seg-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-sub);
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 5px 11px;
-      border-radius: 7px;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-
-    .seg-btn.active {
-      background: rgba(59, 130, 246, 0.2);
-      color: #fff;
-    }
-
-    .btn-refresh {
-      background: #2563eb;
+    .refresh-btn {
+      background: var(--c-new);
       color: #fff;
       border: none;
-      border-radius: 9px;
-      padding: 7px 12px;
+      border-radius: 10px;
+      padding: 8px 14px;
       font-family: inherit;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       font-weight: 700;
       cursor: pointer;
-      transition: background 0.15s;
+      transition: filter 0.15s;
     }
 
-    .btn-refresh:hover {
-      background: #1d4ed8;
-    }
+    .refresh-btn:hover { filter: brightness(1.06); }
 
-    .board {
-      max-width: 1800px;
-      margin: 16px auto 32px;
-      padding: 0 20px;
+    /* KPI Strip */
+    .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(5, minmax(280px, 1fr));
-      gap: 14px;
-      align-items: start;
-      overflow-x: auto;
+      grid-template-columns: repeat(5, minmax(140px, 1fr));
+      gap: 12px;
     }
 
-    .col {
-      background: var(--bg-surface);
+    .kpi-card {
+      background: var(--bg-panel);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 12px;
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      --col-color: var(--c-new);
-    }
-
-    .col[data-stage="New"] { --col-color: var(--c-new); }
-    .col[data-stage="Assigned"] { --col-color: var(--c-assigned); }
-    .col[data-stage="Accepted"] { --col-color: var(--c-accepted); }
-    .col[data-stage="Processing"] { --col-color: var(--c-processing); }
-    .col[data-stage="Done"] { --col-color: var(--c-done); }
-
-    .col-head {
+      padding: 13px 15px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 9px 12px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.025);
-      border-bottom: 2px solid var(--col-color);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+      border-bottom: 3px solid var(--kpi-color, var(--c-new));
     }
 
-    .col-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .col-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--col-color);
-    }
-
-    .col-name {
-      font-family: 'Inter', 'Cairo', sans-serif;
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--text-sub);
       font-weight: 700;
-      font-size: 0.9rem;
     }
 
-    .col-hint {
-      font-size: 0.72rem;
-      color: var(--text-dim);
-    }
-
-    .col-count {
+    .kpi-val {
       font-family: 'Inter', sans-serif;
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.07);
+      font-size: 1.45rem;
+      font-weight: 800;
       color: var(--text-main);
+      line-height: 1.1;
+      margin-top: 2px;
     }
 
-    .card {
-      background: var(--bg-card);
+    .kpi-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      background: color-mix(in srgb, var(--kpi-color, var(--c-new)) 14%, transparent);
+      color: var(--kpi-color, var(--c-new));
+    }
+
+    /* Workspace Split */
+    .workspace {
+      display: grid;
+      grid-template-columns: 1fr 290px;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .board-panel {
+      background: var(--bg-panel);
       border: 1px solid var(--border);
-      border-right: 3px solid var(--col-color);
-      border-radius: 11px;
-      padding: 11px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      transition: background 0.15s, border-color 0.15s;
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+      min-width: 0;
     }
 
-    .card:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--border-strong);
-      border-right-color: var(--col-color);
-    }
-
-    .card-header {
+    .board-top {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .board-top h2 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
       gap: 8px;
     }
 
-    .code-btn {
-      font-family: 'Inter', monospace;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #e2e8f0;
-      background: rgba(9, 13, 22, 0.65);
-      border: 1px solid var(--border);
-      padding: 2px 8px;
-      border-radius: 6px;
-      cursor: pointer;
-      direction: ltr;
-    }
-
-    .code-btn:hover {
-      border-color: var(--col-color);
-    }
-
-    .badges {
+    .filter-chips {
       display: flex;
-      align-items: center;
       gap: 6px;
     }
 
-    .tag-board {
-      font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 0.68rem;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.06);
+    .f-chip {
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
       color: var(--text-sub);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 8px;
+      cursor: pointer;
     }
 
-    .age-tag {
+    .f-chip.active {
+      background: #0f172a;
+      color: #fff;
+      border-color: #0f172a;
+    }
+
+    .columns-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(220px, 1fr));
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .col {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px;
+      min-height: 58vh;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      --col: var(--c-new);
+    }
+
+    .col[data-stage="New"] { --col: var(--c-new); }
+    .col[data-stage="Assigned"] { --col: var(--c-assigned); }
+    .col[data-stage="Accepted"] { --col: var(--c-accepted); }
+    .col[data-stage="Processing"] { --col: var(--c-processing); }
+    .col[data-stage="Done"] { --col: var(--c-done); }
+
+    .col-head {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--col);
+      border-radius: 9px;
+      padding: 7px 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .col-title {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Inter', 'Cairo', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    .col-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--col);
+    }
+
+    .col-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 0.68rem;
-      font-weight: 600;
-      color: var(--text-dim);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--col) 15%, transparent);
+      color: var(--col);
+    }
+
+    .task-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-right: 3px solid var(--col);
+      border-radius: 10px;
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+      transition: transform 0.14s, box-shadow 0.14s;
+    }
+
+    .task-card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.07);
+    }
+
+    .t-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .t-code {
+      font-family: 'Inter', monospace;
+      font-size: 0.73rem;
+      font-weight: 800;
+      color: var(--col);
+      background: color-mix(in srgb, var(--col) 10%, transparent);
+      border: none;
+      border-radius: 6px;
+      padding: 2px 7px;
+      cursor: pointer;
       direction: ltr;
     }
 
-    .desc-box {
+    .t-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.67rem;
+      color: var(--text-muted);
+      direction: ltr;
+    }
+
+    .t-board {
+      background: #f1f5f9;
+      color: #334155;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-weight: 700;
+    }
+
+    .t-desc {
       font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 0.8rem;
-      line-height: 1.45;
+      font-size: 0.76rem;
+      line-height: 1.38;
       color: var(--text-main);
-      background: rgba(9, 13, 22, 0.45);
-      border-radius: 8px;
-      padding: 8px 10px;
+      font-weight: 600;
+      direction: ltr;
+      text-align: left;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .t-desc.expanded {
+      display: block;
+      -webkit-line-clamp: unset;
       white-space: pre-line;
-      word-break: break-word;
+    }
+
+    .t-info {
+      border-top: 1px dashed var(--border);
+      padding-top: 5px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-family: 'Inter', 'Cairo', sans-serif;
+      font-size: 0.7rem;
+      color: var(--text-sub);
       direction: ltr;
       text-align: left;
     }
 
-    .info-list {
+    .t-line {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .t-line strong {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .empty-col {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      padding: 24px 8px;
+      border: 1px dashed var(--border);
+      border-radius: 9px;
+    }
+
+    /* Side Summary */
+    .side-panel {
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      font-size: 0.74rem;
+      gap: 14px;
     }
 
-    .info-item {
+    .widget {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+    .widget h3 {
+      font-size: 0.9rem;
+      font-weight: 800;
+      margin-bottom: 10px;
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      padding-top: 3px;
-      border-top: 1px solid rgba(148, 163, 184, 0.06);
     }
 
-    .info-item:first-child {
+    .dist-row {
+      margin-bottom: 8px;
+    }
+
+    .dist-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .dist-bar {
+      height: 7px;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .dist-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.25s;
+    }
+
+    .recent-item {
+      padding: 8px 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .recent-item:first-child {
       border-top: none;
       padding-top: 0;
     }
 
-    .info-label {
-      color: var(--text-dim);
-      flex-shrink: 0;
+    .recent-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
     }
 
-    .info-val {
+    .recent-title {
       font-family: 'Inter', 'Cairo', sans-serif;
+      font-size: 0.73rem;
       color: var(--text-sub);
-      font-weight: 600;
-      direction: ltr;
-      text-align: left;
-      word-break: break-word;
-    }
-
-    .empty {
-      text-align: center;
-      color: var(--text-dim);
-      font-size: 0.78rem;
-      padding: 28px 10px;
-      border: 1px dashed var(--border);
-      border-radius: 10px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .toast {
       position: fixed;
       bottom: 18px;
       left: 18px;
-      background: #1e293b;
+      background: #0f172a;
       color: #fff;
-      border: 1px solid var(--border-strong);
       padding: 8px 14px;
-      border-radius: 9px;
+      border-radius: 10px;
       font-size: 0.8rem;
       font-weight: 700;
       opacity: 0;
       transform: translateY(8px);
       transition: all 0.2s;
       pointer-events: none;
-      z-index: 50;
+      z-index: 60;
     }
 
-    .toast.show {
-      opacity: 1;
-      transform: translateY(0);
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1180px) {
+      .workspace { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(3, 1fr); }
     }
 
     @media (max-width: 860px) {
-      .search-input { width: 100%; }
-      .board { padding: 0 12px; }
-      .header { padding: 12px; }
+      body { grid-template-columns: 1fr; }
+      .sidebar { position: static; height: auto; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .search-wrap input { width: 100%; }
     }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <div class="title-group">
-        <h1>لوحة التاسكات</h1>
-        <span class="sync-pill" id="lastSync">Syncing...</span>
-      </div>
-
-      <div class="toolbar">
-        <input id="searchInput" class="search-input" type="text" placeholder="بحث: كود، موقع، وصف، مسؤول..." />
-        <div class="seg-group" id="boardFilter">
-          <button class="seg-btn active" data-board="ALL">الكل</button>
-          <button class="seg-btn" data-board="Sabah">الصباح</button>
-          <button class="seg-btn" data-board="FOC Maintenance">FOC</button>
+  <aside class="sidebar">
+    <div>
+      <div class="brand-box">
+        <div class="logo-badge">GF</div>
+        <div class="brand-text">
+          <h2>Go2Field</h2>
+          <span>متابعة مهام النجف</span>
         </div>
-        <button class="btn-refresh" id="refreshBtn">↻ تحديث</button>
       </div>
-    </div>
-  </header>
 
-  <main class="board" id="board"></main>
+      <nav class="nav-list" id="sideNav">
+        <button class="nav-btn active" data-board="ALL">
+          <span>📋 كل اللوحات</span>
+          <span class="nav-pill" id="pillAll">0</span>
+        </button>
+        <button class="nav-btn" data-board="Sabah">
+          <span>🌅 الصباح (Sabah)</span>
+          <span class="nav-pill" id="pillSabah">0</span>
+        </button>
+        <button class="nav-btn" data-board="FOC Maintenance">
+          <span>🔌 صيانة FOC</span>
+          <span class="nav-pill" id="pillFoc">0</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="sidebar-foot">
+      <span class="status-dot">النظام متصل</span>
+      <span id="sideSync">--</span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="greet">
+        <h1>لوحة متابعة المهام الميدانية</h1>
+        <p id="subInfo">مراقبة مباشرة لمراحل التنفيذ (New → Assigned → Accepted → Processing → Done)</p>
+      </div>
+
+      <div class="top-tools">
+        <div class="search-wrap">
+          <input id="searchBox" type="text" placeholder="بحث بكود، وصف، موقع، مسؤول..." />
+        </div>
+        <button class="refresh-btn" id="refreshBtn">↻ تحديث البيانات</button>
+      </div>
+    </header>
+
+    <section class="kpi-grid" id="kpiGrid"></section>
+
+    <div class="workspace">
+      <section class="board-panel">
+        <div class="board-top">
+          <h2>🗂️ لوحة المهام (Task Board)</h2>
+          <div class="filter-chips" id="topChips">
+            <button class="f-chip active" data-board="ALL">الكل</button>
+            <button class="f-chip" data-board="Sabah">الصباح</button>
+            <button class="f-chip" data-board="FOC Maintenance">FOC</button>
+          </div>
+        </div>
+        <div class="columns-grid" id="columnsGrid"></div>
+      </section>
+
+      <aside class="side-panel">
+        <div class="widget">
+          <h3>📊 توزيع المراحل</h3>
+          <div id="distBox"></div>
+        </div>
+
+        <div class="widget">
+          <h3>⚡ أحدث المهام المحدثة</h3>
+          <div id="recentBox"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
   <script>
     const STAGES = [
-      { key: "New",        label: "New",        hint: "جديد" },
-      { key: "Assigned",   label: "Assigned",   hint: "مُسند" },
-      { key: "Accepted",   label: "Accepted",   hint: "مقبول" },
-      { key: "Processing", label: "Processing", hint: "معالجة" },
-      { key: "Done",       label: "Done",       hint: "آخر 24س" },
+      { key: "New",        label: "New",        ar: "جديد",   color: "var(--c-new)" },
+      { key: "Assigned",   label: "Assigned",   ar: "مُسند",  color: "var(--c-assigned)" },
+      { key: "Accepted",   label: "Accepted",   ar: "مقبول",  color: "var(--c-accepted)" },
+      { key: "Processing", label: "Processing", ar: "معالجة",color: "var(--c-processing)" },
+      { key: "Done",       label: "Done",       ar: "24h",    color: "var(--c-done)" },
     ];
 
-    let tasks = [];
-    let activeBoard = "ALL";
-    let query = "";
+    let allTasks = [];
+    let currentBoard = "ALL";
+    let currentQuery = "";
 
     function esc(v) {
       return String(v ?? "")
@@ -422,118 +717,193 @@
         .replace(/"/g, "&quot;");
     }
 
-    function toast(msg) {
+    function showToast(msg) {
       const el = document.getElementById("toast");
       el.textContent = msg;
       el.classList.add("show");
-      clearTimeout(window.__t);
-      window.__t = setTimeout(() => el.classList.remove("show"), 1800);
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 1700);
     }
 
-    function timeAgo(isoStr) {
-      if (!isoStr) return "";
-      const d = new Date(isoStr);
-      if (Number.isNaN(d.getTime())) return "";
-      const diffMin = Math.max(0, Math.floor((Date.now() - d.getTime()) / 60000));
-      if (diffMin < 60) return `${diffMin}m`;
-      const h = Math.floor(diffMin / 60);
+    function ageShort(iso) {
+      if (!iso) return "";
+      const ms = Date.now() - new Date(iso).getTime();
+      if (Number.isNaN(ms) || ms < 0) return "";
+      const m = Math.floor(ms / 60000);
+      if (m < 60) return `${m}m`;
+      const h = Math.floor(m / 60);
       if (h < 24) return `${h}h`;
       return `${Math.floor(h / 24)}d`;
     }
 
-    function filteredTasks() {
-      const q = query.trim().toLowerCase();
-      return tasks.filter((t) => {
-        if (activeBoard !== "ALL" && t.board !== activeBoard) return false;
+    function setBoardFilter(board) {
+      currentBoard = board;
+      document.querySelectorAll(".nav-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.board === board);
+      });
+      document.querySelectorAll(".f-chip").forEach((c) => {
+        c.classList.toggle("active", c.dataset.board === board);
+      });
+      renderAll();
+    }
+
+    function getFilteredTasks() {
+      const q = currentQuery.trim().toLowerCase();
+      return allTasks.filter((t) => {
+        if (currentBoard !== "ALL" && t.board !== currentBoard) return false;
         if (!q) return true;
         const blob = `${t.code} ${t.description} ${t.sites} ${t.leader} ${t.type} ${t.title}`.toLowerCase();
         return blob.includes(q);
       });
     }
 
-    function render() {
-      const list = filteredTasks();
-      const board = document.getElementById("board");
+    function renderAll() {
+      const boardScoped = currentBoard === "ALL"
+        ? allTasks
+        : allTasks.filter((t) => t.board === currentBoard);
 
-      board.innerHTML = STAGES.map((st) => {
-        const colTasks = list.filter((t) => t.stage === st.key);
-        const cards = colTasks.length
-          ? colTasks.map((t) => {
-              const age = timeAgo(t.stage_changed_at || t.start_iso);
+      document.getElementById("pillAll").textContent = allTasks.length;
+      document.getElementById("pillSabah").textContent = allTasks.filter((t) => t.board === "Sabah").length;
+      document.getElementById("pillFoc").textContent = allTasks.filter((t) => t.board === "FOC Maintenance").length;
+
+      const filtered = getFilteredTasks();
+
+      // KPI Cards
+      const kpiCards = [
+        { label: "إجمالي المهام", val: filtered.length, icon: "∑", color: "#0f172a" },
+        ...STAGES.slice(0, 4).map((st) => ({
+          label: `${st.label} (${st.ar})`,
+          val: filtered.filter((t) => t.stage === st.key).length,
+          icon: st.label[0],
+          color: st.color,
+        })),
+      ];
+
+      document.getElementById("kpiGrid").innerHTML = kpiCards.map((k) => `
+        <div class="kpi-card" style="--kpi-color:${k.color};">
+          <div>
+            <div class="kpi-label">${esc(k.label)}</div>
+            <div class="kpi-val">${k.val}</div>
+          </div>
+          <div class="kpi-icon">${esc(k.icon)}</div>
+        </div>
+      `).join("");
+
+      // Kanban Columns
+      document.getElementById("columnsGrid").innerHTML = STAGES.map((st) => {
+        const list = filtered.filter((t) => t.stage === st.key);
+        const cardsHtml = list.length
+          ? list.map((t) => {
+              const age = ageShort(t.stage_changed_at || t.start_iso);
+              const tag = t.board === "Sabah" ? "Sabah" : "FOC";
               return `
-                <article class="card">
-                  <div class="card-header">
-                    <button class="code-btn" onclick="copyCode('${esc(t.code)}')" title="نسخ الكود">${esc(t.code)}</button>
-                    <div class="badges">
-                      <span class="tag-board">${esc(t.board === "Sabah" ? "Sabah" : "FOC")}</span>
-                      ${age ? `<span class="age-tag">${esc(age)}</span>` : ""}
+                <article class="task-card">
+                  <div class="t-top">
+                    <button class="t-code" onclick="copyCode('${esc(t.code)}')" title="نسخ الكود">${esc(t.code)}</button>
+                    <div class="t-meta-right">
+                      <span class="t-board">${esc(tag)}</span>
+                      ${age ? `<span>${esc(age)}</span>` : ""}
                     </div>
                   </div>
-                  <div class="desc-box">${esc(t.description || "-")}</div>
-                  <div class="info-list">
-                    <div class="info-item"><span class="info-label">الموقع</span><span class="info-val">${esc(t.sites || "-")}</span></div>
-                    <div class="info-item"><span class="info-label">المسؤول</span><span class="info-val">${esc(t.leader || "-")}</span></div>
-                    <div class="info-item"><span class="info-label">النوع</span><span class="info-val">${esc(t.type || "-")}</span></div>
-                    <div class="info-item"><span class="info-label">البدء</span><span class="info-val">${esc(t.start_date || "-")}</span></div>
+                  <div class="t-desc" onclick="this.classList.toggle('expanded')" title="اضغط لتوسيع الوصف">${esc(t.description || "-")}</div>
+                  <div class="t-info">
+                    <div class="t-line"><strong>Site:</strong> ${esc(t.sites || "-")}</div>
+                    <div class="t-line"><strong>Leader:</strong> ${esc(t.leader || "-")}</div>
                   </div>
                 </article>
               `;
             }).join("")
-          : `<div class="empty">لا توجد تاسكات</div>`;
+          : `<div class="empty-col">لا توجد مهام</div>`;
 
         return `
           <section class="col" data-stage="${esc(st.key)}">
             <div class="col-head">
-              <div class="col-title-wrap">
+              <div class="col-title">
                 <span class="col-dot"></span>
-                <span class="col-name">${esc(st.label)}</span>
-                <span class="col-hint">${esc(st.hint)}</span>
+                <span>${esc(st.label)}</span>
               </div>
-              <span class="col-count">${colTasks.length}</span>
+              <span class="col-badge">${list.length}</span>
             </div>
-            ${cards}
+            ${cardsHtml}
           </section>
         `;
       }).join("");
+
+      // Stage Distribution
+      const totalForDist = Math.max(1, filtered.length);
+      document.getElementById("distBox").innerHTML = STAGES.map((st) => {
+        const c = filtered.filter((t) => t.stage === st.key).length;
+        const pct = Math.round((c / totalForDist) * 100);
+        return `
+          <div class="dist-row">
+            <div class="dist-top">
+              <span>${esc(st.label)}</span>
+              <span>${c} (${pct}%)</span>
+            </div>
+            <div class="dist-bar">
+              <div class="dist-fill" style="width:${pct}%; background:${st.color};"></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Recent Tasks
+      const recentList = [...filtered]
+        .sort((a, b) => new Date(b.updated_at || 0) - new Date(a.updated_at || 0))
+        .slice(0, 6);
+
+      document.getElementById("recentBox").innerHTML = recentList.length
+        ? recentList.map((t) => `
+            <div class="recent-item">
+              <div class="recent-head">
+                <span>#${esc(t.code)}</span>
+                <span>${esc(t.stage)}</span>
+              </div>
+              <div class="recent-title">${esc(t.description || t.sites || "-")}</div>
+            </div>
+          `).join("")
+        : `<div class="empty-col">لا توجد بيانات حديثة</div>`;
     }
 
     window.copyCode = (code) => {
-      navigator.clipboard?.writeText(code).then(() => toast(`تم نسخ ${code}`));
+      navigator.clipboard?.writeText(code).then(() => showToast(`تم نسخ ${code}`));
     };
 
-    async function sync(manual = false) {
+    async function fetchData(manual = false) {
       try {
         const res = await fetch(`./tasks_board.json?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(res.status);
         const data = await res.json();
-        tasks = Array.isArray(data.tasks) ? data.tasks : [];
-        document.getElementById("lastSync").textContent = data.generated_display || "Updated";
-        render();
-        if (manual) toast("تم التحديث");
+        allTasks = Array.isArray(data.tasks) ? data.tasks : [];
+        const stamp = data.generated_display || "Synced";
+        document.getElementById("sideSync").textContent = `آخر تحديث: ${stamp}`;
+        renderAll();
+        if (manual) showToast("تم تحديث اللوحة");
       } catch {
-        document.getElementById("lastSync").textContent = "Waiting for data...";
-        render();
+        document.getElementById("sideSync").textContent = "بانتظار البيانات...";
+        renderAll();
       }
     }
 
-    document.getElementById("searchInput").addEventListener("input", (e) => {
-      query = e.target.value;
-      render();
+    document.getElementById("searchBox").addEventListener("input", (e) => {
+      currentQuery = e.target.value;
+      renderAll();
     });
 
-    document.getElementById("boardFilter").addEventListener("click", (e) => {
-      const btn = e.target.closest(".seg-btn");
-      if (!btn) return;
-      document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      activeBoard = btn.dataset.board;
-      render();
+    document.getElementById("sideNav").addEventListener("click", (e) => {
+      const btn = e.target.closest(".nav-btn");
+      if (btn) setBoardFilter(btn.dataset.board);
     });
 
-    document.getElementById("refreshBtn").addEventListener("click", () => sync(true));
+    document.getElementById("topChips").addEventListener("click", (e) => {
+      const chip = e.target.closest(".f-chip");
+      if (chip) setBoardFilter(chip.dataset.board);
+    });
 
-    sync(false);
-    setInterval(() => sync(false), 60000);
+    document.getElementById("refreshBtn").addEventListener("click", () => fetchData(true));
+
+    fetchData(false);
+    setInterval(() => fetchData(false), 60000);
   </script>
 </body>
 </html>
