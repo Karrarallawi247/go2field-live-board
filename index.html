@@ -1,909 +1,233 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>لوحة متابعة المهام — Go2Field</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg-page: #eef3fb;
-      --bg-sidebar: linear-gradient(180deg, #0b2545 0%, #0d3b66 55%, #124e87 100%);
-      --bg-panel: #ffffff;
-      --bg-soft: #f6f9fd;
-      --border: #e2e8f0;
-      --text-main: #0f172a;
-      --text-sub: #475569;
-      --text-muted: #94a3b8;
-
-      --c-new: #2563eb;
-      --c-assigned: #eab308;
-      --c-accepted: #16a34a;
-      --c-processing: #f97316;
-      --c-done: #059669;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: 'Cairo', 'Inter', system-ui, sans-serif;
-      background: var(--bg-page);
-      color: var(--text-main);
-      min-height: 100vh;
-      display: grid;
-      grid-template-columns: 230px 1fr;
-    }
-
-    /* Sidebar */
-    .sidebar {
-      background: var(--bg-sidebar);
-      color: #fff;
-      padding: 20px 14px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: sticky;
-      top: 0;
-      height: 100vh;
-      box-shadow: 4px 0 24px rgba(11, 37, 69, 0.14);
-    }
-
-    .brand-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 4px 8px 18px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .logo-badge {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #38bdf8, #2563eb);
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-family: 'Inter', sans-serif;
-      font-size: 1rem;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
-    }
-
-    .brand-text h2 {
-      font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 1rem;
-      font-weight: 800;
-      line-height: 1.2;
-    }
-
-    .brand-text span {
-      font-size: 0.72rem;
-      color: #bae6fd;
-    }
-
-    .nav-list {
-      margin-top: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .nav-btn {
-      width: 100%;
-      border: none;
-      background: transparent;
-      color: rgba(255, 255, 255, 0.78);
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 700;
-      padding: 10px 12px;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      cursor: pointer;
-      transition: all 0.18s;
-      text-align: right;
-    }
-
-    .nav-btn:hover {
-      background: rgba(255, 255, 255, 0.08);
-      color: #fff;
-    }
-
-    .nav-btn.active {
-      background: rgba(255, 255, 255, 0.16);
-      color: #fff;
-      box-shadow: inset -3px 0 0 #38bdf8;
-    }
-
-    .nav-pill {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.72rem;
-      background: rgba(255, 255, 255, 0.16);
-      padding: 1px 7px;
-      border-radius: 999px;
-    }
-
-    .sidebar-foot {
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-      padding-top: 12px;
-      font-size: 0.74rem;
-      color: #cbd5e1;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .status-dot {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: #86efac;
-      font-weight: 700;
-    }
-
-    .status-dot::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #4ade80;
-    }
-
-    /* Main Content */
-    .main {
-      padding: 18px 22px 36px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      min-width: 0;
-    }
-
-    .topbar {
-      background: var(--bg-panel);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 12px 18px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
-    }
-
-    .greet h1 {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--text-main);
-    }
-
-    .greet p {
-      font-size: 0.78rem;
-      color: var(--text-sub);
-    }
-
-    .top-tools {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .search-wrap input {
-      background: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 8px 13px;
-      font-family: inherit;
-      font-size: 0.82rem;
-      color: var(--text-main);
-      width: 225px;
-      outline: none;
-    }
-
-    .search-wrap input:focus {
-      border-color: var(--c-new);
-      background: #fff;
-    }
-
-    .refresh-btn {
-      background: var(--c-new);
-      color: #fff;
-      border: none;
-      border-radius: 10px;
-      padding: 8px 14px;
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: filter 0.15s;
-    }
-
-    .refresh-btn:hover { filter: brightness(1.06); }
-
-    /* KPI Strip */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(140px, 1fr));
-      gap: 12px;
-    }
-
-    .kpi-card {
-      background: var(--bg-panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 13px 15px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
-      border-bottom: 3px solid var(--kpi-color, var(--c-new));
-    }
-
-    .kpi-label {
-      font-size: 0.78rem;
-      color: var(--text-sub);
-      font-weight: 700;
-    }
-
-    .kpi-val {
-      font-family: 'Inter', sans-serif;
-      font-size: 1.45rem;
-      font-weight: 800;
-      color: var(--text-main);
-      line-height: 1.1;
-      margin-top: 2px;
-    }
-
-    .kpi-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 0.9rem;
-      background: color-mix(in srgb, var(--kpi-color, var(--c-new)) 14%, transparent);
-      color: var(--kpi-color, var(--c-new));
-    }
-
-    /* Workspace Split */
-    .workspace {
-      display: grid;
-      grid-template-columns: 1fr 290px;
-      gap: 16px;
-      align-items: start;
-    }
-
-    .board-panel {
-      background: var(--bg-panel);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 14px;
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
-      min-width: 0;
-    }
-
-    .board-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .board-top h2 {
-      font-size: 0.98rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .filter-chips {
-      display: flex;
-      gap: 6px;
-    }
-
-    .f-chip {
-      border: 1px solid var(--border);
-      background: var(--bg-soft);
-      color: var(--text-sub);
-      font-family: inherit;
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 4px 11px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    .f-chip.active {
-      background: #0f172a;
-      color: #fff;
-      border-color: #0f172a;
-    }
-
-    .columns-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(220px, 1fr));
-      gap: 10px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-    }
-
-    .col {
-      background: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 9px;
-      min-height: 58vh;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      --col: var(--c-new);
-    }
-
-    .col[data-stage="New"] { --col: var(--c-new); }
-    .col[data-stage="Assigned"] { --col: var(--c-assigned); }
-    .col[data-stage="Accepted"] { --col: var(--c-accepted); }
-    .col[data-stage="Processing"] { --col: var(--c-processing); }
-    .col[data-stage="Done"] { --col: var(--c-done); }
-
-    .col-head {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--col);
-      border-radius: 9px;
-      padding: 7px 9px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .col-title {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 0.82rem;
-      font-weight: 800;
-    }
-
-    .col-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--col);
-    }
-
-    .col-badge {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.74rem;
-      font-weight: 800;
-      padding: 1px 7px;
-      border-radius: 999px;
-      background: color-mix(in srgb, var(--col) 15%, transparent);
-      color: var(--col);
-    }
-
-    .task-card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-right: 3px solid var(--col);
-      border-radius: 10px;
-      padding: 9px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
-      transition: transform 0.14s, box-shadow 0.14s;
-    }
-
-    .task-card:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.07);
-    }
-
-    .t-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-    }
-
-    .t-code {
-      font-family: 'Inter', monospace;
-      font-size: 0.73rem;
-      font-weight: 800;
-      color: var(--col);
-      background: color-mix(in srgb, var(--col) 10%, transparent);
-      border: none;
-      border-radius: 6px;
-      padding: 2px 7px;
-      cursor: pointer;
-      direction: ltr;
-    }
-
-    .t-meta-right {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      font-family: 'Inter', sans-serif;
-      font-size: 0.67rem;
-      color: var(--text-muted);
-      direction: ltr;
-    }
-
-    .t-board {
-      background: #f1f5f9;
-      color: #334155;
-      padding: 1px 6px;
-      border-radius: 5px;
-      font-weight: 700;
-    }
-
-    .t-desc {
-      font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 0.76rem;
-      line-height: 1.38;
-      color: var(--text-main);
-      font-weight: 600;
-      direction: ltr;
-      text-align: left;
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      cursor: pointer;
-    }
-
-    .t-desc.expanded {
-      display: block;
-      -webkit-line-clamp: unset;
-      white-space: pre-line;
-    }
-
-    .t-info {
-      border-top: 1px dashed var(--border);
-      padding-top: 5px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 0.7rem;
-      color: var(--text-sub);
-      direction: ltr;
-      text-align: left;
-    }
-
-    .t-line {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .t-line strong {
-      color: var(--text-muted);
-      font-weight: 600;
-    }
-
-    .empty-col {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.74rem;
-      padding: 24px 8px;
-      border: 1px dashed var(--border);
-      border-radius: 9px;
-    }
-
-    /* Side Summary */
-    .side-panel {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .widget {
-      background: var(--bg-panel);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 14px;
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
-    }
-
-    .widget h3 {
-      font-size: 0.9rem;
-      font-weight: 800;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .dist-row {
-      margin-bottom: 8px;
-    }
-
-    .dist-top {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.76rem;
-      font-weight: 700;
-      margin-bottom: 3px;
-    }
-
-    .dist-bar {
-      height: 7px;
-      background: var(--bg-soft);
-      border-radius: 999px;
-      overflow: hidden;
-    }
-
-    .dist-fill {
-      height: 100%;
-      border-radius: 999px;
-      transition: width 0.25s;
-    }
-
-    .recent-item {
-      padding: 8px 0;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      direction: ltr;
-      text-align: left;
-    }
-
-    .recent-item:first-child {
-      border-top: none;
-      padding-top: 0;
-    }
-
-    .recent-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-family: 'Inter', sans-serif;
-      font-size: 0.72rem;
-      font-weight: 700;
-    }
-
-    .recent-title {
-      font-family: 'Inter', 'Cairo', sans-serif;
-      font-size: 0.73rem;
-      color: var(--text-sub);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 18px;
-      left: 18px;
-      background: #0f172a;
-      color: #fff;
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      opacity: 0;
-      transform: translateY(8px);
-      transition: all 0.2s;
-      pointer-events: none;
-      z-index: 60;
-    }
-
-    .toast.show { opacity: 1; transform: translateY(0); }
-
-    @media (max-width: 1180px) {
-      .workspace { grid-template-columns: 1fr; }
-      .kpi-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-
-    @media (max-width: 860px) {
-      body { grid-template-columns: 1fr; }
-      .sidebar { position: static; height: auto; }
-      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
-      .search-wrap input { width: 100%; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Go2Field | Task Operations Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#10243d;--navy2:#173858;--blue:#2878f0;--cyan:#32b9d7;
+  --bg:#f3f6fb;--panel:#fff;--line:#e7edf5;--ink:#17263c;--muted:#7d8ba0;
+  --new:#3b82f6;--assigned:#eab308;--accepted:#16a34a;--processing:#f97316;--done:#059669;
+  --shadow:0 10px 30px rgba(29,55,89,.07);
+}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',sans-serif;min-height:100vh}
+button,input{font:inherit} button{cursor:pointer}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}
+.sidebar{background:linear-gradient(165deg,#10243d 0%,#153b60 60%,#126080 100%);color:#fff;padding:24px 17px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 25px;border-bottom:1px solid #ffffff20}
+.brand-mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,#5bd8f4,#2476ee);display:grid;place-items:center;font:900 17px Inter;color:#fff;box-shadow:0 8px 20px #07192d66}
+.brand h2{font:800 17px Inter;margin:0;letter-spacing:.2px}.brand small{display:block;color:#b9d9ee;font-size:11px;margin-top:3px}
+.nav-label{font-size:10px;color:#91abc2;font-weight:800;letter-spacing:1.3px;margin:25px 10px 10px}
+.nav{display:grid;gap:7px}.nav button{border:0;color:#d4e2ee;background:transparent;text-align:right;padding:12px 13px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;transition:.2s}
+.nav button:hover{background:#ffffff12}.nav button.active{background:linear-gradient(100deg,#2678ef,#20a9d5);color:white;box-shadow:0 8px 20px #0879ce45}
+.nav .left{display:flex;align-items:center;gap:11px}.nav .ico{font-size:17px;width:22px;text-align:center}.pill{font:700 10px Inter;background:#ffffff24;padding:3px 8px;border-radius:20px}
+.sidebar-bottom{margin-top:auto;border-top:1px solid #ffffff20;padding:16px 8px 0;color:#c0d5e5;font-size:11px}
+.online{display:flex;align-items:center;gap:8px;color:#8ef0c4;font-weight:800}.dot{width:8px;height:8px;background:#2bd18c;border-radius:50%;box-shadow:0 0 0 4px #2bd18c20}
+.main{min-width:0;padding:25px 28px 35px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}
+.welcome h1{font-size:23px;line-height:1.25;margin:0;font-weight:900}.welcome p{margin:5px 0 0;color:var(--muted);font-size:12px}
+.tools{display:flex;align-items:center;gap:10px}.search{position:relative}.search input{width:285px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:11px 40px 11px 13px;outline:none;font-size:12px;box-shadow:0 3px 12px #1d37590a}.search input:focus{border-color:#79a9f5}.search span{position:absolute;right:14px;top:8px;color:#8292a8;font-size:17px}
+.refresh{border:0;border-radius:12px;background:var(--blue);color:white;padding:10px 15px;font-weight:800;font-size:12px;box-shadow:0 7px 16px #2878f033}.refresh:hover{filter:brightness(1.06)}
+.user{display:flex;align-items:center;gap:9px;padding-right:9px;border-right:1px solid var(--line)}.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#d4e9fb,#8fbce7);display:grid;place-items:center;color:#16466e;font-weight:900}.user b{display:block;font-size:12px}.user small{color:var(--muted);font-size:10px}
+.hero{border-radius:20px;padding:20px 24px;margin-bottom:18px;color:white;background:linear-gradient(105deg,#102b4a 0%,#15517b 55%,#1b9ab8 100%);position:relative;overflow:hidden;box-shadow:0 12px 28px #153d6126}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff22;border-radius:50%;width:260px;height:260px;left:4%;top:-170px;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff06}
+.hero:after{width:160px;height:160px;left:18%;top:-95px}
+.hero-content{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.hero h2{font-size:20px;margin:0 0 4px;font-weight:900}.hero p{font-size:12px;color:#d3eaf7;margin:0}
+.hero-tag{background:#ffffff1c;border:1px solid #ffffff2a;padding:9px 14px;border-radius:12px;font-size:11px;font-weight:800;white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:11px;margin-bottom:19px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.kpi:after{content:"";position:absolute;bottom:0;right:0;width:100%;height:3px;background:var(--accent)}
+.kpi-top{display:flex;align-items:center;justify-content:space-between}.kpi-label{font-size:11px;color:var(--muted);font-weight:800}.kpi-icon{width:32px;height:32px;border-radius:10px;background:color-mix(in srgb,var(--accent) 12%,white);color:var(--accent);display:grid;place-items:center;font-size:15px}
+.kpi-value{font:800 25px Inter;margin-top:8px;direction:ltr;text-align:right}.kpi-note{font-size:10px;color:var(--muted);margin-top:2px}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:17px;align-items:start}
+.board-panel,.widget{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.board-panel{padding:17px;min-width:0}
+.board-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px;flex-wrap:wrap}
+.board-title h2{font-size:16px;margin:0;font-weight:900}.board-title p{font-size:10px;color:var(--muted);margin:3px 0 0}
+.filters{display:flex;gap:6px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#f8fafd;color:#63738a;border-radius:9px;padding:6px 12px;font-size:10px;font-weight:800}.filter.active{background:#eaf2ff;border-color:#c9ddff;color:#216bd2}
+.columns{display:grid;grid-template-columns:repeat(5,minmax(180px,1fr));gap:9px;overflow-x:auto;padding:2px 1px 8px}
+.column{background:#f7f9fc;border:1px solid #edf1f6;border-radius:13px;padding:9px;min-height:390px;--accent:var(--new)}
+.column[data-stage="New"]{--accent:var(--new)}.column[data-stage="Assigned"]{--accent:var(--assigned)}.column[data-stage="Accepted"]{--accent:var(--accepted)}.column[data-stage="Processing"]{--accent:var(--processing)}.column[data-stage="Done"]{--accent:var(--done)}
+.col-head{display:flex;align-items:center;justify-content:space-between;padding:9px 9px 11px;border-bottom:2px solid color-mix(in srgb,var(--accent) 35%,white);margin-bottom:9px}
+.col-name{display:flex;align-items:center;gap:7px;font:800 11px Inter;color:var(--accent)}.col-dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.count{font:800 10px Inter;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,white);padding:4px 8px;border-radius:20px}
+.task{background:#fff;border:1px solid #e9eef5;border-right:3px solid var(--accent);border-radius:11px;padding:10px;margin-bottom:8px;box-shadow:0 3px 9px #19365708;transition:.18s}
+.task:hover{transform:translateY(-2px);box-shadow:0 8px 18px #19365712}
+.task-top{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:7px}
+.code{font:800 10px Inter;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,white);padding:4px 6px;border-radius:6px;direction:ltr;cursor:pointer;border:0}
+.code:hover{filter:brightness(.94)}
+.board-tag{font:700 9px Inter;color:#718197;background:#f0f3f8;padding:3px 6px;border-radius:5px}
+.desc{font-size:11px;font-weight:800;line-height:1.55;color:#25364d;direction:ltr;text-align:left;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.desc.expanded{display:block;-webkit-line-clamp:unset;white-space:pre-line}
+.meta{margin-top:8px;padding-top:7px;border-top:1px dashed #e8edf3;display:grid;gap:4px;color:#78879b;font-size:9px}
+.meta div{display:flex;gap:5px;align-items:center;direction:ltr;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.task-foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px}.leader{font-size:9px;color:#7a8798;max-width:78%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.age{font:700 9px Inter;color:#91a0b3;direction:ltr}
+.empty{padding:25px 6px;text-align:center;color:#a0adbd;font-size:10px;border:1px dashed #dce4ee;border-radius:9px}
+.side{display:grid;gap:13px}.widget{padding:15px}.widget h3{font-size:13px;margin:0 0 13px;font-weight:900;display:flex;align-items:center;justify-content:space-between}
+.widget-sub{font-size:9px;color:var(--muted);font-weight:600}
+.progress-row{margin-bottom:12px}.progress-label{display:flex;justify-content:space-between;font-size:10px;font-weight:800;margin-bottom:5px}.progress-track{height:7px;background:#eef2f7;border-radius:20px;overflow:hidden}.progress-fill{height:100%;border-radius:20px}
+.completion{display:flex;align-items:center;gap:13px}.ring{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(var(--done) var(--pct),#edf2f7 0)}
+.ring:before{content:"";position:absolute;inset:8px;background:#fff;border-radius:50%}.ring strong{position:relative;font:800 17px Inter;direction:ltr}.completion-text b{display:block;font-size:12px}.completion-text small{color:var(--muted);font-size:10px}
+.recent{display:grid;gap:0}.recent-item{padding:9px 0;border-top:1px solid #eef2f6}.recent-item:first-child{border-top:0;padding-top:0}.recent-line{display:flex;justify-content:space-between;gap:8px;font:800 9px Inter;color:#718197;direction:ltr}.recent-desc{font-size:10px;color:#34445a;margin-top:3px;direction:ltr;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.board-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px;padding:12px 14px;border-radius:13px;background:linear-gradient(100deg,#edf5ff,#f0fbfc);color:#315777;font-size:10px}
+.board-summary strong{font-size:11px}.summary-icon{font-size:18px}
+.footer{display:flex;justify-content:space-between;gap:10px;color:#8b99aa;font-size:10px;padding:18px 3px 0}
+.toast{position:fixed;bottom:22px;left:22px;background:#142a43;color:#fff;padding:10px 16px;border-radius:11px;font-size:11px;font-weight:800;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none;z-index:20}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:1450px){.workspace{grid-template-columns:minmax(0,1fr) 255px}.columns{grid-template-columns:repeat(5,minmax(165px,1fr))}.main{padding:20px}.kpis{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:1120px){.workspace{grid-template-columns:1fr}.side{grid-template-columns:repeat(3,minmax(0,1fr))}.kpis{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:850px){.app{grid-template-columns:1fr}.sidebar{position:relative;height:auto;padding:13px 15px}.brand{padding-bottom:12px}.nav-label,.sidebar-bottom{display:none}.nav{grid-template-columns:repeat(3,1fr);margin-top:12px}.nav button{padding:9px;font-size:11px}.main{padding:16px}.topbar{align-items:flex-start;flex-direction:column}.tools{width:100%;flex-wrap:wrap}.search{flex:1}.search input{width:100%}.user{display:none}.hero-content{align-items:flex-start;flex-direction:column}.side{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.side{grid-template-columns:1fr}.welcome h1{font-size:19px}.hero h2{font-size:17px}.main{padding:12px}.board-panel{padding:10px}.footer{flex-direction:column}.nav{grid-template-columns:repeat(2,1fr)}}
+</style>
 </head>
 <body>
-  <aside class="sidebar">
-    <div>
-      <div class="brand-box">
-        <div class="logo-badge">GF</div>
-        <div class="brand-text">
-          <h2>Go2Field</h2>
-          <span>متابعة مهام النجف</span>
-        </div>
-      </div>
-
-      <nav class="nav-list" id="sideNav">
-        <button class="nav-btn active" data-board="ALL">
-          <span>📋 كل اللوحات</span>
-          <span class="nav-pill" id="pillAll">0</span>
-        </button>
-        <button class="nav-btn" data-board="Sabah">
-          <span>🌅 الصباح (Sabah)</span>
-          <span class="nav-pill" id="pillSabah">0</span>
-        </button>
-        <button class="nav-btn" data-board="FOC Maintenance">
-          <span>🔌 صيانة FOC</span>
-          <span class="nav-pill" id="pillFoc">0</span>
-        </button>
-      </nav>
-    </div>
-
-    <div class="sidebar-foot">
-      <span class="status-dot">النظام متصل</span>
-      <span id="sideSync">--</span>
-    </div>
-  </aside>
-
-  <div class="main">
-    <header class="topbar">
-      <div class="greet">
-        <h1>لوحة متابعة المهام الميدانية</h1>
-        <p id="subInfo">مراقبة مباشرة لمراحل التنفيذ (New → Assigned → Accepted → Processing → Done)</p>
-      </div>
-
-      <div class="top-tools">
-        <div class="search-wrap">
-          <input id="searchBox" type="text" placeholder="بحث بكود، وصف، موقع، مسؤول..." />
-        </div>
-        <button class="refresh-btn" id="refreshBtn">↻ تحديث البيانات</button>
-      </div>
-    </header>
-
-    <section class="kpi-grid" id="kpiGrid"></section>
-
-    <div class="workspace">
-      <section class="board-panel">
-        <div class="board-top">
-          <h2>🗂️ لوحة المهام (Task Board)</h2>
-          <div class="filter-chips" id="topChips">
-            <button class="f-chip active" data-board="ALL">الكل</button>
-            <button class="f-chip" data-board="Sabah">الصباح</button>
-            <button class="f-chip" data-board="FOC Maintenance">FOC</button>
-          </div>
-        </div>
-        <div class="columns-grid" id="columnsGrid"></div>
-      </section>
-
-      <aside class="side-panel">
-        <div class="widget">
-          <h3>📊 توزيع المراحل</h3>
-          <div id="distBox"></div>
-        </div>
-
-        <div class="widget">
-          <h3>⚡ أحدث المهام المحدثة</h3>
-          <div id="recentBox"></div>
-        </div>
-      </aside>
-    </div>
+<div class="app">
+<aside class="sidebar">
+  <div>
+    <div class="brand"><div class="brand-mark">GF</div><div><h2>Go2Field</h2><small>FIELD OPERATIONS CENTER</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav class="nav" id="sideNav">
+      <button class="active" data-board="ALL"><span class="left"><span class="ico">▦</span>كل اللوحات</span><span class="pill" id="pillAll">0</span></button>
+      <button data-board="Sabah"><span class="left"><span class="ico">☀</span>الصباح Sabah</span><span class="pill" id="pillSabah">0</span></button>
+      <button data-board="FOC Maintenance"><span class="left"><span class="ico">⌁</span>صيانة FOC</span><span class="pill" id="pillFoc">0</span></button>
+    </nav>
   </div>
+  <div class="sidebar-bottom"><div class="online"><span class="dot"></span> النظام متصل</div><div id="sideSync" style="margin-top:8px">بانتظار المزامنة...</div></div>
+</aside>
 
-  <div class="toast" id="toast"></div>
+<main class="main">
+  <header class="topbar">
+    <div class="welcome"><h1>مركز متابعة العمليات الميدانية</h1><p>راقب المهام، تابع فرق العمل، وشاهد تقدم التنفيذ من مكان واحد</p></div>
+    <div class="tools">
+      <div class="search"><span>⌕</span><input id="searchBox" type="search" placeholder="ابحث بالكود أو الوصف أو الموقع أو المسؤول..."></div>
+      <button class="refresh" id="refreshBtn">↻ تحديث البيانات</button>
+      <div class="user"><div class="avatar">GF</div><div><b>Operations Team</b><small>Najaf • Field Operations</small></div></div>
+    </div>
+  </header>
 
-  <script>
-    const STAGES = [
-      { key: "New",        label: "New",        ar: "جديد",   color: "var(--c-new)" },
-      { key: "Assigned",   label: "Assigned",   ar: "مُسند",  color: "var(--c-assigned)" },
-      { key: "Accepted",   label: "Accepted",   ar: "مقبول",  color: "var(--c-accepted)" },
-      { key: "Processing", label: "Processing", ar: "معالجة",color: "var(--c-processing)" },
-      { key: "Done",       label: "Done",       ar: "24h",    color: "var(--c-done)" },
-    ];
+  <section class="hero">
+    <div class="hero-content">
+      <div><h2>كل المهام تحت السيطرة</h2><p>لوحة موحدة لمتابعة أعمال الصيانة الميدانية وحالة التنفيذ عبر جميع اللوحات</p></div>
+      <div class="hero-tag">● LIVE TASK MONITORING &nbsp; | &nbsp; GO2FIELD</div>
+    </div>
+  </section>
 
-    let allTasks = [];
-    let currentBoard = "ALL";
-    let currentQuery = "";
+  <section class="kpis" id="kpiGrid"></section>
 
-    function esc(v) {
-      return String(v ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function showToast(msg) {
-      const el = document.getElementById("toast");
-      el.textContent = msg;
-      el.classList.add("show");
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 1700);
-    }
-
-    function ageShort(iso) {
-      if (!iso) return "";
-      const ms = Date.now() - new Date(iso).getTime();
-      if (Number.isNaN(ms) || ms < 0) return "";
-      const m = Math.floor(ms / 60000);
-      if (m < 60) return `${m}m`;
-      const h = Math.floor(m / 60);
-      if (h < 24) return `${h}h`;
-      return `${Math.floor(h / 24)}d`;
-    }
-
-    function setBoardFilter(board) {
-      currentBoard = board;
-      document.querySelectorAll(".nav-btn").forEach((b) => {
-        b.classList.toggle("active", b.dataset.board === board);
-      });
-      document.querySelectorAll(".f-chip").forEach((c) => {
-        c.classList.toggle("active", c.dataset.board === board);
-      });
-      renderAll();
-    }
-
-    function getFilteredTasks() {
-      const q = currentQuery.trim().toLowerCase();
-      return allTasks.filter((t) => {
-        if (currentBoard !== "ALL" && t.board !== currentBoard) return false;
-        if (!q) return true;
-        const blob = `${t.code} ${t.description} ${t.sites} ${t.leader} ${t.type} ${t.title}`.toLowerCase();
-        return blob.includes(q);
-      });
-    }
-
-    function renderAll() {
-      const boardScoped = currentBoard === "ALL"
-        ? allTasks
-        : allTasks.filter((t) => t.board === currentBoard);
-
-      document.getElementById("pillAll").textContent = allTasks.length;
-      document.getElementById("pillSabah").textContent = allTasks.filter((t) => t.board === "Sabah").length;
-      document.getElementById("pillFoc").textContent = allTasks.filter((t) => t.board === "FOC Maintenance").length;
-
-      const filtered = getFilteredTasks();
-
-      // KPI Cards
-      const kpiCards = [
-        { label: "إجمالي المهام", val: filtered.length, icon: "∑", color: "#0f172a" },
-        ...STAGES.slice(0, 4).map((st) => ({
-          label: `${st.label} (${st.ar})`,
-          val: filtered.filter((t) => t.stage === st.key).length,
-          icon: st.label[0],
-          color: st.color,
-        })),
-      ];
-
-      document.getElementById("kpiGrid").innerHTML = kpiCards.map((k) => `
-        <div class="kpi-card" style="--kpi-color:${k.color};">
-          <div>
-            <div class="kpi-label">${esc(k.label)}</div>
-            <div class="kpi-val">${k.val}</div>
-          </div>
-          <div class="kpi-icon">${esc(k.icon)}</div>
+  <section class="workspace">
+    <div class="board-panel">
+      <div class="board-head">
+        <div class="board-title"><h2>لوحة سير العمل <span style="color:#8ca0b8;font:600 10px Inter">/ TASK BOARD</span></h2><p>تابع انتقال كل مهمة بين مراحل التنفيذ الخمس</p></div>
+        <div class="filters" id="topChips">
+          <button class="filter active" data-board="ALL">الكل</button>
+          <button class="filter" data-board="Sabah">Sabah</button>
+          <button class="filter" data-board="FOC Maintenance">FOC</button>
         </div>
-      `).join("");
+      </div>
+      <div class="columns" id="columnsGrid"></div>
+      <div class="board-summary"><span><strong>متابعة مباشرة</strong><br>يتم تحديث البيانات تلقائياً كل 60 ثانية</span><span class="summary-icon">⌁</span></div>
+    </div>
 
-      // Kanban Columns
-      document.getElementById("columnsGrid").innerHTML = STAGES.map((st) => {
-        const list = filtered.filter((t) => t.stage === st.key);
-        const cardsHtml = list.length
-          ? list.map((t) => {
-              const age = ageShort(t.stage_changed_at || t.start_iso);
-              const tag = t.board === "Sabah" ? "Sabah" : "FOC";
-              return `
-                <article class="task-card">
-                  <div class="t-top">
-                    <button class="t-code" onclick="copyCode('${esc(t.code)}')" title="نسخ الكود">${esc(t.code)}</button>
-                    <div class="t-meta-right">
-                      <span class="t-board">${esc(tag)}</span>
-                      ${age ? `<span>${esc(age)}</span>` : ""}
-                    </div>
-                  </div>
-                  <div class="t-desc" onclick="this.classList.toggle('expanded')" title="اضغط لتوسيع الوصف">${esc(t.description || "-")}</div>
-                  <div class="t-info">
-                    <div class="t-line"><strong>Site:</strong> ${esc(t.sites || "-")}</div>
-                    <div class="t-line"><strong>Leader:</strong> ${esc(t.leader || "-")}</div>
-                  </div>
-                </article>
-              `;
-            }).join("")
-          : `<div class="empty-col">لا توجد مهام</div>`;
+    <aside class="side">
+      <div class="widget">
+        <h3>ملخص الإنجاز <span class="widget-sub">COMPLETION</span></h3>
+        <div class="completion"><div class="ring" id="completionRing" style="--pct:0%"><strong id="completionPct">0%</strong></div><div class="completion-text"><b id="completionCount">0 مهمة مكتملة</b><small id="remainingCount">من أصل 0 مهمة</small></div></div>
+      </div>
+      <div class="widget">
+        <h3>توزيع المراحل <span class="widget-sub">TASK STATUS</span></h3>
+        <div id="distBox"></div>
+      </div>
+      <div class="widget">
+        <h3>آخر المهام تحديثاً <span class="widget-sub">RECENT UPDATES</span></h3>
+        <div class="recent" id="recentBox"></div>
+      </div>
+    </aside>
+  </section>
+  <footer class="footer"><span>Go2Field • Field Operations Dashboard</span><span id="lastUpdate">بانتظار البيانات</span></footer>
+</main>
+</div>
+<div class="toast" id="toast"></div>
 
-        return `
-          <section class="col" data-stage="${esc(st.key)}">
-            <div class="col-head">
-              <div class="col-title">
-                <span class="col-dot"></span>
-                <span>${esc(st.label)}</span>
-              </div>
-              <span class="col-badge">${list.length}</span>
-            </div>
-            ${cardsHtml}
-          </section>
-        `;
-      }).join("");
+<script>
+const STAGES=[
+ {key:"New",label:"New",ar:"جديد",color:"#3b82f6",icon:"＋"},
+ {key:"Assigned",label:"Assigned",ar:"مُسند",color:"#eab308",icon:"⇢"},
+ {key:"Accepted",label:"Accepted",ar:"مقبول",color:"#16a34a",icon:"✓"},
+ {key:"Processing",label:"Processing",ar:"قيد التنفيذ",color:"#f97316",icon:"⚙"},
+ {key:"Done",label:"Done",ar:"مكتمل",color:"#059669",icon:"▣"}
+];
+let allTasks=[],currentBoard="ALL",currentQuery="";
+const $=id=>document.getElementById(id);
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove("show"),1800);}
+function ageShort(value){if(!value)return "";const ms=Date.now()-new Date(value).getTime();if(!Number.isFinite(ms)||ms<0)return "";const m=Math.floor(ms/60000);if(m<60)return m+"m";const h=Math.floor(m/60);if(h<24)return h+"h";return Math.floor(h/24)+"d";}
+function filteredTasks(){const q=currentQuery.trim().toLowerCase();return allTasks.filter(t=>(currentBoard==="ALL"||t.board===currentBoard)&&(!q||`${t.code||""} ${t.description||""} ${t.sites||""} ${t.leader||""} ${t.type||""} ${t.title||""}`.toLowerCase().includes(q)));}
+function setBoard(board){currentBoard=board;document.querySelectorAll("[data-board]").forEach(b=>b.classList.toggle("active",b.dataset.board===board));renderAll();}
+window.copyCode=code=>{navigator.clipboard?.writeText(code).then(()=>toast("تم نسخ الكود: "+code));};
 
-      // Stage Distribution
-      const totalForDist = Math.max(1, filtered.length);
-      document.getElementById("distBox").innerHTML = STAGES.map((st) => {
-        const c = filtered.filter((t) => t.stage === st.key).length;
-        const pct = Math.round((c / totalForDist) * 100);
-        return `
-          <div class="dist-row">
-            <div class="dist-top">
-              <span>${esc(st.label)}</span>
-              <span>${c} (${pct}%)</span>
-            </div>
-            <div class="dist-bar">
-              <div class="dist-fill" style="width:${pct}%; background:${st.color};"></div>
-            </div>
-          </div>
-        `;
-      }).join("");
+function renderAll(){
+ const tasks=filteredTasks();
+ $("pillAll").textContent=allTasks.length;
+ $("pillSabah").textContent=allTasks.filter(t=>t.board==="Sabah").length;
+ $("pillFoc").textContent=allTasks.filter(t=>t.board==="FOC Maintenance").length;
+ const kpis=[
+  {label:"إجمالي المهام",value:tasks.length,color:"#2878f0",icon:"▦",note:"ضمن نطاق العرض الحالي"},
+  ...STAGES.map(s=>({label:s.ar+" • "+s.label,value:tasks.filter(t=>t.stage===s.key).length,color:s.color,icon:s.icon,note:s.key==="Done"?"آخر 24 ساعة":"في هذه المرحلة"}))
+ ];
+ $("kpiGrid").innerHTML=kpis.map(k=>`<article class="kpi" style="--accent:${k.color}"><div class="kpi-top"><span class="kpi-label">${esc(k.label)}</span><span class="kpi-icon">${esc(k.icon)}</span></div><div class="kpi-value">${k.value}</div><div class="kpi-note">${esc(k.note)}</div></article>`).join("");
 
-      // Recent Tasks
-      const recentList = [...filtered]
-        .sort((a, b) => new Date(b.updated_at || 0) - new Date(a.updated_at || 0))
-        .slice(0, 6);
+ $("columnsGrid").innerHTML=STAGES.map(s=>{
+  const list=tasks.filter(t=>t.stage===s.key);
+  const cards=list.length?list.map(t=>{
+   const age=ageShort(t.stage_changed_at||t.start_iso);
+   const board=t.board==="Sabah"?"Sabah":t.board==="FOC Maintenance"?"FOC":(t.board||"—");
+   const safeCode=esc(t.code||"NO CODE");
+   return `<article class="task" style="--accent:${s.color}">
+    <div class="task-top"><button class="code" onclick="copyCode('${safeCode}')" title="نسخ الكود">${safeCode}</button><span class="board-tag">${esc(board)}</span></div>
+    <div class="desc" onclick="this.classList.toggle('expanded')" title="اضغط لتوسيع أو طي الوصف">${esc(t.description||t.title||"بدون وصف")}</div>
+    <div class="meta"><div><span>⌖</span><span>Site: ${esc(t.sites||"—")}</span></div><div><span>♙</span><span>Leader: ${esc(t.leader||"—")}</span></div></div>
+    <div class="task-foot"><span class="leader">${esc(t.type||"")}</span><span class="age">${esc(age)}</span></div>
+   </article>`;
+  }).join(""):`<div class="empty">لا توجد مهام في هذه المرحلة</div>`;
+  return `<section class="column" data-stage="${s.key}" style="--accent:${s.color}"><div class="col-head"><div class="col-name"><span class="col-dot"></span>${s.label}</div><span class="count">${list.length}</span></div>${cards}</section>`;
+ }).join("");
 
-      document.getElementById("recentBox").innerHTML = recentList.length
-        ? recentList.map((t) => `
-            <div class="recent-item">
-              <div class="recent-head">
-                <span>#${esc(t.code)}</span>
-                <span>${esc(t.stage)}</span>
-              </div>
-              <div class="recent-title">${esc(t.description || t.sites || "-")}</div>
-            </div>
-          `).join("")
-        : `<div class="empty-col">لا توجد بيانات حديثة</div>`;
-    }
+ const total=tasks.length,done=tasks.filter(t=>t.stage==="Done").length,pct=total?Math.round(done/total*100):0;
+ $("completionRing").style.setProperty("--pct",pct+"%");
+ $("completionPct").textContent=pct+"%";
+ $("completionCount").textContent=done+" مهمة مكتملة";
+ $("remainingCount").textContent="من أصل "+total+" مهمة";
 
-    window.copyCode = (code) => {
-      navigator.clipboard?.writeText(code).then(() => showToast(`تم نسخ ${code}`));
-    };
+ $("distBox").innerHTML=STAGES.map(s=>{const n=tasks.filter(t=>t.stage===s.key).length,p=total?Math.round(n/total*100):0;return `<div class="progress-row"><div class="progress-label"><span>${s.label}</span><span>${n} • ${p}%</span></div><div class="progress-track"><div class="progress-fill" style="width:${p}%;background:${s.color}"></div></div></div>`;}).join("");
 
-    async function fetchData(manual = false) {
-      try {
-        const res = await fetch(`./tasks_board.json?t=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) throw new Error(res.status);
-        const data = await res.json();
-        allTasks = Array.isArray(data.tasks) ? data.tasks : [];
-        const stamp = data.generated_display || "Synced";
-        document.getElementById("sideSync").textContent = `آخر تحديث: ${stamp}`;
-        renderAll();
-        if (manual) showToast("تم تحديث اللوحة");
-      } catch {
-        document.getElementById("sideSync").textContent = "بانتظار البيانات...";
-        renderAll();
-      }
-    }
-
-    document.getElementById("searchBox").addEventListener("input", (e) => {
-      currentQuery = e.target.value;
-      renderAll();
-    });
-
-    document.getElementById("sideNav").addEventListener("click", (e) => {
-      const btn = e.target.closest(".nav-btn");
-      if (btn) setBoardFilter(btn.dataset.board);
-    });
-
-    document.getElementById("topChips").addEventListener("click", (e) => {
-      const chip = e.target.closest(".f-chip");
-      if (chip) setBoardFilter(chip.dataset.board);
-    });
-
-    document.getElementById("refreshBtn").addEventListener("click", () => fetchData(true));
-
-    fetchData(false);
-    setInterval(() => fetchData(false), 60000);
-  </script>
+ const recent=[...tasks].sort((a,b)=>new Date(b.updated_at||0)-new Date(a.updated_at||0)).slice(0,5);
+ $("recentBox").innerHTML=recent.length?recent.map(t=>`<div class="recent-item"><div class="recent-line"><span>#${esc(t.code||"—")}</span><span>${esc(t.stage||"—")}</span></div><div class="recent-desc">${esc(t.description||t.sites||"بدون وصف")}</div></div>`).join(""):`<div class="empty">لا توجد بيانات حديثة</div>`;
+}
+async function fetchData(manual=false){
+ try{
+  const res=await fetch("./tasks_board.json?t="+Date.now(),{cache:"no-store"});
+  if(!res.ok)throw new Error("HTTP "+res.status);
+  const data=await res.json();
+  allTasks=Array.isArray(data.tasks)?data.tasks:[];
+  const stamp=data.generated_display||new Date().toLocaleString("ar-IQ");
+  $("sideSync").textContent="آخر تحديث: "+stamp;
+  $("lastUpdate").textContent="آخر مزامنة: "+stamp;
+  renderAll();if(manual)toast("تم تحديث البيانات بنجاح");
+ }catch(err){
+  $("sideSync").textContent="تعذر جلب tasks_board.json";
+  $("lastUpdate").textContent="تحقق من ملف البيانات أو الاتصال";
+  renderAll();if(manual)toast("تعذر تحديث البيانات — تحقق من المصدر");
+ }
+}
+$("searchBox").addEventListener("input",e=>{currentQuery=e.target.value;renderAll();});
+$("sideNav").addEventListener("click",e=>{const b=e.target.closest("[data-board]");if(b)setBoard(b.dataset.board);});
+$("topChips").addEventListener("click",e=>{const b=e.target.closest("[data-board]");if(b)setBoard(b.dataset.board);});
+$("refreshBtn").addEventListener("click",()=>fetchData(true));
+fetchData();setInterval(()=>fetchData(false),60000);
+</script>
 </body>
 </html>
