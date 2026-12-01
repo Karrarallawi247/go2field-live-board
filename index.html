@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة متابعة التاسكات — Go2Field Live Board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #070b14;
+      --bg-gradient: radial-gradient(circle at 15% 10%, rgba(59, 130, 246, 0.14), transparent 35%),
+                     radial-gradient(circle at 85% 15%, rgba(249, 115, 22, 0.12), transparent 38%),
+                     radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.10), transparent 45%);
+      --glass-bg: rgba(15, 23, 42, 0.72);
+      --glass-card: rgba(24, 35, 58, 0.78);
+      --glass-card-hover: rgba(33, 48, 79, 0.92);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+
+      --c-new: #3b82f6;       /* أزرق */
+      --c-assigned: #eab308;  /* أصفر */
+      --c-accepted: #22c55e;  /* أخضر */
+      --c-processing: #f97316;/* برتقالي */
+      --c-done: #10b981;      /* أخضر مكتمل */
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-main);
+      background-image: var(--bg-gradient);
+      color: var(--text-primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(10, 15, 29, 0.82);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 16px 24px;
+    }
+
+    .topbar-inner {
+      max-width: 1720px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(59,130,246,0.25), rgba(249,115,22,0.25));
+      border: 1px solid rgba(255,255,255,0.12);
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand h1 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+    }
+
+    .brand p {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .search-box {
+      position: relative;
+    }
+
+    .search-box input {
+      background: rgba(30, 41, 59, 0.75);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      width: 220px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-box input:focus {
+      border-color: rgba(59, 130, 246, 0.65);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.16);
+    }
+
+    .filter-pills {
+      display: flex;
+      background: rgba(30, 41, 59, 0.65);
+      padding: 3px;
+      border-radius: 11px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn.active {
+      background: rgba(59, 130, 246, 0.22);
+      color: #fff;
+      box-shadow: inset 0 0 0 1px rgba(59, 130, 246, 0.45);
+    }
+
+    .refresh-btn {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s, filter 0.2s;
+    }
+
+    .refresh-btn:hover {
+      filter: brightness(1.08);
+    }
+
+    .refresh-btn:active {
+      transform: scale(0.97);
+    }
+
+    .stats-strip {
+      max-width: 1720px;
+      margin: 18px auto 0;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+    }
+
+    .stat-chip {
+      background: var(--glass-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      backdrop-filter: blur(12px);
+    }
+
+    .stat-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      box-shadow: 0 0 10px currentColor;
+    }
+
+    .stat-count {
+      font-size: 1.15rem;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .board-wrapper {
+      max-width: 1720px;
+      margin: 18px auto 36px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(290px, 1fr));
+      gap: 16px;
+      align-items: start;
+      overflow-x: auto;
+    }
+
+    .column {
+      background: var(--glass-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 14px;
+      backdrop-filter: blur(14px);
+      min-height: 68vh;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+    }
+
+    .column[data-stage="New"] {
+      --accent: var(--c-new);
+      --accent-soft: rgba(59, 130, 246, 0.16);
+    }
+    .column[data-stage="Assigned"] {
+      --accent: var(--c-assigned);
+      --accent-soft: rgba(234, 179, 8, 0.15);
+    }
+    .column[data-stage="Accepted"] {
+      --accent: var(--c-accepted);
+      --accent-soft: rgba(34, 197, 94, 0.15);
+    }
+    .column[data-stage="Processing"] {
+      --accent: var(--c-processing);
+      --accent-soft: rgba(249, 115, 22, 0.16);
+    }
+    .column[data-stage="Done"] {
+      --accent: var(--c-done);
+      --accent-soft: rgba(16, 185, 129, 0.14);
+    }
+
+    .col-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border-right: 4px solid var(--accent);
+    }
+
+    .col-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 0.98rem;
+    }
+
+    .col-sub {
+      font-size: 0.7rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .col-badge {
+      background: var(--accent);
+      color: #070b14;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .cards-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .task-card {
+      background: var(--glass-card);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--accent);
+      border-radius: 14px;
+      padding: 13px;
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .task-card:hover {
+      transform: translateY(-2px);
+      background: var(--glass-card-hover);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .code-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 3px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .code-pill:hover {
+      border-color: var(--accent);
+    }
+
+    .board-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #f1f5f9;
+    }
+
+    .card-desc {
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: #e2e8f0;
+      background: rgba(2, 6, 23, 0.35);
+      border-radius: 10px;
+      padding: 8px 10px;
+      margin-bottom: 9px;
+      white-space: pre-line;
+      word-break: break-word;
+    }
+
+    .card-meta {
+      display: grid;
+      gap: 5px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .meta-row span:last-child {
+      color: #cbd5e1;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 14px;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      border: 1px dashed rgba(148, 163, 184, 0.16);
+      border-radius: 12px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      background: rgba(15, 23, 42, 0.95);
+      color: #fff;
+      border: 1px solid rgba(59, 130, 246, 0.5);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(12px);
+      transition: all 0.25s ease;
+      pointer-events: none;
+      z-index: 60;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 900px) {
+      .topbar { padding: 14px 16px; }
+      .stats-strip, .board-wrapper { padding: 0 14px; }
+      .search-box input { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon">📡</div>
+        <div>
+          <h1>لوحة متابعة التاسكات المباشرة</h1>
+          <p id="lastSyncText">جاري تحميل آخر تحديث...</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="search-box">
+          <input id="searchInput" type="text" placeholder="بحث بكود، موقع، وصف، مسؤول..." />
+        </div>
+
+        <div class="filter-pills" id="boardFilter">
+          <button class="filter-btn active" data-board="ALL">الكل</button>
+          <button class="filter-btn" data-board="Sabah">الصباح</button>
+          <button class="filter-btn" data-board="FOC Maintenance">FOC</button>
+        </div>
+
+        <button class="refresh-btn" id="refreshBtn" title="تحديث الآن">
+          <span>↻</span>
+          <span>تحديث</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats-strip" id="statsStrip"></section>
+
+  <main class="board-wrapper" id="boardContainer"></main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STAGES = [
+      { key: "New",        label: "New",        sub: "جديد",        color: "var(--c-new)" },
+      { key: "Assigned",   label: "Assigned",   sub: "مُسند",       color: "var(--c-assigned)" },
+      { key: "Accepted",   label: "Accepted",   sub: "مقبول",       color: "var(--c-accepted)" },
+      { key: "Processing", label: "Processing", sub: "قيد المعالجة",color: "var(--c-processing)" },
+      { key: "Done",       label: "Done",       sub: "آخر 24 ساعة", color: "var(--c-done)" },
+    ];
+
+    let allTasks = [];
+    let selectedBoard = "ALL";
+    let searchQuery = "";
+
+    function showToast(message) {
+      const el = document.getElementById("toast");
+      el.textContent = message;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getFilteredTasks() {
+      const q = searchQuery.trim().toLowerCase();
+      return allTasks.filter((t) => {
+        if (selectedBoard !== "ALL" && t.board !== selectedBoard) return false;
+        if (!q) return true;
+        const hay = `${t.code} ${t.description} ${t.sites} ${t.leader} ${t.title} ${t.type}`.toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function renderBoard() {
+      const filtered = getFilteredTasks();
+
+      const statsStrip = document.getElementById("statsStrip");
+      statsStrip.innerHTML = STAGES.map((st) => {
+        const count = filtered.filter((t) => t.stage === st.key).length;
+        return `
+          <div class="stat-chip">
+            <div class="stat-left">
+              <span class="dot" style="background:${st.color}; color:${st.color};"></span>
+              <span>${escapeHtml(st.label)}</span>
+            </div>
+            <span class="stat-count">${count}</span>
+          </div>
+        `;
+      }).join("");
+
+      const boardContainer = document.getElementById("boardContainer");
+      boardContainer.innerHTML = STAGES.map((st) => {
+        const stageTasks = filtered.filter((t) => t.stage === st.key);
+        const cardsHtml = stageTasks.length
+          ? stageTasks.map((t) => `
+              <article class="task-card">
+                <div class="card-top">
+                  <span class="code-pill" onclick="copyCode('${escapeHtml(t.code)}')" title="انسخ الكود">
+                    #${escapeHtml(t.code)}
+                  </span>
+                  <span class="board-tag">${escapeHtml(t.board === "Sabah" ? "الصباح" : "FOC")}</span>
+                </div>
+                <div class="card-desc">${escapeHtml(t.description || "-")}</div>
+                <div class="card-meta">
+                  <div class="meta-row"><span>📍 الموقع:</span><span>${escapeHtml(t.sites || "-")}</span></div>
+                  <div class="meta-row"><span>👤 المسؤول:</span><span>${escapeHtml(t.leader || "-")}</span></div>
+                  <div class="meta-row"><span>🔧 النوع:</span><span>${escapeHtml(t.type || "-")}</span></div>
+                  <div class="meta-row"><span>🕒 البدء:</span><span>${escapeHtml(t.start_date || "-")}</span></div>
+                </div>
+              </article>
+            `).join("")
+          : `<div class="empty-state">لا توجد تاسكات في ${escapeHtml(st.label)}</div>`;
+
+        return `
+          <section class="column" data-stage="${escapeHtml(st.key)}">
+            <div class="col-header">
+              <div>
+                <div class="col-title">
+                  <span>${escapeHtml(st.label)}</span>
+                </div>
+                <div class="col-sub">${escapeHtml(st.sub)}</div>
+              </div>
+              <span class="col-badge">${stageTasks.length}</span>
+            </div>
+            <div class="cards-list">${cardsHtml}</div>
+          </section>
+        `;
+      }).join("");
+    }
+
+    window.copyCode = function (code) {
+      navigator.clipboard?.writeText(code).then(() => {
+        showToast(`تم نسخ الكود: ${code}`);
+      });
+    };
+
+    async function loadBoardData(manual = false) {
+      try {
+        const res = await fetch(`./tasks_board.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allTasks = Array.isArray(data.tasks) ? data.tasks : [];
+        const syncLabel = data.generated_display || new Date().toLocaleString("ar-IQ");
+        document.getElementById("lastSyncText").textContent = `آخر مزامنة: ${syncLabel}`;
+        renderBoard();
+        if (manual) showToast("تم تحديث اللوحة");
+      } catch (err) {
+        document.getElementById("lastSyncText").textContent =
+          "بانتظار توليد ملف tasks_board.json من GitHub Actions...";
+        renderBoard();
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderBoard();
+    });
+
+    document.getElementById("boardFilter").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      selectedBoard = btn.dataset.board;
+      renderBoard();
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", () => loadBoardData(true));
+
+    loadBoardData(false);
+    setInterval(() => loadBoardData(false), 60000);
+  </script>
+</body>
+</html>
