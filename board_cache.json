@@ -1,0 +1,92 @@
+{
+  "427cb8a7-c8a1-4bb0-a284-8561167ec97c": {
+    "stage": "Processing",
+    "description": "الجامعة\nLO FAT\nFDT 12\nFAT 24/16/15/14/11/10/9/6/3\n\nType: FAT Down-(FMS) | Number of User Effected: 32",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "006a4a3d-4714-4b24-aabe-92b80b6e9605": {
+    "stage": "Assigned",
+    "description": "ربط غطاء قاعدة الكابينة بدل  المفقودة\nتم ارفاق صورة للاخراج المخزني\n\nType: Replace Damage Item / LM-(FMS)",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "2af3ff99-b68b-b3d8-45c2-5d65c724b4b0": {
+    "stage": "Assigned",
+    "description": "survey",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "df90c96f-a4ec-c1a9-1e10-49469980ca40": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "67c4ea8f-9a8e-4939-a21a-39c6f2140b9f": {
+    "stage": "Assigned",
+    "description": "استبدال غطاء هاندهول في الاحداثي\n32.04769828N,44.37716015E\nType: Civil Work-(FMS)",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "f3dcbf15-c029-463b-af3f-c8c87492a23e": {
+    "stage": "New",
+    "description": "ارجاع الدير لاين + مع ارجاع العامود الى وضعه طبيعي\nType: Civil Work-(FMS)",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "732afb5a-9473-45fd-bdf5-e9db4322ddf0": {
+    "stage": "New",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAKUFA4-RpGwy01 || RNAKUFA3-RpGwy01 fiber cut",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "5ecd287d-5ae1-4a7a-994b-3daf72c9ddf1": {
+    "stage": "Processing",
+    "description": "Task Created by: Muhammad Haydar (muhahaydar) \nقطع  اسيا  من  مكرمه  2  بورت  21و22",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "e3569662-5fb5-433e-817b-0427151b0c7f": {
+    "stage": "New",
+    "description": "Task Created by: Mustafa Mahmud al-Nasrawi (mustmahmud) \nfiber cut \n RNAMNATH-RpGwy01  - SCIS",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "aa62a626-68d3-4e3a-8341-8bd4a75669e0": {
+    "stage": "New",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAKUFA3-RpGwy01 | RNAADALA-RpGwy01  low power",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "d718a68f-d30b-421c-8cba-ea5d1fd71346": {
+    "stage": "Processing",
+    "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNAMESAN-RpGwy01 Interface Twe1/0/2(25G-RNAMKRMA-RpGwy01-TwentyFiveGigE0/0/0/23-BX): Link down",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "717a275a-1476-41fa-acef-509cae0038d9": {
+    "stage": "Assigned",
+    "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
+    "stage": "New",
+    "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
+    "stage": "New",
+    "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  },
+  "e3184291-8eef-4a05-ad11-5639a24520ac": {
+    "stage": "New",
+    "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
+    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
+    "last_seen_at": "2026-12-01T15:34:24.290100+03:00"
+  }
+}
