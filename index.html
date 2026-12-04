@@ -45,6 +45,61 @@ button{cursor:pointer}
   gap:16px;
 }
 
+/* Alert Banner */
+.alert-bar{
+  display:none;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  background:linear-gradient(90deg,#1e3a8a,#2563eb);
+  color:#fff;
+  padding:12px 18px;
+  border-radius:13px;
+  box-shadow:0 10px 25px rgba(37,99,235,.25);
+  animation:slideDown .25s ease;
+}
+.alert-bar.show{display:flex}
+.alert-bar-msg{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:13px;
+  font-weight:800;
+}
+.pulse-dot{
+  width:10px;height:10px;border-radius:50%;
+  background:#fde047;
+  box-shadow:0 0 0 0 rgba(253,224,71,.8);
+  animation:pulseRing 1.3s infinite;
+}
+.alert-close{
+  border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.15);
+  color:#fff;
+  font-size:11px;
+  font-weight:800;
+  padding:4px 10px;
+  border-radius:8px;
+}
+
+@keyframes pulseRing{
+  0%{box-shadow:0 0 0 0 rgba(253,224,71,.75)}
+  70%{box-shadow:0 0 0 9px rgba(253,224,71,0)}
+  100%{box-shadow:0 0 0 0 rgba(253,224,71,0)}
+}
+@keyframes slideDown{
+  from{opacity:0;transform:translateY(-8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes cellFlash{
+  0%,100%{background:transparent}
+  30%,70%{background:rgba(37,99,235,.16);transform:scale(1.12)}
+}
+@keyframes cardGlow{
+  0%{box-shadow:0 0 0 3px rgba(37,99,235,.45);background:#eff6ff}
+  100%{box-shadow:none;background:#fff}
+}
+
 /* Report Sheet Card */
 .report-card{
   background:var(--card);
@@ -154,6 +209,7 @@ button{cursor:pointer}
 
 .tool-btns{
   display:flex;
+  flex-wrap:wrap;
   align-items:center;
   gap:8px;
 }
@@ -169,6 +225,17 @@ button{cursor:pointer}
   transition:.15s;
 }
 .btn-soft:hover{background:#f8fafc;border-color:#cbd5e1}
+
+.btn-sound.on{
+  background:#ecfdf5;
+  border-color:#a7f3d0;
+  color:#065f46;
+}
+.btn-sound.off{
+  background:#fef2f2;
+  border-color:#fecaca;
+  color:#991b1b;
+}
 
 .btn-primary{
   border:0;
@@ -307,6 +374,10 @@ table.matrix tbody td:first-child{
   background:rgba(15,23,42,.06);
 }
 
+.num-btn.flash{
+  animation:cellFlash .9s ease 3;
+}
+
 .c-new{color:var(--c-new)}
 .c-assigned{color:var(--c-assigned)}
 .c-accepted{color:var(--c-accepted)}
@@ -416,6 +487,11 @@ table.matrix tfoot td:first-child{
   gap:6px;
 }
 
+.t-card.is-fresh{
+  border-color:#60a5fa;
+  animation:cardGlow 4s ease forwards;
+}
+
 .t-top{
   display:flex;
   align-items:center;
@@ -449,6 +525,14 @@ table.matrix tfoot td:first-child{
   border-radius:999px;
   background:#f8fafc;
   border:1px solid var(--line);
+}
+
+.t-new-tag{
+  padding:2px 7px;
+  border-radius:999px;
+  background:#dbeafe;
+  color:#1d4ed8;
+  font-weight:800;
 }
 
 .t-desc{
@@ -510,6 +594,14 @@ table.matrix tfoot td:first-child{
 <body>
 <div class="container">
 
+  <div class="alert-bar" id="alertBar">
+    <div class="alert-bar-msg">
+      <span class="pulse-dot"></span>
+      <span id="alertText">تحديث جديد في مهام النجف</span>
+    </div>
+    <button class="alert-close" id="dismissAlertBtn">إغلاق</button>
+  </div>
+
   <section class="report-card">
     <header class="report-header">
       <div class="report-title">
@@ -535,6 +627,8 @@ table.matrix tfoot td:first-child{
       </div>
 
       <div class="tool-btns">
+        <button class="btn-soft btn-sound on" id="soundToggleBtn" title="تفعيل أو كتم التنبيه الصوتي">🔔 الصوت مفعل</button>
+        <button class="btn-soft" id="testAlertBtn" title="تجربة الصوت والإشعار البصري">تجربة التنبيه</button>
         <button class="btn-soft" id="copyReportBtn">نسخ ملخص التقرير</button>
         <button class="btn-primary" id="refreshBtn">↻ تحديث</button>
       </div>
@@ -585,6 +679,8 @@ table.matrix tfoot td:first-child{
 <div class="toast" id="toast"></div>
 
 <script>
+const BASE_TITLE = "Najaf Tasks Status Report | Sabah & FOC";
+
 const STAGES = [
   { key: "New",        label: "New",        cls: "c-new" },
   { key: "Assigned",   label: "Assigned",   cls: "c-assigned" },
@@ -600,9 +696,16 @@ const ROWS = [
 
 let najafTasks = [];
 let selectedGroup = "ALL";
-let selectedCell = null; // { board, stage }
+let selectedCell = null;
 let searchQuery = "";
 let lastGenerated = "";
+
+let soundEnabled = localStorage.getItem("g2f_sound") !== "off";
+let prevSnapshot = null; // Map(code -> stage)
+let freshCodes = new Set();
+let flashedCells = new Set();
+let unreadAlerts = 0;
+let audioCtx = null;
 
 const $ = id => document.getElementById(id);
 
@@ -617,7 +720,59 @@ function toast(msg){
   el.textContent = msg;
   el.classList.add("show");
   clearTimeout(window.__toastT);
-  window.__toastT = setTimeout(() => el.classList.remove("show"), 1800);
+  window.__toastT = setTimeout(() => el.classList.remove("show"), 2000);
+}
+
+function unlockAudio(){
+  try {
+    if (!audioCtx) {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (Ctx) audioCtx = new Ctx();
+    }
+    if (audioCtx && audioCtx.state === "suspended") {
+      audioCtx.resume();
+    }
+  } catch {}
+}
+
+function playChime(){
+  if (!soundEnabled) return;
+  try {
+    unlockAudio();
+    if (!audioCtx) return;
+    const now = audioCtx.currentTime;
+    const notes = [587.33, 880]; // D5 -> A5
+    notes.forEach((freq, idx) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, now + idx * 0.14);
+      gain.gain.setValueAtTime(0.001, now + idx * 0.14);
+      gain.gain.exponentialRampToValueAtTime(0.18, now + idx * 0.14 + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.14 + 0.34);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now + idx * 0.14);
+      osc.stop(now + idx * 0.14 + 0.36);
+    });
+  } catch {}
+}
+
+function triggerVisualAndSoundAlert(message, playSound = true){
+  $("alertText").textContent = message;
+  $("alertBar").classList.add("show");
+  if (document.hidden) {
+    unreadAlerts += 1;
+    document.title = `(${unreadAlerts}) ${BASE_TITLE}`;
+  }
+  if (playSound) playChime();
+}
+
+function updateSoundButton(){
+  const btn = $("soundToggleBtn");
+  btn.textContent = soundEnabled ? "🔔 الصوت مفعل" : "🔇 الصوت مكتوم";
+  btn.classList.toggle("on", soundEnabled);
+  btn.classList.toggle("off", !soundEnabled);
 }
 
 function isNajafTask(t){
@@ -626,6 +781,64 @@ function isNajafTask(t){
     return true;
   }
   return t.board === "Sabah" || t.board === "FOC Maintenance";
+}
+
+function detectChanges(newTasks){
+  const currentMap = new Map();
+  newTasks.forEach(t => currentMap.set(String(t.code || t.id), t));
+
+  if (!prevSnapshot) {
+    prevSnapshot = new Map();
+    currentMap.forEach((t, k) => prevSnapshot.set(k, t.stage));
+    return;
+  }
+
+  const newlyAdded = [];
+  const stageMoved = [];
+  flashedCells.clear();
+
+  currentMap.forEach((t, code) => {
+    const oldStage = prevSnapshot.get(code);
+    if (!oldStage) {
+      newlyAdded.push(t);
+      freshCodes.add(code);
+      flashedCells.add(`${t.board}|${t.stage}`);
+    } else if (oldStage !== t.stage) {
+      stageMoved.push({ task: t, from: oldStage, to: t.stage });
+      freshCodes.add(code);
+      flashedCells.add(`${t.board}|${t.stage}`);
+    }
+  });
+
+  prevSnapshot = new Map();
+  currentMap.forEach((t, k) => prevSnapshot.set(k, t.stage));
+
+  if (newlyAdded.length || stageMoved.length) {
+    const parts = [];
+    if (newlyAdded.length) {
+      const sample = newlyAdded[0];
+      const bName = sample.board === "Sabah" ? "Sabah" : "FOC";
+      parts.push(
+        newlyAdded.length === 1
+          ? `مهمة جديدة (${sample.code}) في ${bName} — ${sample.stage}`
+          : `${newlyAdded.length} مهام جديدة وصلت للنجف`
+      );
+    }
+    if (stageMoved.length) {
+      const mv = stageMoved[0];
+      parts.push(
+        stageMoved.length === 1
+          ? `انتقال ${mv.task.code} إلى ${mv.to}`
+          : `تحديث حالة ${stageMoved.length} مهام`
+      );
+    }
+    triggerVisualAndSoundAlert(parts.join(" • "), true);
+    setTimeout(() => {
+      freshCodes.clear();
+      flashedCells.clear();
+      renderReport();
+    }, 15000);
+  }
 }
 
 function activeRows(){
@@ -658,7 +871,10 @@ function renderReport(){
     const cells = STAGES.map(st => {
       const count = rTasks.filter(t => t.stage === st.key).length;
       const isSelected = selectedCell && selectedCell.board === r.key && selectedCell.stage === st.key;
-      const cls = count === 0 ? "num-btn zero" : `num-btn active-num ${st.cls}${isSelected ? " selected-cell" : ""}`;
+      const isFlash = flashedCells.has(`${r.key}|${st.key}`);
+      const cls = count === 0
+        ? "num-btn zero"
+        : `num-btn active-num ${st.cls}${isSelected ? " selected-cell" : ""}${isFlash ? " flash" : ""}`;
       return `
         <td>
           <button
@@ -726,13 +942,16 @@ function renderTaskDrilldown(){
   }
 
   box.innerHTML = list.map(t => {
-    const code = esc(t.code || "—");
+    const rawCode = String(t.code || t.id || "—");
+    const code = esc(rawCode);
     const boardLbl = t.board === "Sabah" ? "Sabah" : "FOC";
+    const isFresh = freshCodes.has(rawCode);
     return `
-      <article class="t-card">
+      <article class="t-card${isFresh ? " is-fresh" : ""}">
         <div class="t-top">
           <button class="t-code" onclick="copyText('${code}')" title="نسخ الكود">${code}</button>
           <div class="t-badges">
+            ${isFresh ? `<span class="t-new-tag">جديد</span>` : ""}
             <span class="t-stage">${esc(boardLbl)}</span>
             <span class="t-stage">${esc(t.stage)}</span>
           </div>
@@ -769,7 +988,9 @@ async function loadBoard(manual = false){
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
     const raw = Array.isArray(data.tasks) ? data.tasks : [];
-    najafTasks = raw.filter(isNajafTask);
+    const filtered = raw.filter(isNajafTask);
+    detectChanges(filtered);
+    najafTasks = filtered;
     lastGenerated = data.generated_display || "";
     $("syncStamp").textContent = lastGenerated || "Synced";
     renderReport();
@@ -780,6 +1001,37 @@ async function loadBoard(manual = false){
     if (manual) toast("تعذر جلب البيانات");
   }
 }
+
+document.addEventListener("pointerdown", unlockAudio, { once: true });
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && unreadAlerts > 0) {
+    unreadAlerts = 0;
+    document.title = BASE_TITLE;
+  }
+});
+
+$("soundToggleBtn").addEventListener("click", () => {
+  unlockAudio();
+  soundEnabled = !soundEnabled;
+  localStorage.setItem("g2f_sound", soundEnabled ? "on" : "off");
+  updateSoundButton();
+  if (soundEnabled) {
+    playChime();
+    toast("تم تفعيل التنبيه الصوتي");
+  } else {
+    toast("تم كتم التنبيه الصوتي");
+  }
+});
+
+$("testAlertBtn").addEventListener("click", () => {
+  unlockAudio();
+  triggerVisualAndSoundAlert("تجربة التنبيه: هكذا سيظهر ويُسمع إشعار المهام الجديدة في النجف", true);
+});
+
+$("dismissAlertBtn").addEventListener("click", () => {
+  $("alertBar").classList.remove("show");
+});
 
 $("groupTabs").addEventListener("click", e => {
   const btn = e.target.closest(".seg-btn");
@@ -819,6 +1071,7 @@ $("searchInput").addEventListener("input", e => {
 $("refreshBtn").addEventListener("click", () => loadBoard(true));
 $("copyReportBtn").addEventListener("click", copyReportSummary);
 
+updateSoundButton();
 loadBoard(false);
 setInterval(() => loadBoard(false), 60000);
 </script>
