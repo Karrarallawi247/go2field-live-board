@@ -6,10 +6,10 @@
     "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
   },
   "006a4a3d-4714-4b24-aabe-92b80b6e9605": {
-    "stage": "Assigned",
+    "stage": "Accepted",
     "description": "ربط غطاء قاعدة الكابينة بدل  المفقودة\nتم ارفاق صورة للاخراج المخزني\n\nType: Replace Damage Item / LM-(FMS)",
-    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "stage_changed_at": "2026-12-04T20:05:00.140135+03:00",
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "2af3ff99-b68b-b3d8-45c2-5d65c724b4b0": {
     "stage": "Assigned",
@@ -33,7 +33,7 @@
     "stage": "New",
     "description": "ارجاع الدير لاين + مع ارجاع العامود الى وضعه طبيعي\nType: Civil Work-(FMS)",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "732afb5a-9473-45fd-bdf5-e9db4322ddf0": {
     "stage": "New",
@@ -57,7 +57,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAKUFA3-RpGwy01 | RNAADALA-RpGwy01  low power",
     "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "d718a68f-d30b-421c-8cba-ea5d1fd71346": {
     "stage": "Processing",
@@ -66,28 +66,28 @@
     "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
   },
   "717a275a-1476-41fa-acef-509cae0038d9": {
-    "stage": "Assigned",
+    "stage": "Processing",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01",
-    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "stage_changed_at": "2026-12-04T20:05:00.140135+03:00",
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "New",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "e3184291-8eef-4a05-ad11-5639a24520ac": {
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -102,10 +102,10 @@
     "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "6f59a01c-7d6e-4896-9b13-27e07b47bc39": {
-    "stage": "Accepted",
+    "stage": "Processing",
     "description": "اصلاح قطع الرنك وارفاق جميع الصور\nType: Fiber Cut-(FMS)",
-    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "stage_changed_at": "2026-12-04T20:05:00.140135+03:00",
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "4e4a383a-dd7f-4d72-b786-99fa20645941": {
     "stage": "New",
@@ -135,12 +135,30 @@
     "stage": "New",
     "description": "Rd-nj39",
     "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   },
   "405b48b5-a204-4fc2-828a-f25ea546de35": {
     "stage": "New",
     "description": "Task Created by: Mahmud Ahmad al-Shammari (maahmad) \nfiber  cut  from   Nidaa-2   port   40",
     "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
+  },
+  "3891767d-2d5b-010b-363c-d71fb783b520": {
+    "stage": "Processing",
+    "description": "اكمال صيانة رنك السهيليه",
+    "stage_changed_at": "2026-12-04T20:05:00.140135+03:00",
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
+  },
+  "a84dbe0d-7118-48c3-bda5-fc89bcef742f": {
+    "stage": "Accepted",
+    "description": "Task Created by: Sajjad Hadi (sajhadi) \nFiber Cut\n RNANIDA3-RpGwy01 | RNANIDA2-RpGwy01",
+    "stage_changed_at": "2026-12-04T20:05:00.140135+03:00",
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
+  },
+  "aa6de337-e563-49fb-8205-82149d492ab2": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم",
+    "stage_changed_at": "2026-12-04T20:05:00.140135+03:00",
+    "last_seen_at": "2026-12-04T20:05:00.140135+03:00"
   }
 }
