@@ -324,11 +324,9 @@ table.matrix tbody tr:hover{
 }
 
 table.matrix tbody td{
-  padding:13px 10px;
+  padding:11px 10px;
   text-align:center;
-  font-family:'Inter',sans-serif;
-  font-size:15px;
-  font-weight:800;
+  vertical-align:middle;
 }
 
 table.matrix tbody td:first-child{
@@ -347,35 +345,52 @@ table.matrix tbody td:first-child{
   margin-top:1px;
 }
 
-.num-btn{
-  border:0;
-  background:transparent;
-  font-family:'Inter',sans-serif;
-  font-size:15px;
-  font-weight:800;
-  padding:4px 10px;
-  border-radius:8px;
-  transition:transform .12s, background .12s;
+.cell-box{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
 }
 
-.num-btn.zero{
+.num-display{
+  font-family:'Inter',sans-serif;
+  font-size:16px;
+  font-weight:800;
+  line-height:1.1;
+  padding:2px 6px;
+  border-radius:6px;
+}
+
+.num-display.zero{
   color:var(--faint);
   font-weight:600;
-  cursor:default;
 }
 
-.num-btn.active-num:hover{
-  transform:scale(1.08);
-  background:rgba(15,23,42,.05);
-}
-
-.num-btn.selected-cell{
-  outline:2px solid #0f172a;
-  background:rgba(15,23,42,.06);
-}
-
-.num-btn.flash{
+.num-display.flash{
   animation:cellFlash .9s ease 3;
+}
+
+.view-btn{
+  border:1px solid #e2e8f0;
+  background:#f8fafc;
+  color:#334155;
+  font-size:10.5px;
+  font-weight:800;
+  padding:2px 9px;
+  border-radius:999px;
+  line-height:1.35;
+  transition:all .15s;
+}
+
+.view-btn:hover{
+  background:#e2e8f0;
+  color:#0f172a;
+}
+
+.view-btn.active-view{
+  background:#0f172a;
+  color:#fff;
+  border-color:#0f172a;
 }
 
 .c-new{color:var(--c-new)}
@@ -423,13 +438,19 @@ table.matrix tfoot td:first-child{
   color:var(--muted);
 }
 
-/* Drilldown Tasks Section */
+/* Drilldown Tasks Section (Hidden until requested) */
 .tasks-panel{
+  display:none;
   background:var(--card);
   border:1px solid var(--line);
   border-radius:16px;
   padding:20px 24px;
   box-shadow:0 8px 28px rgba(15,23,42,.04);
+}
+
+.tasks-panel.open{
+  display:block;
+  animation:slideDown .2s ease;
 }
 
 .tasks-head{
@@ -660,14 +681,14 @@ table.matrix tfoot td:first-child{
     </div>
   </section>
 
-  <section class="tasks-panel">
+  <section class="tasks-panel" id="tasksPanel">
     <div class="tasks-head">
       <h2>
         <span>تفاصيل مهام النجف</span>
         <span class="active-filter-pill" id="filterBadge">كل المهام</span>
       </h2>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-soft" id="clearCellBtn" style="display:none">عرض الكل</button>
+        <button class="btn-soft" id="hideDetailsBtn">إخفاء التفاصيل</button>
         <input id="searchInput" class="search-box" type="search" placeholder="بحث بكود، وصف، موقع، مسؤول...">
       </div>
     </div>
@@ -696,12 +717,13 @@ const ROWS = [
 
 let najafTasks = [];
 let selectedGroup = "ALL";
-let selectedCell = null;
+let selectedCell = null; // { board, stage }
+let detailsVisible = false;
 let searchQuery = "";
 let lastGenerated = "";
 
 let soundEnabled = localStorage.getItem("g2f_sound") !== "off";
-let prevSnapshot = null; // Map(code -> stage)
+let prevSnapshot = null;
 let freshCodes = new Set();
 let flashedCells = new Set();
 let unreadAlerts = 0;
@@ -741,7 +763,7 @@ function playChime(){
     unlockAudio();
     if (!audioCtx) return;
     const now = audioCtx.currentTime;
-    const notes = [587.33, 880]; // D5 -> A5
+    const notes = [587.33, 880];
     notes.forEach((freq, idx) => {
       const osc = audioCtx.createOscillator();
       const gain = audioCtx.createGain();
@@ -870,20 +892,18 @@ function renderReport(){
     const rTasks = najafTasks.filter(t => t.board === r.key);
     const cells = STAGES.map(st => {
       const count = rTasks.filter(t => t.stage === st.key).length;
-      const isSelected = selectedCell && selectedCell.board === r.key && selectedCell.stage === st.key;
+      const isSelected = detailsVisible && selectedCell && selectedCell.board === r.key && selectedCell.stage === st.key;
       const isFlash = flashedCells.has(`${r.key}|${st.key}`);
-      const cls = count === 0
-        ? "num-btn zero"
-        : `num-btn active-num ${st.cls}${isSelected ? " selected-cell" : ""}${isFlash ? " flash" : ""}`;
+      const numCls = `num-display ${count === 0 ? "zero" : st.cls}${isFlash ? " flash" : ""}`;
+      const actionBtn = count > 0
+        ? `<button class="view-btn${isSelected ? " active-view" : ""}" data-board="${esc(r.key)}" data-stage="${esc(st.key)}">${isSelected ? "إخفاء" : "مشاهدة"}</button>`
+        : "";
       return `
         <td>
-          <button
-            class="${cls}"
-            data-board="${esc(r.key)}"
-            data-stage="${esc(st.key)}"
-            ${count === 0 ? "disabled" : ""}
-            title="${count ? `عرض مهام ${r.title} بحالة ${st.label}` : ""}"
-          >${count}</button>
+          <div class="cell-box">
+            <span class="${numCls}">${count}</span>
+            ${actionBtn}
+          </div>
         </td>
       `;
     }).join("");
@@ -913,6 +933,13 @@ function renderReport(){
 }
 
 function renderTaskDrilldown(){
+  const panel = $("tasksPanel");
+  if (!detailsVisible) {
+    panel.classList.remove("open");
+    return;
+  }
+  panel.classList.add("open");
+
   const q = searchQuery.trim().toLowerCase();
   let list = selectedGroup === "ALL"
     ? [...najafTasks]
@@ -920,10 +947,8 @@ function renderTaskDrilldown(){
 
   if (selectedCell) {
     list = list.filter(t => t.board === selectedCell.board && t.stage === selectedCell.stage);
-    $("clearCellBtn").style.display = "inline-block";
     $("filterBadge").textContent = `${selectedCell.board === "Sabah" ? "Sabah" : "FOC"} • ${selectedCell.stage} (${list.length})`;
   } else {
-    $("clearCellBtn").style.display = "none";
     $("filterBadge").textContent = `${selectedGroup === "ALL" ? "الكل" : selectedGroup} (${list.length})`;
   }
 
@@ -1046,19 +1071,26 @@ $("groupTabs").addEventListener("click", e => {
 });
 
 $("matrixBody").addEventListener("click", e => {
-  const btn = e.target.closest(".num-btn.active-num");
+  const btn = e.target.closest(".view-btn");
   if (!btn) return;
   const b = btn.dataset.board;
   const s = btn.dataset.stage;
-  if (selectedCell && selectedCell.board === b && selectedCell.stage === s) {
+  const sameCell = detailsVisible && selectedCell && selectedCell.board === b && selectedCell.stage === s;
+  if (sameCell) {
+    detailsVisible = false;
     selectedCell = null;
   } else {
     selectedCell = { board: b, stage: s };
+    detailsVisible = true;
+    renderReport();
+    $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
   }
   renderReport();
 });
 
-$("clearCellBtn").addEventListener("click", () => {
+$("hideDetailsBtn").addEventListener("click", () => {
+  detailsVisible = false;
   selectedCell = null;
   renderReport();
 });
