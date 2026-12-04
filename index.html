@@ -24,6 +24,7 @@
   --c-accepted:#16a34a;
   --c-processing:#ea580c;
   --c-done:#059669;
+  --c-sla:#dc2626;
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -32,13 +33,13 @@ body{
   color:var(--ink);
   font-family:'Cairo','Inter',sans-serif;
   min-height:100vh;
-  padding:24px 18px 48px;
+  padding:22px 16px 48px;
 }
 button,input{font:inherit}
 button{cursor:pointer}
 
 .container{
-  max-width:1160px;
+  max-width:1180px;
   margin:0 auto;
   display:flex;
   flex-direction:column;
@@ -57,6 +58,10 @@ button{cursor:pointer}
   border-radius:13px;
   box-shadow:0 10px 25px rgba(37,99,235,.25);
   animation:slideDown .25s ease;
+}
+.alert-bar.sla-mode{
+  background:linear-gradient(90deg,#991b1b,#dc2626);
+  box-shadow:0 10px 25px rgba(220,38,38,.28);
 }
 .alert-bar.show{display:flex}
 .alert-bar-msg{
@@ -87,6 +92,10 @@ button{cursor:pointer}
   70%{box-shadow:0 0 0 9px rgba(253,224,71,0)}
   100%{box-shadow:0 0 0 0 rgba(253,224,71,0)}
 }
+@keyframes slaPulse{
+  0%,100%{opacity:1;transform:scale(1)}
+  50%{opacity:.78;transform:scale(1.03)}
+}
 @keyframes slideDown{
   from{opacity:0;transform:translateY(-8px)}
   to{opacity:1;transform:translateY(0)}
@@ -105,7 +114,7 @@ button{cursor:pointer}
   background:var(--card);
   border:1px solid var(--line);
   border-radius:16px;
-  padding:26px 30px 22px;
+  padding:24px 28px 20px;
   box-shadow:0 8px 28px rgba(15,23,42,.05);
 }
 
@@ -114,7 +123,7 @@ button{cursor:pointer}
   align-items:flex-start;
   justify-content:space-between;
   gap:16px;
-  padding-bottom:18px;
+  padding-bottom:16px;
   border-bottom:1px solid var(--line-soft);
 }
 
@@ -136,6 +145,15 @@ button{cursor:pointer}
   gap:8px;
   direction:ltr;
   text-align:left;
+}
+
+.countdown-pill{
+  background:#f1f5f9;
+  color:#334155;
+  font-weight:700;
+  padding:2px 8px;
+  border-radius:999px;
+  font-size:11px;
 }
 
 .brand-badge{
@@ -179,7 +197,7 @@ button{cursor:pointer}
   align-items:center;
   justify-content:space-between;
   gap:10px;
-  margin-top:16px;
+  margin-top:15px;
 }
 
 .seg-tabs{
@@ -211,22 +229,22 @@ button{cursor:pointer}
   display:flex;
   flex-wrap:wrap;
   align-items:center;
-  gap:8px;
+  gap:7px;
 }
 
 .btn-soft{
   border:1px solid var(--line);
   background:#fff;
   color:var(--ink);
-  font-size:12px;
+  font-size:11.5px;
   font-weight:700;
-  padding:6px 12px;
+  padding:6px 11px;
   border-radius:9px;
   transition:.15s;
 }
 .btn-soft:hover{background:#f8fafc;border-color:#cbd5e1}
 
-.btn-sound.on{
+.btn-sound.on,.btn-notif.on{
   background:#ecfdf5;
   border-color:#a7f3d0;
   color:#065f46;
@@ -252,22 +270,28 @@ button{cursor:pointer}
 /* Summary Strip */
 .mini-stats{
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(4,minmax(0,1fr));
   gap:10px;
-  margin-top:16px;
+  margin-top:15px;
 }
 
 .mini-box{
   background:#f8fafc;
   border:1px solid var(--line-soft);
   border-radius:11px;
-  padding:10px 14px;
+  padding:10px 13px;
   display:flex;
   align-items:center;
   justify-content:space-between;
 }
 
+.mini-box.sla-alert-box{
+  background:#fef2f2;
+  border-color:#fecaca;
+}
+
 .mini-box .lbl{font-size:11px;color:var(--muted);font-weight:700}
+.mini-box.sla-alert-box .lbl{color:#991b1b}
 .mini-box .val{font-family:'Inter',sans-serif;font-size:18px;font-weight:800;color:#0f172a}
 
 /* Matrix Table */
@@ -290,7 +314,7 @@ button{cursor:pointer}
 table.matrix{
   width:100%;
   border-collapse:collapse;
-  min-width:640px;
+  min-width:680px;
 }
 
 table.matrix thead th{
@@ -305,7 +329,7 @@ table.matrix thead th{
 table.matrix thead th:first-child{
   text-align:right;
   color:var(--muted);
-  width:24%;
+  width:25%;
 }
 
 .th-new{color:var(--c-new)}
@@ -324,7 +348,7 @@ table.matrix tbody tr:hover{
 }
 
 table.matrix tbody td{
-  padding:11px 10px;
+  padding:12px 8px;
   text-align:center;
   vertical-align:middle;
 }
@@ -337,6 +361,13 @@ table.matrix tbody td:first-child{
   color:#0f172a;
 }
 
+.row-head-flex{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+}
+
 .row-sub{
   display:block;
   font-size:10.5px;
@@ -345,11 +376,31 @@ table.matrix tbody td:first-child{
   margin-top:1px;
 }
 
+.row-view-btn{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  color:#334155;
+  font-size:10px;
+  font-weight:800;
+  padding:2px 8px;
+  border-radius:7px;
+  white-space:nowrap;
+}
+.row-view-btn:hover{background:#0f172a;color:#fff;border-color:#0f172a}
+.row-view-btn.active-row-view{background:#0f172a;color:#fff;border-color:#0f172a}
+
 .cell-box{
   display:inline-flex;
   flex-direction:column;
   align-items:center;
-  gap:4px;
+  gap:5px;
+}
+
+.num-row{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
 }
 
 .num-display{
@@ -370,13 +421,29 @@ table.matrix tbody td:first-child{
   animation:cellFlash .9s ease 3;
 }
 
+.sla-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:3px;
+  background:#fef2f2;
+  color:#dc2626;
+  border:1px solid #fca5a5;
+  font-size:10px;
+  font-weight:900;
+  padding:1px 6px;
+  border-radius:999px;
+  line-height:1.35;
+  animation:slaPulse 1.8s infinite;
+  white-space:nowrap;
+}
+
 .view-btn{
   border:1px solid #e2e8f0;
   background:#f8fafc;
   color:#334155;
   font-size:10.5px;
   font-weight:800;
-  padding:2px 9px;
+  padding:2px 10px;
   border-radius:999px;
   line-height:1.35;
   transition:all .15s;
@@ -405,7 +472,7 @@ table.matrix tfoot tr{
 }
 
 table.matrix tfoot td{
-  padding:13px 10px;
+  padding:13px 8px;
   text-align:center;
   font-family:'Inter','Cairo',sans-serif;
   font-size:15px;
@@ -416,6 +483,15 @@ table.matrix tfoot td:first-child{
   text-align:right;
   color:#0f172a;
   font-size:14px;
+}
+
+.foot-sla{
+  display:block;
+  font-family:'Cairo',sans-serif;
+  font-size:10px;
+  font-weight:800;
+  color:#dc2626;
+  margin-top:2px;
 }
 
 .report-footer{
@@ -438,7 +514,7 @@ table.matrix tfoot td:first-child{
   color:var(--muted);
 }
 
-/* Drilldown Tasks Section (Hidden until requested) */
+/* Drilldown Tasks Section */
 .tasks-panel{
   display:none;
   background:var(--card);
@@ -459,7 +535,7 @@ table.matrix tfoot td:first-child{
   align-items:center;
   justify-content:space-between;
   gap:12px;
-  margin-bottom:14px;
+  margin-bottom:12px;
 }
 
 .tasks-head h2{
@@ -481,20 +557,42 @@ table.matrix tfoot td:first-child{
   border:1px solid #bfdbfe;
 }
 
+.leader-bar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:6px;
+  margin-bottom:14px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--line-soft);
+}
+
+.leader-chip{
+  border:1px solid var(--line);
+  background:#f8fafc;
+  color:#475569;
+  font-size:11px;
+  font-weight:700;
+  padding:3px 10px;
+  border-radius:999px;
+}
+.leader-chip:hover{background:#e2e8f0}
+.leader-chip.active{background:#0f2942;color:#fff;border-color:#0f2942}
+
 .search-box{
   border:1px solid var(--line);
   background:#f8fafc;
   border-radius:9px;
   padding:7px 12px;
   font-size:12px;
-  width:240px;
+  width:230px;
   outline:none;
 }
 .search-box:focus{border-color:#2563eb;background:#fff}
 
 .task-list{
   display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
   gap:10px;
 }
 
@@ -506,6 +604,12 @@ table.matrix tfoot td:first-child{
   display:flex;
   flex-direction:column;
   gap:6px;
+}
+
+.t-card.is-sla{
+  border-color:#fca5a5;
+  border-right:4px solid #dc2626;
+  background:#fffbfb;
 }
 
 .t-card.is-fresh{
@@ -536,9 +640,10 @@ table.matrix tfoot td:first-child{
 .t-badges{
   display:flex;
   align-items:center;
-  gap:5px;
-  font-size:10.5px;
-  font-weight:700;
+  gap:4px;
+  flex-wrap:wrap;
+  font-size:10px;
+  font-weight:800;
 }
 
 .t-stage{
@@ -548,12 +653,28 @@ table.matrix tfoot td:first-child{
   border:1px solid var(--line);
 }
 
+.t-age{
+  padding:2px 7px;
+  border-radius:999px;
+  background:#f1f5f9;
+  color:#334155;
+  font-family:'Inter',sans-serif;
+  direction:ltr;
+}
+
+.t-sla-badge{
+  padding:2px 7px;
+  border-radius:999px;
+  background:#fee2e2;
+  color:#b91c1c;
+  border:1px solid #fca5a5;
+}
+
 .t-new-tag{
   padding:2px 7px;
   border-radius:999px;
   background:#dbeafe;
   color:#1d4ed8;
-  font-weight:800;
 }
 
 .t-desc{
@@ -605,9 +726,9 @@ table.matrix tfoot td:first-child{
 }
 .toast.show{opacity:1;transform:translateY(0)}
 
-@media(max-width:640px){
+@media(max-width:760px){
   .report-card{padding:18px 14px}
-  .mini-stats{grid-template-columns:1fr}
+  .mini-stats{grid-template-columns:repeat(2,1fr)}
   .search-box{width:100%}
 }
 </style>
@@ -631,12 +752,13 @@ table.matrix tfoot td:first-child{
           <span id="subScope">Najaf • Sabah &amp; FOC</span>
           <span>•</span>
           <span id="syncStamp">Syncing...</span>
+          <span class="countdown-pill" id="countdownPill">Next: 60s</span>
         </div>
       </div>
 
       <div class="brand-badge">
         <div class="brand-mark"><span class="tri"></span>GlobalTek</div>
-        <div class="brand-sub">Najaf Operations • Live Board</div>
+        <div class="brand-sub">Najaf Operations • SLA 24h Monitor</div>
       </div>
     </header>
 
@@ -649,6 +771,7 @@ table.matrix tfoot td:first-child{
 
       <div class="tool-btns">
         <button class="btn-soft btn-sound on" id="soundToggleBtn" title="تفعيل أو كتم التنبيه الصوتي">🔔 الصوت مفعل</button>
+        <button class="btn-soft btn-notif" id="notifToggleBtn" title="تفعيل إشعارات سطح المكتب">🖥️ إشعارات الشاشة</button>
         <button class="btn-soft" id="testAlertBtn" title="تجربة الصوت والإشعار البصري">تجربة التنبيه</button>
         <button class="btn-soft" id="copyReportBtn">نسخ ملخص التقرير</button>
         <button class="btn-primary" id="refreshBtn">↻ تحديث</button>
@@ -677,7 +800,7 @@ table.matrix tfoot td:first-child{
 
     <div class="report-footer">
       <span id="totalTasksFoot">Total Najaf tasks: 0</span>
-      <span class="by">Governorate: Najaf • Auto-refresh: 60s</span>
+      <span class="by">Governorate: Najaf • Aerial &amp; Field SLA: 24h</span>
     </div>
   </section>
 
@@ -688,10 +811,12 @@ table.matrix tfoot td:first-child{
         <span class="active-filter-pill" id="filterBadge">كل المهام</span>
       </h2>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <button class="btn-soft" id="slaOnlyBtn">⚠️ عابر SLA فقط</button>
         <button class="btn-soft" id="hideDetailsBtn">إخفاء التفاصيل</button>
         <input id="searchInput" class="search-box" type="search" placeholder="بحث بكود، وصف، موقع، مسؤول...">
       </div>
     </div>
+    <div class="leader-bar" id="leaderBar"></div>
     <div class="task-list" id="taskList"></div>
   </section>
 
@@ -701,6 +826,8 @@ table.matrix tfoot td:first-child{
 
 <script>
 const BASE_TITLE = "Najaf Tasks Status Report | Sabah & FOC";
+const SLA_HOURS = 24;
+const REFRESH_SEC = 60;
 
 const STAGES = [
   { key: "New",        label: "New",        cls: "c-new" },
@@ -717,10 +844,13 @@ const ROWS = [
 
 let najafTasks = [];
 let selectedGroup = "ALL";
-let selectedCell = null; // { board, stage }
+let selectedCell = null; // { board, stage } (stage can be null for full row)
+let selectedLeader = "ALL";
+let slaOnly = false;
 let detailsVisible = false;
 let searchQuery = "";
 let lastGenerated = "";
+let secondsLeft = REFRESH_SEC;
 
 let soundEnabled = localStorage.getItem("g2f_sound") !== "off";
 let prevSnapshot = null;
@@ -757,20 +887,20 @@ function unlockAudio(){
   } catch {}
 }
 
-function playChime(){
+function playChime(isUrgent = false){
   if (!soundEnabled) return;
   try {
     unlockAudio();
     if (!audioCtx) return;
     const now = audioCtx.currentTime;
-    const notes = [587.33, 880];
+    const notes = isUrgent ? [659.25, 523.25, 783.99] : [587.33, 880];
     notes.forEach((freq, idx) => {
       const osc = audioCtx.createOscillator();
       const gain = audioCtx.createGain();
-      osc.type = "sine";
+      osc.type = isUrgent ? "triangle" : "sine";
       osc.frequency.setValueAtTime(freq, now + idx * 0.14);
       gain.gain.setValueAtTime(0.001, now + idx * 0.14);
-      gain.gain.exponentialRampToValueAtTime(0.18, now + idx * 0.14 + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.2, now + idx * 0.14 + 0.02);
       gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.14 + 0.34);
       osc.connect(gain);
       gain.connect(audioCtx.destination);
@@ -780,14 +910,25 @@ function playChime(){
   } catch {}
 }
 
-function triggerVisualAndSoundAlert(message, playSound = true){
+function sendDesktopNotification(title, body){
+  try {
+    if ("Notification" in window && Notification.permission === "granted") {
+      new Notification(title, { body, tag: "g2f-najaf-alert" });
+    }
+  } catch {}
+}
+
+function triggerVisualAndSoundAlert(message, playSound = true, urgent = false){
+  const bar = $("alertBar");
   $("alertText").textContent = message;
-  $("alertBar").classList.add("show");
+  bar.classList.toggle("sla-mode", urgent);
+  bar.classList.add("show");
   if (document.hidden) {
     unreadAlerts += 1;
     document.title = `(${unreadAlerts}) ${BASE_TITLE}`;
+    sendDesktopNotification("Go2Field Najaf Alert", message);
   }
-  if (playSound) playChime();
+  if (playSound) playChime(urgent);
 }
 
 function updateSoundButton(){
@@ -795,6 +936,67 @@ function updateSoundButton(){
   btn.textContent = soundEnabled ? "🔔 الصوت مفعل" : "🔇 الصوت مكتوم";
   btn.classList.toggle("on", soundEnabled);
   btn.classList.toggle("off", !soundEnabled);
+}
+
+function updateNotifButton(){
+  const btn = $("notifToggleBtn");
+  if (!("Notification" in window)) {
+    btn.style.display = "none";
+    return;
+  }
+  const granted = Notification.permission === "granted";
+  btn.textContent = granted ? "🖥️ إشعارات الشاشة مفعلة" : "🖥️ تفعيل إشعارات الشاشة";
+  btn.classList.toggle("on", granted);
+}
+
+function parseStartTimestamp(t){
+  if (t.start_iso) {
+    const ms = Date.parse(t.start_iso);
+    if (Number.isFinite(ms)) return ms;
+  }
+  if (t.start_date) {
+    // Format example: "PM 01:16 01-12-2026" or "AM 08:40 23-11-2026"
+    const m = String(t.start_date).trim().match(/^(AM|PM)\s+(\d{1,2}):(\d{2})\s+(\d{2})-(\d{2})-(\d{4})$/i);
+    if (m) {
+      let hh = parseInt(m[2], 10);
+      const mm = parseInt(m[3], 10);
+      const dd = parseInt(m[4], 10);
+      const mo = parseInt(m[5], 10) - 1;
+      const yyyy = parseInt(m[6], 10);
+      const ap = m[1].toUpperCase();
+      if (ap === "PM" && hh < 12) hh += 12;
+      if (ap === "AM" && hh === 12) hh = 0;
+      const d = new Date(yyyy, mo, dd, hh, mm, 0);
+      if (!Number.isNaN(d.getTime())) return d.getTime();
+    }
+  }
+  if (t.stage_changed_at) {
+    const ms = Date.parse(t.stage_changed_at);
+    if (Number.isFinite(ms)) return ms;
+  }
+  return null;
+}
+
+function getTaskAgeHours(t){
+  const startMs = parseStartTimestamp(t);
+  if (!startMs) return 0;
+  return Math.max(0, (Date.now() - startMs) / 3600000);
+}
+
+function formatAgeLabel(hours){
+  if (!hours || hours <= 0) return "";
+  const totalMins = Math.floor(hours * 60);
+  if (totalMins < 60) return `${totalMins}m`;
+  const h = Math.floor(hours);
+  if (h < 24) return `${h}h`;
+  const d = Math.floor(h / 24);
+  const remH = h % 24;
+  return remH ? `${d}d ${remH}h` : `${d}d`;
+}
+
+function isSlaBreached(t){
+  if (!t || t.stage === "Done") return false;
+  return getTaskAgeHours(t) >= SLA_HOURS;
 }
 
 function isNajafTask(t){
@@ -812,6 +1014,14 @@ function detectChanges(newTasks){
   if (!prevSnapshot) {
     prevSnapshot = new Map();
     currentMap.forEach((t, k) => prevSnapshot.set(k, t.stage));
+    const initialBreaches = newTasks.filter(isSlaBreached);
+    if (initialBreaches.length) {
+      triggerVisualAndSoundAlert(
+        `تنبيه SLA (24h): يوجد ${initialBreaches.length} تاسك متجاوز للوقت المحدد في النجف`,
+        false,
+        true
+      );
+    }
     return;
   }
 
@@ -854,7 +1064,7 @@ function detectChanges(newTasks){
           : `تحديث حالة ${stageMoved.length} مهام`
       );
     }
-    triggerVisualAndSoundAlert(parts.join(" • "), true);
+    triggerVisualAndSoundAlert(parts.join(" • "), true, false);
     setTimeout(() => {
       freshCodes.clear();
       flashedCells.clear();
@@ -876,6 +1086,7 @@ function renderReport(){
 
   const activeCount = scopedTasks.filter(t => t.stage !== "Done").length;
   const doneCount   = scopedTasks.filter(t => t.stage === "Done").length;
+  const slaCount    = scopedTasks.filter(isSlaBreached).length;
 
   $("bannerLabel").textContent =
     selectedGroup === "ALL" ? "Najaf — Sabah & FOC" : `Najaf — ${selectedGroup}`;
@@ -886,39 +1097,68 @@ function renderReport(){
     <div class="mini-box"><span class="lbl">إجمالي مهام النجف</span><span class="val">${scopedTasks.length}</span></div>
     <div class="mini-box"><span class="lbl">قيد المتابعة</span><span class="val" style="color:var(--c-processing)">${activeCount}</span></div>
     <div class="mini-box"><span class="lbl">مكتملة (24 ساعة)</span><span class="val" style="color:var(--c-done)">${doneCount}</span></div>
+    <div class="mini-box ${slaCount ? "sla-alert-box" : ""}"><span class="lbl">عابر SLA (&gt;24h)</span><span class="val" style="color:${slaCount ? "var(--c-sla)" : "var(--muted)"}">${slaCount}</span></div>
   `;
 
   $("matrixBody").innerHTML = rows.map(r => {
     const rTasks = najafTasks.filter(t => t.board === r.key);
+    const isRowSelected = detailsVisible && selectedCell && selectedCell.board === r.key && !selectedCell.stage;
     const cells = STAGES.map(st => {
-      const count = rTasks.filter(t => t.stage === st.key).length;
+      const stageTasks = rTasks.filter(t => t.stage === st.key);
+      const count = stageTasks.length;
+      const breachedInCell = st.key !== "Done" ? stageTasks.filter(isSlaBreached).length : 0;
       const isSelected = detailsVisible && selectedCell && selectedCell.board === r.key && selectedCell.stage === st.key;
       const isFlash = flashedCells.has(`${r.key}|${st.key}`);
       const numCls = `num-display ${count === 0 ? "zero" : st.cls}${isFlash ? " flash" : ""}`;
+      const slaBadge = breachedInCell > 0
+        ? `<span class="sla-pill" title="${breachedInCell} مهام تجاوزت 24 ساعة">⚠️ عابر SLA (${breachedInCell})</span>`
+        : "";
       const actionBtn = count > 0
         ? `<button class="view-btn${isSelected ? " active-view" : ""}" data-board="${esc(r.key)}" data-stage="${esc(st.key)}">${isSelected ? "إخفاء" : "مشاهدة"}</button>`
         : "";
       return `
         <td>
           <div class="cell-box">
-            <span class="${numCls}">${count}</span>
+            <div class="num-row">
+              <span class="${numCls}">${count}</span>
+            </div>
+            ${slaBadge}
             ${actionBtn}
           </div>
         </td>
       `;
     }).join("");
 
+    const rowAllBtn = rTasks.length > 0
+      ? `<button class="row-view-btn${isRowSelected ? " active-row-view" : ""}" data-row-board="${esc(r.key)}">${isRowSelected ? "إخفاء" : `مشاهدة الكل (${rTasks.length})`}</button>`
+      : "";
+
     return `
       <tr>
-        <td>${esc(r.title)}<span class="row-sub">${esc(r.sub)}</span></td>
+        <td>
+          <div class="row-head-flex">
+            <div>
+              ${esc(r.title)}
+              <span class="row-sub">${esc(r.sub)}</span>
+            </div>
+            ${rowAllBtn}
+          </div>
+        </td>
         ${cells}
       </tr>
     `;
   }).join("");
 
   const footCells = STAGES.map(st => {
-    const sum = scopedTasks.filter(t => t.stage === st.key).length;
-    return `<td class="${sum === 0 ? "" : st.cls}" style="${sum === 0 ? "color:var(--faint)" : ""}">${sum}</td>`;
+    const stTasks = scopedTasks.filter(t => t.stage === st.key);
+    const sum = stTasks.length;
+    const sumSla = st.key !== "Done" ? stTasks.filter(isSlaBreached).length : 0;
+    return `
+      <td class="${sum === 0 ? "" : st.cls}" style="${sum === 0 ? "color:var(--faint)" : ""}">
+        ${sum}
+        ${sumSla > 0 ? `<span class="foot-sla">⚠️ ${sumSla} عابر SLA</span>` : ""}
+      </td>
+    `;
   }).join("");
 
   $("matrixFoot").innerHTML = `
@@ -928,7 +1168,7 @@ function renderReport(){
     </tr>
   `;
 
-  $("totalTasksFoot").textContent = `Total Najaf tasks: ${scopedTasks.length}`;
+  $("totalTasksFoot").textContent = `Total Najaf tasks: ${scopedTasks.length}${slaCount ? ` • SLA Breached: ${slaCount}` : ""}`;
   renderTaskDrilldown();
 }
 
@@ -941,17 +1181,44 @@ function renderTaskDrilldown(){
   panel.classList.add("open");
 
   const q = searchQuery.trim().toLowerCase();
-  let list = selectedGroup === "ALL"
+  let baseList = selectedGroup === "ALL"
     ? [...najafTasks]
     : najafTasks.filter(t => t.board === selectedGroup);
 
   if (selectedCell) {
-    list = list.filter(t => t.board === selectedCell.board && t.stage === selectedCell.stage);
-    $("filterBadge").textContent = `${selectedCell.board === "Sabah" ? "Sabah" : "FOC"} • ${selectedCell.stage} (${list.length})`;
+    baseList = baseList.filter(t =>
+      t.board === selectedCell.board && (!selectedCell.stage || t.stage === selectedCell.stage)
+    );
+    const bTitle = selectedCell.board === "Sabah" ? "Sabah" : "FOC";
+    const sTitle = selectedCell.stage ? ` • ${selectedCell.stage}` : " • الكل";
+    $("filterBadge").textContent = `${bTitle}${sTitle} (${baseList.length})`;
   } else {
-    $("filterBadge").textContent = `${selectedGroup === "ALL" ? "الكل" : selectedGroup} (${list.length})`;
+    $("filterBadge").textContent = `${selectedGroup === "ALL" ? "الكل" : selectedGroup} (${baseList.length})`;
   }
 
+  // Build quick leader chips from current baseList
+  const leaders = [...new Set(baseList.map(t => (t.leader || "").trim()).filter(v => v && v !== "No leader assigned"))];
+  const leaderBar = $("leaderBar");
+  if (leaders.length) {
+    leaderBar.style.display = "flex";
+    leaderBar.innerHTML = [
+      `<button class="leader-chip${selectedLeader === "ALL" ? " active" : ""}" data-leader="ALL">كل المسؤولين (${baseList.length})</button>`,
+      ...leaders.map(ld => {
+        const cnt = baseList.filter(t => (t.leader || "").trim() === ld).length;
+        return `<button class="leader-chip${selectedLeader === ld ? " active" : ""}" data-leader="${esc(ld)}">${esc(ld)} (${cnt})</button>`;
+      })
+    ].join("");
+  } else {
+    leaderBar.style.display = "none";
+  }
+
+  let list = [...baseList];
+  if (selectedLeader !== "ALL") {
+    list = list.filter(t => (t.leader || "").trim() === selectedLeader);
+  }
+  if (slaOnly) {
+    list = list.filter(isSlaBreached);
+  }
   if (q) {
     list = list.filter(t =>
       `${t.code || ""} ${t.description || ""} ${t.sites || ""} ${t.leader || ""} ${t.title || ""}`
@@ -960,9 +1227,13 @@ function renderTaskDrilldown(){
     );
   }
 
+  $("slaOnlyBtn").style.background = slaOnly ? "#fee2e2" : "#fff";
+  $("slaOnlyBtn").style.borderColor = slaOnly ? "#fca5a5" : "var(--line)";
+  $("slaOnlyBtn").style.color = slaOnly ? "#b91c1c" : "var(--ink)";
+
   const box = $("taskList");
   if (!list.length) {
-    box.innerHTML = `<div class="empty-msg">لا توجد مهام مطابقة للفلتر الحالي في النجف</div>`;
+    box.innerHTML = `<div class="empty-msg">لا توجد مهام مطابقة للفلتر الحالي</div>`;
     return;
   }
 
@@ -971,12 +1242,17 @@ function renderTaskDrilldown(){
     const code = esc(rawCode);
     const boardLbl = t.board === "Sabah" ? "Sabah" : "FOC";
     const isFresh = freshCodes.has(rawCode);
+    const breached = isSlaBreached(t);
+    const ageHrs = getTaskAgeHours(t);
+    const ageText = formatAgeLabel(ageHrs);
     return `
-      <article class="t-card${isFresh ? " is-fresh" : ""}">
+      <article class="t-card${breached ? " is-sla" : ""}${isFresh ? " is-fresh" : ""}">
         <div class="t-top">
           <button class="t-code" onclick="copyText('${code}')" title="نسخ الكود">${code}</button>
           <div class="t-badges">
+            ${breached ? `<span class="t-sla-badge">⚠️ عابر SLA</span>` : ""}
             ${isFresh ? `<span class="t-new-tag">جديد</span>` : ""}
+            ${ageText ? `<span class="t-age" title="مدة البقاء">${esc(ageText)}</span>` : ""}
             <span class="t-stage">${esc(boardLbl)}</span>
             <span class="t-stage">${esc(t.stage)}</span>
           </div>
@@ -1000,10 +1276,15 @@ function copyReportSummary(){
   const lines = [`Najaf Tasks Status Report (${lastGenerated || "Live"})`];
   activeRows().forEach(r => {
     const sub = najafTasks.filter(t => t.board === r.key);
-    const parts = STAGES.map(s => `${s.label}: ${sub.filter(t => t.stage === s.key).length}`);
+    const parts = STAGES.map(s => {
+      const stList = sub.filter(t => t.stage === s.key);
+      const slaN = s.key !== "Done" ? stList.filter(isSlaBreached).length : 0;
+      return `${s.label}: ${stList.length}${slaN ? ` (SLA!: ${slaN})` : ""}`;
+    });
     lines.push(`- ${r.title}: ${parts.join(" | ")}`);
   });
-  lines.push(`Total: ${scoped.length}`);
+  const totalSla = scoped.filter(isSlaBreached).length;
+  lines.push(`Total: ${scoped.length}${totalSla ? ` | SLA Breached (>24h): ${totalSla}` : ""}`);
   copyText(lines.join("\n"));
 }
 
@@ -1018,10 +1299,12 @@ async function loadBoard(manual = false){
     najafTasks = filtered;
     lastGenerated = data.generated_display || "";
     $("syncStamp").textContent = lastGenerated || "Synced";
+    secondsLeft = REFRESH_SEC;
     renderReport();
     if (manual) toast("تم تحديث التقرير");
   } catch {
     $("syncStamp").textContent = "Waiting for data...";
+    secondsLeft = REFRESH_SEC;
     renderReport();
     if (manual) toast("تعذر جلب البيانات");
   }
@@ -1042,16 +1325,28 @@ $("soundToggleBtn").addEventListener("click", () => {
   localStorage.setItem("g2f_sound", soundEnabled ? "on" : "off");
   updateSoundButton();
   if (soundEnabled) {
-    playChime();
+    playChime(false);
     toast("تم تفعيل التنبيه الصوتي");
   } else {
     toast("تم كتم التنبيه الصوتي");
   }
 });
 
+$("notifToggleBtn").addEventListener("click", async () => {
+  if (!("Notification" in window)) return;
+  const perm = await Notification.requestPermission();
+  updateNotifButton();
+  if (perm === "granted") {
+    toast("تم تفعيل إشعارات الشاشة");
+    sendDesktopNotification("Go2Field Najaf", "تم تفعيل إشعارات المهام بنجاح");
+  } else {
+    toast("لم يتم منح صلاحية الإشعارات من المتصفح");
+  }
+});
+
 $("testAlertBtn").addEventListener("click", () => {
   unlockAudio();
-  triggerVisualAndSoundAlert("تجربة التنبيه: هكذا سيظهر ويُسمع إشعار المهام الجديدة في النجف", true);
+  triggerVisualAndSoundAlert("تجربة التنبيه: هكذا يظهر ويُسمع إشعار المهام الجديدة أو تجاوز SLA", true, false);
 });
 
 $("dismissAlertBtn").addEventListener("click", () => {
@@ -1064,6 +1359,7 @@ $("groupTabs").addEventListener("click", e => {
   document.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
   btn.classList.add("active");
   selectedGroup = btn.dataset.group;
+  selectedLeader = "ALL";
   if (selectedCell && selectedGroup !== "ALL" && selectedCell.board !== selectedGroup) {
     selectedCell = null;
   }
@@ -1071,6 +1367,25 @@ $("groupTabs").addEventListener("click", e => {
 });
 
 $("matrixBody").addEventListener("click", e => {
+  const rowBtn = e.target.closest(".row-view-btn");
+  if (rowBtn) {
+    const b = rowBtn.dataset.rowBoard;
+    const sameRow = detailsVisible && selectedCell && selectedCell.board === b && !selectedCell.stage;
+    if (sameRow) {
+      detailsVisible = false;
+      selectedCell = null;
+    } else {
+      selectedCell = { board: b, stage: null };
+      selectedLeader = "ALL";
+      detailsVisible = true;
+      renderReport();
+      $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    renderReport();
+    return;
+  }
+
   const btn = e.target.closest(".view-btn");
   if (!btn) return;
   const b = btn.dataset.board;
@@ -1081,6 +1396,7 @@ $("matrixBody").addEventListener("click", e => {
     selectedCell = null;
   } else {
     selectedCell = { board: b, stage: s };
+    selectedLeader = "ALL";
     detailsVisible = true;
     renderReport();
     $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1089,9 +1405,23 @@ $("matrixBody").addEventListener("click", e => {
   renderReport();
 });
 
+$("leaderBar").addEventListener("click", e => {
+  const chip = e.target.closest(".leader-chip");
+  if (!chip) return;
+  selectedLeader = chip.dataset.leader;
+  renderTaskDrilldown();
+});
+
+$("slaOnlyBtn").addEventListener("click", () => {
+  slaOnly = !slaOnly;
+  renderTaskDrilldown();
+});
+
 $("hideDetailsBtn").addEventListener("click", () => {
   detailsVisible = false;
   selectedCell = null;
+  selectedLeader = "ALL";
+  slaOnly = false;
   renderReport();
 });
 
@@ -1104,8 +1434,17 @@ $("refreshBtn").addEventListener("click", () => loadBoard(true));
 $("copyReportBtn").addEventListener("click", copyReportSummary);
 
 updateSoundButton();
+updateNotifButton();
 loadBoard(false);
-setInterval(() => loadBoard(false), 60000);
+
+setInterval(() => {
+  secondsLeft -= 1;
+  if (secondsLeft <= 0) {
+    secondsLeft = REFRESH_SEC;
+    loadBoard(false);
+  }
+  $("countdownPill").textContent = `Next: ${secondsLeft}s`;
+}, 1000);
 </script>
 </body>
 </html>
