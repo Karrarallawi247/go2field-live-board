@@ -9,7 +9,7 @@
     "stage": "Assigned",
     "description": "ربط غطاء قاعدة الكابينة بدل  المفقودة\nتم ارفاق صورة للاخراج المخزني\n\nType: Replace Damage Item / LM-(FMS)",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "2af3ff99-b68b-b3d8-45c2-5d65c724b4b0": {
     "stage": "Assigned",
@@ -33,7 +33,7 @@
     "stage": "New",
     "description": "ارجاع الدير لاين + مع ارجاع العامود الى وضعه طبيعي\nType: Civil Work-(FMS)",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "732afb5a-9473-45fd-bdf5-e9db4322ddf0": {
     "stage": "New",
@@ -54,10 +54,10 @@
     "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
   },
   "aa62a626-68d3-4e3a-8341-8bd4a75669e0": {
-    "stage": "New",
+    "stage": "Assigned",
     "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAKUFA3-RpGwy01 | RNAADALA-RpGwy01  low power",
-    "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "d718a68f-d30b-421c-8cba-ea5d1fd71346": {
     "stage": "Processing",
@@ -69,30 +69,78 @@
     "stage": "Assigned",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "New",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "e3184291-8eef-4a05-ad11-5639a24520ac": {
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
     "description": "Task Created by: Ihab Najeeb al-Idan (inajeeb) \nيرجى إرسال فريق إلى مطار كربلاء الدولي لإصلاح الضرر الحاصل في مسار\nيرجى العلم بأن الكابل لم يتضرر، والخدمة تعمل حاليًا بصورة طبيعية. ومع ذلك، نرجو التدخل العاجل لتجنب احتمال تضرر الكابل أو انقطاع الخدمة مستقبلًا. \nمتواجدين 24 ساعة \n7748266646",
     "stage_changed_at": "2026-12-01T15:47:45.174379+03:00",
     "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
+  },
+  "3cb82a6b-8a42-e90e-6b61-a496289466d5": {
+    "stage": "Processing",
+    "description": "اكمال رنك السهيليه",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+  },
+  "6f59a01c-7d6e-4896-9b13-27e07b47bc39": {
+    "stage": "Accepted",
+    "description": "اصلاح قطع الرنك وارفاق جميع الصور\nType: Fiber Cut-(FMS)",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+  },
+  "4e4a383a-dd7f-4d72-b786-99fa20645941": {
+    "stage": "New",
+    "description": "Task Created by: Sajjad Hadi (sajhadi) \nRNAMESAN-RpGwy01 | RNAKUFA3-RpGwy01",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+  },
+  "d7523837-eca4-45a5-8a65-6ff85ded96b7": {
+    "stage": "Processing",
+    "description": "Task Created by: Sajjad Hadi (sajhadi) \nFiber Cut\n RNAMESAN-RpGwy01 | RNANJF73-RpGwy01",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+  },
+  "2dd39f92-a1fa-fb58-1cae-5c830c50acda": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+  },
+  "c8452159-991d-6e47-5660-e635ffa93f2d": {
+    "stage": "Processing",
+    "description": "كشف مسارات واشراف على صيانة مسارات حلم",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+  },
+  "82ef67d5-14dc-7692-283c-48d49c98e68a": {
+    "stage": "New",
+    "description": "Rd-nj39",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
+  },
+  "405b48b5-a204-4fc2-828a-f25ea546de35": {
+    "stage": "New",
+    "description": "Task Created by: Mahmud Ahmad al-Shammari (maahmad) \nfiber  cut  from   Nidaa-2   port   40",
+    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
+    "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   }
 }
