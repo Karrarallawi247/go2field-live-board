@@ -9,17 +9,22 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f4f6f9;
-  --card:#ffffff;
+  --bg-grad:radial-gradient(circle at 12% 8%, rgba(37,99,235,.07), transparent 36%),
+            radial-gradient(circle at 88% 12%, rgba(220,38,38,.06), transparent 34%),
+            linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+  --card:rgba(255,255,255,.94);
+  --glass-border:rgba(255,255,255,.85);
   --soft:#f8fafc;
-  --line:#e5e9f0;
-  --line-soft:#eef2f6;
+  --line:#e2e8f0;
+  --line-soft:#edf2f7;
   --ink:#1e293b;
   --heading:#0f172a;
   --muted:#64748b;
   --faint:#cbd5e1;
   --accent:#c2410c;
   --navy:#0f2942;
+  --header-tint:linear-gradient(135deg, rgba(15,41,66,.035) 0%, rgba(37,99,235,.045) 55%, rgba(220,38,38,.03) 100%);
+  --brand-glow:radial-gradient(circle, rgba(220,38,38,.14) 0%, rgba(220,38,38,0) 70%);
 
   --c-new:#2563eb;
   --c-assigned:#ca8a04;
@@ -29,10 +34,13 @@
 }
 
 body.dark{
-  --bg:#090e17;
-  --card:#111827;
+  --bg-grad:radial-gradient(circle at 14% 10%, rgba(59,130,246,.12), transparent 38%),
+            radial-gradient(circle at 86% 14%, rgba(249,115,22,.08), transparent 35%),
+            linear-gradient(180deg, #070b12 0%, #0c1320 100%);
+  --card:rgba(17,24,39,.92);
+  --glass-border:rgba(148,163,184,.14);
   --soft:#182234;
-  --line:#243044;
+  --line:#263349;
   --line-soft:#1e293b;
   --ink:#e2e8f0;
   --heading:#f8fafc;
@@ -40,19 +48,24 @@ body.dark{
   --faint:#334155;
   --accent:#fb923c;
   --navy:#1d4ed8;
+  --header-tint:linear-gradient(135deg, rgba(59,130,246,.08) 0%, rgba(15,23,42,.35) 60%, rgba(251,146,60,.06) 100%);
+  --brand-glow:radial-gradient(circle, rgba(248,113,113,.16) 0%, rgba(248,113,113,0) 72%);
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
 body{
-  background:var(--bg);
+  background:var(--bg-grad);
+  background-attachment:fixed;
   color:var(--ink);
   font-family:'Cairo','Inter',sans-serif;
   min-height:100vh;
-  padding:22px 16px 48px;
-  transition:background .2s,color .2s;
+  padding:22px 16px 52px;
+  font-variant-numeric:tabular-nums;
+  transition:background .25s ease,color .2s ease;
 }
-button,input{font:inherit}
-button{cursor:pointer}
+button,input{font:inherit;font-variant-numeric:tabular-nums}
+button{cursor:pointer;transition:transform .16s ease,background-color .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease}
+button:active{transform:scale(.97)}
 
 .container{
   max-width:1180px;
@@ -71,9 +84,9 @@ button{cursor:pointer}
   background:linear-gradient(90deg,#1e3a8a,#2563eb);
   color:#fff;
   padding:12px 18px;
-  border-radius:13px;
-  box-shadow:0 10px 25px rgba(37,99,235,.25);
-  animation:slideDown .25s ease;
+  border-radius:14px;
+  box-shadow:0 12px 28px rgba(37,99,235,.26);
+  animation:smoothEnter .28s cubic-bezier(.22,1,.36,1);
 }
 .alert-bar.show{display:flex}
 .alert-bar-msg{
@@ -90,8 +103,8 @@ button{cursor:pointer}
   animation:pulseRing 1.3s infinite;
 }
 .alert-close{
-  border:1px solid rgba(255,255,255,.3);
-  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.32);
+  background:rgba(255,255,255,.16);
   color:#fff;
   font-size:11px;
   font-weight:800;
@@ -104,8 +117,8 @@ button{cursor:pointer}
   70%{box-shadow:0 0 0 9px rgba(253,224,71,0)}
   100%{box-shadow:0 0 0 0 rgba(253,224,71,0)}
 }
-@keyframes slideDown{
-  from{opacity:0;transform:translateY(-8px)}
+@keyframes smoothEnter{
+  from{opacity:0;transform:translateY(8px)}
   to{opacity:1;transform:translateY(0)}
 }
 @keyframes cellFlash{
@@ -117,13 +130,17 @@ button{cursor:pointer}
   100%{box-shadow:none;background:var(--card)}
 }
 
-/* Report Sheet Card */
+/* Glass Report Sheet Card */
 .report-card{
   background:var(--card);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
   border:1px solid var(--line);
-  border-radius:16px;
+  outline:1px solid var(--glass-border);
+  border-radius:18px;
   padding:24px 28px 20px;
-  box-shadow:0 8px 28px rgba(15,23,42,.05);
+  box-shadow:0 12px 34px rgba(15,23,42,.06);
+  animation:smoothEnter .32s cubic-bezier(.22,1,.36,1);
 }
 
 .report-header{
@@ -131,7 +148,10 @@ button{cursor:pointer}
   align-items:flex-start;
   justify-content:space-between;
   gap:16px;
-  padding-bottom:16px;
+  padding:14px 18px 16px;
+  margin:-6px -8px 0;
+  border-radius:13px;
+  background:var(--header-tint);
   border-bottom:1px solid var(--line-soft);
 }
 
@@ -160,20 +180,32 @@ button{cursor:pointer}
   border:1px solid var(--line);
   color:var(--ink);
   font-weight:700;
-  padding:2px 8px;
+  padding:2px 9px;
   border-radius:999px;
   font-size:11px;
 }
 
 .brand-badge{
+  position:relative;
   display:flex;
   flex-direction:column;
   align-items:flex-end;
   gap:3px;
   direction:ltr;
+  padding:6px 10px;
+  border-radius:12px;
+}
+.brand-badge::before{
+  content:"";
+  position:absolute;
+  inset:-10px -14px;
+  background:var(--brand-glow);
+  pointer-events:none;
+  border-radius:999px;
 }
 
 .brand-mark{
+  position:relative;
   display:inline-flex;
   align-items:center;
   gap:7px;
@@ -193,6 +225,7 @@ button{cursor:pointer}
 }
 
 .brand-sub{
+  position:relative;
   font-family:'Inter',sans-serif;
   font-size:10px;
   color:var(--muted);
@@ -206,32 +239,32 @@ button{cursor:pointer}
   align-items:center;
   justify-content:space-between;
   gap:10px;
-  margin-top:15px;
+  margin-top:16px;
 }
 
 .seg-tabs{
   display:inline-flex;
   background:var(--soft);
   padding:3px;
-  border-radius:10px;
+  border-radius:11px;
   border:1px solid var(--line);
 }
 
 .seg-btn{
-  border:0;
+  border:1px solid transparent;
   background:transparent;
   color:var(--muted);
   font-size:12px;
   font-weight:800;
   padding:6px 14px;
   border-radius:8px;
-  transition:.15s;
 }
 
 .seg-btn.active{
   background:var(--card);
   color:var(--heading);
-  box-shadow:0 2px 6px rgba(15,23,42,.08);
+  border-color:var(--line);
+  box-shadow:0 3px 10px rgba(15,23,42,.08);
 }
 
 .tool-btns{
@@ -249,9 +282,12 @@ button{cursor:pointer}
   font-weight:700;
   padding:6px 11px;
   border-radius:9px;
-  transition:.15s;
 }
-.btn-soft:hover{background:var(--soft)}
+.btn-soft:hover{
+  background:var(--soft);
+  transform:translateY(-1px);
+  box-shadow:0 4px 12px rgba(15,23,42,.06);
+}
 
 .btn-sound.on{
   background:rgba(16,185,129,.12);
@@ -272,11 +308,11 @@ button{cursor:pointer}
   font-weight:700;
   padding:7px 14px;
   border-radius:9px;
-  transition:.15s;
+  box-shadow:0 4px 12px rgba(15,41,66,.18);
 }
-.btn-primary:hover{filter:brightness(1.12)}
+.btn-primary:hover{filter:brightness(1.12);transform:translateY(-1px)}
 
-/* Summary Strip */
+/* Summary Strip + Oldest Task */
 .mini-stats{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
@@ -287,23 +323,82 @@ button{cursor:pointer}
 .mini-box{
   background:var(--soft);
   border:1px solid var(--line-soft);
-  border-radius:11px;
+  border-radius:12px;
   padding:10px 14px;
   display:flex;
   align-items:center;
   justify-content:space-between;
+  transition:transform .16s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.mini-box:hover{
+  transform:translateY(-1px);
+  border-color:var(--line);
+  box-shadow:0 6px 16px rgba(15,23,42,.04);
 }
 
 .mini-box .lbl{font-size:11px;color:var(--muted);font-weight:700}
 .mini-box .val{font-family:'Inter',sans-serif;font-size:18px;font-weight:800;color:var(--heading)}
 
-/* Stage Ratio Bar */
-.ratio-wrap{
-  margin-top:14px;
-  padding:10px 12px;
+.oldest-strip{
+  margin-top:10px;
+  padding:9px 14px;
+  border-radius:12px;
   background:var(--soft);
   border:1px solid var(--line-soft);
-  border-radius:11px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  font-size:12px;
+}
+.oldest-meta{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+  color:var(--muted);
+  font-weight:700;
+}
+.oldest-code{
+  font-family:'Inter',monospace;
+  font-size:11.5px;
+  font-weight:800;
+  color:var(--heading);
+  background:var(--card);
+  border:1px solid var(--line);
+  padding:2px 8px;
+  border-radius:7px;
+  direction:ltr;
+}
+.oldest-age{
+  font-family:'Inter',sans-serif;
+  font-size:11px;
+  font-weight:800;
+  color:#b45309;
+  background:rgba(245,158,11,.14);
+  border:1px solid rgba(245,158,11,.3);
+  padding:2px 8px;
+  border-radius:999px;
+}
+.oldest-open-btn{
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--heading);
+  font-size:11px;
+  font-weight:800;
+  padding:4px 10px;
+  border-radius:8px;
+}
+.oldest-open-btn:hover{background:var(--heading);color:var(--card);border-color:var(--heading)}
+
+/* Stage Ratio Bar */
+.ratio-wrap{
+  margin-top:12px;
+  padding:10px 13px;
+  background:var(--soft);
+  border:1px solid var(--line-soft);
+  border-radius:12px;
 }
 .ratio-head{
   display:flex;
@@ -327,7 +422,9 @@ button{cursor:pointer}
   align-items:center;
   gap:4px;
   cursor:pointer;
+  transition:opacity .15s;
 }
+.leg-item:hover{opacity:.78}
 .leg-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
 .ratio-bar{
   height:8px;
@@ -336,9 +433,9 @@ button{cursor:pointer}
   overflow:hidden;
   display:flex;
 }
-.ratio-seg{height:100%;transition:width .25s ease}
+.ratio-seg{height:100%;transition:width .3s cubic-bezier(.22,1,.36,1)}
 
-/* Matrix Table */
+/* Matrix Table with Refined Hairline Dividers */
 .table-wrap{
   margin-top:16px;
   overflow-x:auto;
@@ -350,9 +447,9 @@ button{cursor:pointer}
   font-size:12px;
   font-weight:800;
   color:var(--accent);
-  padding-bottom:6px;
-  border-bottom:2px solid var(--accent);
-  margin-bottom:2px;
+  padding-bottom:7px;
+  border-bottom:1.5px solid var(--accent);
+  margin-bottom:0;
 }
 
 table.matrix{
@@ -367,9 +464,10 @@ table.matrix thead th{
   font-weight:800;
   padding:12px 10px;
   border-bottom:1px solid var(--line);
+  border-left:1px solid var(--line-soft);
   text-align:center;
 }
-
+table.matrix thead th:last-child{border-left:0}
 table.matrix thead th:first-child{
   text-align:right;
   color:var(--muted);
@@ -384,7 +482,7 @@ table.matrix thead th:first-child{
 
 table.matrix tbody tr{
   border-bottom:1px solid var(--line-soft);
-  transition:background .12s;
+  transition:background-color .16s ease,transform .16s ease;
 }
 
 table.matrix tbody tr:hover{
@@ -395,7 +493,9 @@ table.matrix tbody td{
   padding:12px 8px;
   text-align:center;
   vertical-align:middle;
+  border-left:1px solid var(--line-soft);
 }
+table.matrix tbody td:last-child{border-left:0}
 
 table.matrix tbody td:first-child{
   text-align:right;
@@ -450,6 +550,10 @@ table.matrix tbody td:first-child{
   line-height:1.1;
   padding:2px 6px;
   border-radius:6px;
+  transition:transform .16s ease;
+}
+table.matrix tbody tr:hover .num-display:not(.zero){
+  transform:translateY(-1px);
 }
 
 .num-display.zero{
@@ -470,11 +574,11 @@ table.matrix tbody td:first-child{
   padding:2px 10px;
   border-radius:999px;
   line-height:1.35;
-  transition:all .15s;
 }
 
 .view-btn:hover{
-  filter:brightness(.95);
+  transform:translateY(-1px);
+  box-shadow:0 3px 8px rgba(15,23,42,.08);
 }
 
 .view-btn.active-view{
@@ -490,7 +594,7 @@ table.matrix tbody td:first-child{
 .c-done{color:var(--c-done)}
 
 table.matrix tfoot tr{
-  border-top:2px solid var(--line);
+  border-top:1.5px solid var(--line);
   background:var(--soft);
 }
 
@@ -500,7 +604,9 @@ table.matrix tfoot td{
   font-family:'Inter','Cairo',sans-serif;
   font-size:15px;
   font-weight:900;
+  border-left:1px solid var(--line-soft);
 }
+table.matrix tfoot td:last-child{border-left:0}
 
 table.matrix tfoot td:first-child{
   text-align:right;
@@ -532,15 +638,18 @@ table.matrix tfoot td:first-child{
 .tasks-panel{
   display:none;
   background:var(--card);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
   border:1px solid var(--line);
-  border-radius:16px;
+  outline:1px solid var(--glass-border);
+  border-radius:18px;
   padding:20px 24px;
-  box-shadow:0 8px 28px rgba(15,23,42,.04);
+  box-shadow:0 12px 32px rgba(15,23,42,.05);
 }
 
 .tasks-panel.open{
   display:block;
-  animation:slideDown .2s ease;
+  animation:smoothEnter .26s cubic-bezier(.22,1,.36,1);
 }
 
 .tasks-head{
@@ -590,7 +699,7 @@ table.matrix tfoot td:first-child{
   padding:3px 10px;
   border-radius:999px;
 }
-.leader-chip:hover{color:var(--heading)}
+.leader-chip:hover{color:var(--heading);transform:translateY(-1px)}
 .leader-chip.active{background:var(--heading);color:var(--card);border-color:var(--heading)}
 
 .search-box{
@@ -602,24 +711,43 @@ table.matrix tfoot td:first-child{
   font-size:12px;
   width:230px;
   outline:none;
+  transition:border-color .18s ease,background-color .18s ease,box-shadow .18s ease;
 }
-.search-box:focus{border-color:var(--c-new);background:var(--card)}
+.search-box:focus{
+  border-color:var(--c-new);
+  background:var(--card);
+  box-shadow:0 0 0 3px rgba(37,99,235,.12);
+}
 
 .task-list{
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
-  gap:10px;
+  gap:11px;
 }
 
+/* Stage Accent Border + Subtle Hover Lift */
 .t-card{
   border:1px solid var(--line);
-  border-radius:12px;
+  border-right:3.5px solid var(--stage-accent, var(--line));
+  border-radius:13px;
   padding:12px 14px;
   background:var(--card);
   display:flex;
   flex-direction:column;
   gap:6px;
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  animation:smoothEnter .24s cubic-bezier(.22,1,.36,1);
 }
+.t-card:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 22px rgba(15,23,42,.07);
+}
+
+.t-card[data-stage="New"]{--stage-accent:var(--c-new)}
+.t-card[data-stage="Assigned"]{--stage-accent:var(--c-assigned)}
+.t-card[data-stage="Accepted"]{--stage-accent:var(--c-accepted)}
+.t-card[data-stage="Processing"]{--stage-accent:var(--c-processing)}
+.t-card[data-stage="Done"]{--stage-accent:var(--c-done)}
 
 .t-card.is-fresh{
   border-color:#60a5fa;
@@ -655,18 +783,26 @@ table.matrix tfoot td:first-child{
   font-weight:800;
 }
 
+/* Soft Tinted Stage Pills */
 .t-stage{
-  padding:2px 7px;
+  padding:2px 8px;
   border-radius:999px;
   background:var(--soft);
+  color:var(--ink);
   border:1px solid var(--line);
 }
+.t-stage.pill-new{background:rgba(37,99,235,.11);color:var(--c-new);border-color:rgba(37,99,235,.26)}
+.t-stage.pill-assigned{background:rgba(202,138,4,.12);color:var(--c-assigned);border-color:rgba(202,138,4,.28)}
+.t-stage.pill-accepted{background:rgba(22,163,74,.11);color:var(--c-accepted);border-color:rgba(22,163,74,.26)}
+.t-stage.pill-processing{background:rgba(234,88,12,.12);color:var(--c-processing);border-color:rgba(234,88,12,.28)}
+.t-stage.pill-done{background:rgba(5,150,105,.12);color:var(--c-done);border-color:rgba(5,150,105,.26)}
 
 .t-age{
   padding:2px 7px;
   border-radius:999px;
   background:var(--soft);
   color:var(--muted);
+  border:1px solid var(--line-soft);
   font-family:'Inter',sans-serif;
   direction:ltr;
 }
@@ -718,17 +854,19 @@ table.matrix tfoot td:first-child{
   font-size:12px;
   font-weight:700;
   padding:9px 15px;
-  border-radius:10px;
+  border-radius:11px;
+  box-shadow:0 10px 24px rgba(15,23,42,.2);
   opacity:0;
   transform:translateY(8px);
-  transition:.2s;
+  transition:opacity .2s ease,transform .2s ease;
   pointer-events:none;
   z-index:50;
 }
 .toast.show{opacity:1;transform:translateY(0)}
 
 @media(max-width:760px){
-  .report-card{padding:18px 14px}
+  .report-card{padding:18px 14px;border-radius:15px}
+  .report-header{padding:12px 12px 14px}
   .mini-stats{grid-template-columns:1fr}
   .search-box{width:100%}
 }
@@ -780,6 +918,8 @@ table.matrix tfoot td:first-child{
     </div>
 
     <div class="mini-stats" id="miniStats"></div>
+
+    <div class="oldest-strip" id="oldestStrip" style="display:none"></div>
 
     <div class="ratio-wrap">
       <div class="ratio-head">
@@ -837,12 +977,14 @@ const BASE_TITLE = "Najaf Tasks Status Report | Sabah & FOC";
 const REFRESH_SEC = 60;
 
 const STAGES = [
-  { key: "New",        label: "New",        cls: "c-new",        hex: "#2563eb", emoji: "🔵" },
-  { key: "Assigned",   label: "Assigned",   cls: "c-assigned",   hex: "#ca8a04", emoji: "🟡" },
-  { key: "Accepted",   label: "Accepted",   cls: "c-accepted",   hex: "#16a34a", emoji: "🟢" },
-  { key: "Processing", label: "Processing", cls: "c-processing", hex: "#ea580c", emoji: "🟠" },
-  { key: "Done",       label: "Done",       cls: "c-done",       hex: "#059669", emoji: "✅" },
+  { key: "New",        label: "New",        cls: "c-new",        pill: "pill-new",        hex: "#2563eb", emoji: "🔵" },
+  { key: "Assigned",   label: "Assigned",   cls: "c-assigned",   pill: "pill-assigned",   hex: "#ca8a04", emoji: "🟡" },
+  { key: "Accepted",   label: "Accepted",   cls: "c-accepted",   pill: "pill-accepted",   hex: "#16a34a", emoji: "🟢" },
+  { key: "Processing", label: "Processing", cls: "c-processing", pill: "pill-processing", hex: "#ea580c", emoji: "🟠" },
+  { key: "Done",       label: "Done",       cls: "c-done",       pill: "pill-done",       hex: "#059669", emoji: "✅" },
 ];
+
+const STAGE_META = Object.fromEntries(STAGES.map(s => [s.key, s]));
 
 const ROWS = [
   { key: "Sabah",           title: "Sabah", sub: "GT-FTTH Fiber Maintenance" },
@@ -880,6 +1022,49 @@ function toast(msg){
   el.classList.add("show");
   clearTimeout(window.__toastT);
   window.__toastT = setTimeout(() => el.classList.remove("show"), 2000);
+}
+
+/* URL Filter State Persistence */
+function loadUrlState(){
+  const params = new URLSearchParams(window.location.search);
+  const g = params.get("group");
+  if (g === "Sabah" || g === "FOC Maintenance" || g === "ALL") {
+    selectedGroup = g;
+  }
+  const board = params.get("board");
+  const stage = params.get("stage");
+  const open = params.get("open");
+  if (open === "1" || board || stage) {
+    detailsVisible = true;
+    if (board || stage) {
+      selectedCell = {
+        board: board || null,
+        stage: stage || null
+      };
+    }
+  }
+  const leader = params.get("leader");
+  if (leader) selectedLeader = leader;
+  const q = params.get("q");
+  if (q) {
+    searchQuery = q;
+    $("searchInput").value = q;
+  }
+}
+
+function syncUrlState(){
+  const params = new URLSearchParams();
+  if (selectedGroup !== "ALL") params.set("group", selectedGroup);
+  if (detailsVisible) {
+    params.set("open", "1");
+    if (selectedCell?.board) params.set("board", selectedCell.board);
+    if (selectedCell?.stage) params.set("stage", selectedCell.stage);
+    if (selectedLeader !== "ALL") params.set("leader", selectedLeader);
+  }
+  if (searchQuery.trim()) params.set("q", searchQuery.trim());
+  const qs = params.toString();
+  const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+  window.history.replaceState(null, "", nextUrl);
 }
 
 function applyTheme(){
@@ -939,16 +1124,56 @@ function updateSoundButton(){
   btn.classList.toggle("off", !soundEnabled);
 }
 
-function getTaskAgeLabel(t){
+function parseTimestamp(t){
   const raw = t.start_iso || t.stage_changed_at;
-  if (!raw) return "";
-  const ms = Date.now() - Date.parse(raw);
-  if (!Number.isFinite(ms) || ms < 0) return "";
-  const mins = Math.floor(ms / 60000);
+  if (raw) {
+    const ms = Date.parse(raw);
+    if (Number.isFinite(ms)) return ms;
+  }
+  if (t.start_date) {
+    const m = String(t.start_date).trim().match(/^(AM|PM)\s+(\d{1,2}):(\d{2})\s+(\d{2})-(\d{2})-(\d{4})$/i);
+    if (m) {
+      let hh = parseInt(m[2], 10);
+      const mm = parseInt(m[3], 10);
+      const dd = parseInt(m[4], 10);
+      const mo = parseInt(m[5], 10) - 1;
+      const yyyy = parseInt(m[6], 10);
+      const ap = m[1].toUpperCase();
+      if (ap === "PM" && hh < 12) hh += 12;
+      if (ap === "AM" && hh === 12) hh = 0;
+      const d = new Date(yyyy, mo, dd, hh, mm, 0);
+      if (!Number.isNaN(d.getTime())) return d.getTime();
+    }
+  }
+  return null;
+}
+
+function getTaskAgeLabel(t){
+  const ms = parseTimestamp(t);
+  if (!ms) return "";
+  const diff = Date.now() - ms;
+  if (!Number.isFinite(diff) || diff < 0) return "";
+  const mins = Math.floor(diff / 60000);
   if (mins < 60) return `${mins}m`;
   const hrs = Math.floor(mins / 60);
   if (hrs < 24) return `${hrs}h`;
-  return `${Math.floor(hrs / 24)}d`;
+  const days = Math.floor(hrs / 24);
+  const remH = hrs % 24;
+  return remH ? `${days}d ${remH}h` : `${days}d`;
+}
+
+function getOldestOpenTask(tasks){
+  const openTasks = tasks.filter(t => t.stage !== "Done");
+  let oldest = null;
+  let oldestMs = Infinity;
+  for (const t of openTasks) {
+    const ts = parseTimestamp(t);
+    if (ts && ts < oldestMs) {
+      oldestMs = ts;
+      oldest = t;
+    }
+  }
+  return oldest;
 }
 
 function isNajafTask(t){
@@ -1023,6 +1248,12 @@ function activeRows(){
 }
 
 function renderReport(){
+  syncUrlState();
+
+  document.querySelectorAll("#groupTabs .seg-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.group === selectedGroup);
+  });
+
   const rows = activeRows();
   const scopedTasks = selectedGroup === "ALL"
     ? najafTasks
@@ -1041,6 +1272,35 @@ function renderReport(){
     <div class="mini-box"><span class="lbl">قيد المتابعة</span><span class="val" style="color:var(--c-processing)">${activeCount}</span></div>
     <div class="mini-box"><span class="lbl">مكتملة (24 ساعة)</span><span class="val" style="color:var(--c-done)">${doneCount}</span></div>
   `;
+
+  // Oldest Open Task Strip
+  const oldest = getOldestOpenTask(scopedTasks);
+  const oldestStrip = $("oldestStrip");
+  if (oldest) {
+    const ageLbl = getTaskAgeLabel(oldest);
+    oldestStrip.style.display = "flex";
+    oldestStrip.innerHTML = `
+      <div class="oldest-meta">
+        <span>⏳ أطول مهمة مفتوحة:</span>
+        <span class="oldest-code">${esc(oldest.code || oldest.id || "—")}</span>
+        ${ageLbl ? `<span class="oldest-age">${esc(ageLbl)}</span>` : ""}
+        <span>${esc(oldest.board === "Sabah" ? "Sabah" : "FOC")} • ${esc(oldest.stage || "")}</span>
+        <span>${esc(oldest.sites || "")}</span>
+      </div>
+      <button class="oldest-open-btn" id="jumpOldestBtn">فتح المهمة</button>
+    `;
+    $("jumpOldestBtn").onclick = () => {
+      selectedCell = { board: oldest.board, stage: oldest.stage };
+      selectedLeader = "ALL";
+      searchQuery = String(oldest.code || "");
+      $("searchInput").value = searchQuery;
+      detailsVisible = true;
+      renderReport();
+      $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+  } else {
+    oldestStrip.style.display = "none";
+  }
 
   // Ratio bar
   const totalForRatio = Math.max(1, scopedTasks.length);
@@ -1138,6 +1398,10 @@ function renderTaskDrilldown(){
   }
 
   const leaders = [...new Set(baseList.map(t => (t.leader || "").trim()).filter(v => v && v !== "No leader assigned"))];
+  if (selectedLeader !== "ALL" && !leaders.includes(selectedLeader)) {
+    selectedLeader = "ALL";
+  }
+
   const leaderBar = $("leaderBar");
   if (leaders.length) {
     leaderBar.style.display = "flex";
@@ -1174,17 +1438,19 @@ function renderTaskDrilldown(){
     const rawCode = String(t.code || t.id || "—");
     const code = esc(rawCode);
     const boardLbl = t.board === "Sabah" ? "Sabah" : "FOC";
+    const stageKey = t.stage || "New";
+    const meta = STAGE_META[stageKey] || STAGE_META.New;
     const isFresh = freshCodes.has(rawCode);
     const ageText = getTaskAgeLabel(t);
     return `
-      <article class="t-card${isFresh ? " is-fresh" : ""}">
+      <article class="t-card${isFresh ? " is-fresh" : ""}" data-stage="${esc(stageKey)}">
         <div class="t-top">
           <button class="t-code" onclick="copyText('${code}')" title="نسخ الكود">${code}</button>
           <div class="t-badges">
             ${isFresh ? `<span class="t-new-tag">جديد</span>` : ""}
             ${ageText ? `<span class="t-age">${esc(ageText)}</span>` : ""}
             <span class="t-stage">${esc(boardLbl)}</span>
-            <span class="t-stage">${esc(t.stage)}</span>
+            <span class="t-stage ${esc(meta.pill)}">${esc(stageKey)}</span>
           </div>
         </div>
         <div class="t-desc">${esc(t.description || t.title || "-")}</div>
@@ -1287,8 +1553,6 @@ $("ratioLegend").addEventListener("click", e => {
 $("groupTabs").addEventListener("click", e => {
   const btn = e.target.closest(".seg-btn");
   if (!btn) return;
-  document.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
-  btn.classList.add("active");
   selectedGroup = btn.dataset.group;
   selectedLeader = "ALL";
   if (selectedCell && selectedCell.board && selectedGroup !== "ALL" && selectedCell.board !== selectedGroup) {
@@ -1340,6 +1604,7 @@ $("leaderBar").addEventListener("click", e => {
   const chip = e.target.closest(".leader-chip");
   if (!chip) return;
   selectedLeader = chip.dataset.leader;
+  syncUrlState();
   renderTaskDrilldown();
 });
 
@@ -1352,12 +1617,14 @@ $("hideDetailsBtn").addEventListener("click", () => {
 
 $("searchInput").addEventListener("input", e => {
   searchQuery = e.target.value;
+  syncUrlState();
   renderTaskDrilldown();
 });
 
 $("refreshBtn").addEventListener("click", () => loadBoard(true));
 $("copyReportBtn").addEventListener("click", copyReportSummary);
 
+loadUrlState();
 applyTheme();
 updateSoundButton();
 loadBoard(false);
