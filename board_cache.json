@@ -33,7 +33,7 @@
     "stage": "New",
     "description": "ارجاع الدير لاين + مع ارجاع العامود الى وضعه طبيعي\nType: Civil Work-(FMS)",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "732afb5a-9473-45fd-bdf5-e9db4322ddf0": {
     "stage": "New",
@@ -57,7 +57,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAKUFA3-RpGwy01 | RNAADALA-RpGwy01  low power",
     "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "d718a68f-d30b-421c-8cba-ea5d1fd71346": {
     "stage": "Processing",
@@ -69,25 +69,25 @@
     "stage": "New",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "New",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "e3184291-8eef-4a05-ad11-5639a24520ac": {
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -105,7 +105,7 @@
     "stage": "Assigned",
     "description": "اصلاح قطع الرنك وارفاق جميع الصور\nType: Fiber Cut-(FMS)",
     "stage_changed_at": "2026-12-05T02:49:08.281795+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "4e4a383a-dd7f-4d72-b786-99fa20645941": {
     "stage": "New",
@@ -135,13 +135,13 @@
     "stage": "New",
     "description": "Rd-nj39",
     "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "405b48b5-a204-4fc2-828a-f25ea546de35": {
     "stage": "New",
     "description": "Task Created by: Mahmud Ahmad al-Shammari (maahmad) \nfiber  cut  from   Nidaa-2   port   40",
     "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   },
   "3891767d-2d5b-010b-363c-d71fb783b520": {
     "stage": "Processing",
@@ -171,6 +171,12 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-05T05:07:27.839587+03:00"
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
+  },
+  "076b3945-dd41-424d-b27d-2708f5c2fe66": {
+    "stage": "New",
+    "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nيرجى ارسال فني  الى نجف دتا سنتر مع اخذ بكتيله ملتي مود \n DNANJDC2-DisSw02 | DNANJDC2-NtCor02 \nلتجيك الربط بين الكور 2 بورت 49 و الدستريبوشن سوج يورت 31",
+    "stage_changed_at": "2026-12-05T07:45:50.619095+03:00",
+    "last_seen_at": "2026-12-05T07:45:50.619095+03:00"
   }
 }
