@@ -11,9 +11,11 @@
 :root{
   --bg:#f4f6f9;
   --card:#ffffff;
+  --soft:#f8fafc;
   --line:#e5e9f0;
   --line-soft:#eef2f6;
   --ink:#1e293b;
+  --heading:#0f172a;
   --muted:#64748b;
   --faint:#cbd5e1;
   --accent:#c2410c;
@@ -24,7 +26,20 @@
   --c-accepted:#16a34a;
   --c-processing:#ea580c;
   --c-done:#059669;
-  --c-sla:#dc2626;
+}
+
+body.dark{
+  --bg:#090e17;
+  --card:#111827;
+  --soft:#182234;
+  --line:#243044;
+  --line-soft:#1e293b;
+  --ink:#e2e8f0;
+  --heading:#f8fafc;
+  --muted:#94a3b8;
+  --faint:#334155;
+  --accent:#fb923c;
+  --navy:#1d4ed8;
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -34,6 +49,7 @@ body{
   font-family:'Cairo','Inter',sans-serif;
   min-height:100vh;
   padding:22px 16px 48px;
+  transition:background .2s,color .2s;
 }
 button,input{font:inherit}
 button{cursor:pointer}
@@ -58,10 +74,6 @@ button{cursor:pointer}
   border-radius:13px;
   box-shadow:0 10px 25px rgba(37,99,235,.25);
   animation:slideDown .25s ease;
-}
-.alert-bar.sla-mode{
-  background:linear-gradient(90deg,#991b1b,#dc2626);
-  box-shadow:0 10px 25px rgba(220,38,38,.28);
 }
 .alert-bar.show{display:flex}
 .alert-bar-msg{
@@ -92,21 +104,17 @@ button{cursor:pointer}
   70%{box-shadow:0 0 0 9px rgba(253,224,71,0)}
   100%{box-shadow:0 0 0 0 rgba(253,224,71,0)}
 }
-@keyframes slaPulse{
-  0%,100%{opacity:1;transform:scale(1)}
-  50%{opacity:.78;transform:scale(1.03)}
-}
 @keyframes slideDown{
   from{opacity:0;transform:translateY(-8px)}
   to{opacity:1;transform:translateY(0)}
 }
 @keyframes cellFlash{
   0%,100%{background:transparent}
-  30%,70%{background:rgba(37,99,235,.16);transform:scale(1.12)}
+  30%,70%{background:rgba(37,99,235,.18);transform:scale(1.12)}
 }
 @keyframes cardGlow{
-  0%{box-shadow:0 0 0 3px rgba(37,99,235,.45);background:#eff6ff}
-  100%{box-shadow:none;background:#fff}
+  0%{box-shadow:0 0 0 3px rgba(37,99,235,.45);background:rgba(37,99,235,.08)}
+  100%{box-shadow:none;background:var(--card)}
 }
 
 /* Report Sheet Card */
@@ -130,7 +138,7 @@ button{cursor:pointer}
 .report-title h1{
   font-size:22px;
   font-weight:900;
-  color:#0f172a;
+  color:var(--heading);
   line-height:1.25;
 }
 
@@ -148,8 +156,9 @@ button{cursor:pointer}
 }
 
 .countdown-pill{
-  background:#f1f5f9;
-  color:#334155;
+  background:var(--soft);
+  border:1px solid var(--line);
+  color:var(--ink);
   font-weight:700;
   padding:2px 8px;
   border-radius:999px;
@@ -202,7 +211,7 @@ button{cursor:pointer}
 
 .seg-tabs{
   display:inline-flex;
-  background:#f1f5f9;
+  background:var(--soft);
   padding:3px;
   border-radius:10px;
   border:1px solid var(--line);
@@ -220,9 +229,9 @@ button{cursor:pointer}
 }
 
 .seg-btn.active{
-  background:#fff;
-  color:#0f172a;
-  box-shadow:0 2px 6px rgba(15,23,42,.07);
+  background:var(--card);
+  color:var(--heading);
+  box-shadow:0 2px 6px rgba(15,23,42,.08);
 }
 
 .tool-btns{
@@ -234,7 +243,7 @@ button{cursor:pointer}
 
 .btn-soft{
   border:1px solid var(--line);
-  background:#fff;
+  background:var(--card);
   color:var(--ink);
   font-size:11.5px;
   font-weight:700;
@@ -242,17 +251,17 @@ button{cursor:pointer}
   border-radius:9px;
   transition:.15s;
 }
-.btn-soft:hover{background:#f8fafc;border-color:#cbd5e1}
+.btn-soft:hover{background:var(--soft)}
 
-.btn-sound.on,.btn-notif.on{
-  background:#ecfdf5;
-  border-color:#a7f3d0;
-  color:#065f46;
+.btn-sound.on{
+  background:rgba(16,185,129,.12);
+  border-color:rgba(16,185,129,.35);
+  color:#059669;
 }
 .btn-sound.off{
-  background:#fef2f2;
-  border-color:#fecaca;
-  color:#991b1b;
+  background:rgba(239,68,68,.12);
+  border-color:rgba(239,68,68,.35);
+  color:#dc2626;
 }
 
 .btn-primary{
@@ -265,38 +274,73 @@ button{cursor:pointer}
   border-radius:9px;
   transition:.15s;
 }
-.btn-primary:hover{filter:brightness(1.1)}
+.btn-primary:hover{filter:brightness(1.12)}
 
 /* Summary Strip */
 .mini-stats{
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:10px;
   margin-top:15px;
 }
 
 .mini-box{
-  background:#f8fafc;
+  background:var(--soft);
   border:1px solid var(--line-soft);
   border-radius:11px;
-  padding:10px 13px;
+  padding:10px 14px;
   display:flex;
   align-items:center;
   justify-content:space-between;
 }
 
-.mini-box.sla-alert-box{
-  background:#fef2f2;
-  border-color:#fecaca;
-}
-
 .mini-box .lbl{font-size:11px;color:var(--muted);font-weight:700}
-.mini-box.sla-alert-box .lbl{color:#991b1b}
-.mini-box .val{font-family:'Inter',sans-serif;font-size:18px;font-weight:800;color:#0f172a}
+.mini-box .val{font-family:'Inter',sans-serif;font-size:18px;font-weight:800;color:var(--heading)}
+
+/* Stage Ratio Bar */
+.ratio-wrap{
+  margin-top:14px;
+  padding:10px 12px;
+  background:var(--soft);
+  border:1px solid var(--line-soft);
+  border-radius:11px;
+}
+.ratio-head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  font-size:11px;
+  font-weight:700;
+  color:var(--muted);
+  margin-bottom:7px;
+}
+.ratio-legend{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  font-family:'Inter','Cairo',sans-serif;
+}
+.leg-item{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  cursor:pointer;
+}
+.leg-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.ratio-bar{
+  height:8px;
+  border-radius:999px;
+  background:var(--line);
+  overflow:hidden;
+  display:flex;
+}
+.ratio-seg{height:100%;transition:width .25s ease}
 
 /* Matrix Table */
 .table-wrap{
-  margin-top:18px;
+  margin-top:16px;
   overflow-x:auto;
 }
 
@@ -314,7 +358,7 @@ button{cursor:pointer}
 table.matrix{
   width:100%;
   border-collapse:collapse;
-  min-width:680px;
+  min-width:660px;
 }
 
 table.matrix thead th{
@@ -322,7 +366,7 @@ table.matrix thead th{
   font-size:12px;
   font-weight:800;
   padding:12px 10px;
-  border-bottom:1px solid #cbd5e1;
+  border-bottom:1px solid var(--line);
   text-align:center;
 }
 
@@ -344,7 +388,7 @@ table.matrix tbody tr{
 }
 
 table.matrix tbody tr:hover{
-  background:#f8fafc;
+  background:var(--soft);
 }
 
 table.matrix tbody td{
@@ -358,7 +402,7 @@ table.matrix tbody td:first-child{
   font-family:'Cairo','Inter',sans-serif;
   font-size:13.5px;
   font-weight:800;
-  color:#0f172a;
+  color:var(--heading);
 }
 
 .row-head-flex{
@@ -377,29 +421,25 @@ table.matrix tbody td:first-child{
 }
 
 .row-view-btn{
-  border:1px solid #cbd5e1;
-  background:#fff;
-  color:#334155;
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--ink);
   font-size:10px;
   font-weight:800;
   padding:2px 8px;
   border-radius:7px;
   white-space:nowrap;
 }
-.row-view-btn:hover{background:#0f172a;color:#fff;border-color:#0f172a}
-.row-view-btn.active-row-view{background:#0f172a;color:#fff;border-color:#0f172a}
+.row-view-btn:hover,.row-view-btn.active-row-view{
+  background:var(--heading);
+  color:var(--card);
+  border-color:var(--heading);
+}
 
 .cell-box{
   display:inline-flex;
   flex-direction:column;
   align-items:center;
-  gap:5px;
-}
-
-.num-row{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
   gap:5px;
 }
 
@@ -421,26 +461,10 @@ table.matrix tbody td:first-child{
   animation:cellFlash .9s ease 3;
 }
 
-.sla-pill{
-  display:inline-flex;
-  align-items:center;
-  gap:3px;
-  background:#fef2f2;
-  color:#dc2626;
-  border:1px solid #fca5a5;
-  font-size:10px;
-  font-weight:900;
-  padding:1px 6px;
-  border-radius:999px;
-  line-height:1.35;
-  animation:slaPulse 1.8s infinite;
-  white-space:nowrap;
-}
-
 .view-btn{
-  border:1px solid #e2e8f0;
-  background:#f8fafc;
-  color:#334155;
+  border:1px solid var(--line);
+  background:var(--soft);
+  color:var(--ink);
   font-size:10.5px;
   font-weight:800;
   padding:2px 10px;
@@ -450,14 +474,13 @@ table.matrix tbody td:first-child{
 }
 
 .view-btn:hover{
-  background:#e2e8f0;
-  color:#0f172a;
+  filter:brightness(.95);
 }
 
 .view-btn.active-view{
-  background:#0f172a;
-  color:#fff;
-  border-color:#0f172a;
+  background:var(--heading);
+  color:var(--card);
+  border-color:var(--heading);
 }
 
 .c-new{color:var(--c-new)}
@@ -467,8 +490,8 @@ table.matrix tbody td:first-child{
 .c-done{color:var(--c-done)}
 
 table.matrix tfoot tr{
-  border-top:2px solid #94a3b8;
-  background:#fafbfd;
+  border-top:2px solid var(--line);
+  background:var(--soft);
 }
 
 table.matrix tfoot td{
@@ -481,17 +504,8 @@ table.matrix tfoot td{
 
 table.matrix tfoot td:first-child{
   text-align:right;
-  color:#0f172a;
+  color:var(--heading);
   font-size:14px;
-}
-
-.foot-sla{
-  display:block;
-  font-family:'Cairo',sans-serif;
-  font-size:10px;
-  font-weight:800;
-  color:#dc2626;
-  margin-top:2px;
 }
 
 .report-footer{
@@ -506,7 +520,7 @@ table.matrix tfoot td:first-child{
   font-family:'Inter','Cairo',sans-serif;
   font-size:12px;
   font-weight:700;
-  color:#334155;
+  color:var(--ink);
 }
 
 .report-footer .by{
@@ -541,7 +555,7 @@ table.matrix tfoot td:first-child{
 .tasks-head h2{
   font-size:15px;
   font-weight:900;
-  color:#0f172a;
+  color:var(--heading);
   display:flex;
   align-items:center;
   gap:8px;
@@ -550,11 +564,11 @@ table.matrix tfoot td:first-child{
 .active-filter-pill{
   font-size:11px;
   font-weight:700;
-  background:#eff6ff;
-  color:#1d4ed8;
+  background:rgba(37,99,235,.12);
+  color:var(--c-new);
   padding:2px 9px;
   border-radius:999px;
-  border:1px solid #bfdbfe;
+  border:1px solid rgba(37,99,235,.25);
 }
 
 .leader-bar{
@@ -569,26 +583,27 @@ table.matrix tfoot td:first-child{
 
 .leader-chip{
   border:1px solid var(--line);
-  background:#f8fafc;
-  color:#475569;
+  background:var(--soft);
+  color:var(--muted);
   font-size:11px;
   font-weight:700;
   padding:3px 10px;
   border-radius:999px;
 }
-.leader-chip:hover{background:#e2e8f0}
-.leader-chip.active{background:#0f2942;color:#fff;border-color:#0f2942}
+.leader-chip:hover{color:var(--heading)}
+.leader-chip.active{background:var(--heading);color:var(--card);border-color:var(--heading)}
 
 .search-box{
   border:1px solid var(--line);
-  background:#f8fafc;
+  background:var(--soft);
+  color:var(--ink);
   border-radius:9px;
   padding:7px 12px;
   font-size:12px;
   width:230px;
   outline:none;
 }
-.search-box:focus{border-color:#2563eb;background:#fff}
+.search-box:focus{border-color:var(--c-new);background:var(--card)}
 
 .task-list{
   display:grid;
@@ -600,16 +615,10 @@ table.matrix tfoot td:first-child{
   border:1px solid var(--line);
   border-radius:12px;
   padding:12px 14px;
-  background:#fff;
+  background:var(--card);
   display:flex;
   flex-direction:column;
   gap:6px;
-}
-
-.t-card.is-sla{
-  border-color:#fca5a5;
-  border-right:4px solid #dc2626;
-  background:#fffbfb;
 }
 
 .t-card.is-fresh{
@@ -626,8 +635,8 @@ table.matrix tfoot td:first-child{
 
 .t-code{
   border:0;
-  background:#f1f5f9;
-  color:#0f172a;
+  background:var(--soft);
+  color:var(--heading);
   font-family:'Inter',monospace;
   font-size:11.5px;
   font-weight:800;
@@ -635,7 +644,7 @@ table.matrix tfoot td:first-child{
   border-radius:6px;
   direction:ltr;
 }
-.t-code:hover{background:#e2e8f0}
+.t-code:hover{filter:brightness(.94)}
 
 .t-badges{
   display:flex;
@@ -649,39 +658,31 @@ table.matrix tfoot td:first-child{
 .t-stage{
   padding:2px 7px;
   border-radius:999px;
-  background:#f8fafc;
+  background:var(--soft);
   border:1px solid var(--line);
 }
 
 .t-age{
   padding:2px 7px;
   border-radius:999px;
-  background:#f1f5f9;
-  color:#334155;
+  background:var(--soft);
+  color:var(--muted);
   font-family:'Inter',sans-serif;
   direction:ltr;
-}
-
-.t-sla-badge{
-  padding:2px 7px;
-  border-radius:999px;
-  background:#fee2e2;
-  color:#b91c1c;
-  border:1px solid #fca5a5;
 }
 
 .t-new-tag{
   padding:2px 7px;
   border-radius:999px;
-  background:#dbeafe;
-  color:#1d4ed8;
+  background:rgba(37,99,235,.15);
+  color:var(--c-new);
 }
 
 .t-desc{
   font-family:'Inter','Cairo',sans-serif;
   font-size:12px;
   font-weight:700;
-  color:#1e293b;
+  color:var(--heading);
   line-height:1.45;
   direction:ltr;
   text-align:left;
@@ -712,8 +713,8 @@ table.matrix tfoot td:first-child{
   position:fixed;
   bottom:20px;
   left:20px;
-  background:#0f172a;
-  color:#fff;
+  background:var(--heading);
+  color:var(--card);
   font-size:12px;
   font-weight:700;
   padding:9px 15px;
@@ -728,7 +729,7 @@ table.matrix tfoot td:first-child{
 
 @media(max-width:760px){
   .report-card{padding:18px 14px}
-  .mini-stats{grid-template-columns:repeat(2,1fr)}
+  .mini-stats{grid-template-columns:1fr}
   .search-box{width:100%}
 }
 </style>
@@ -758,7 +759,7 @@ table.matrix tfoot td:first-child{
 
       <div class="brand-badge">
         <div class="brand-mark"><span class="tri"></span>GlobalTek</div>
-        <div class="brand-sub">Najaf Operations • SLA 24h Monitor</div>
+        <div class="brand-sub">Najaf Operations • Live Board</div>
       </div>
     </header>
 
@@ -771,7 +772,7 @@ table.matrix tfoot td:first-child{
 
       <div class="tool-btns">
         <button class="btn-soft btn-sound on" id="soundToggleBtn" title="تفعيل أو كتم التنبيه الصوتي">🔔 الصوت مفعل</button>
-        <button class="btn-soft btn-notif" id="notifToggleBtn" title="تفعيل إشعارات سطح المكتب">🖥️ إشعارات الشاشة</button>
+        <button class="btn-soft" id="themeToggleBtn" title="تبديل الوضع الليلي / النهاري">🌙 ليلي</button>
         <button class="btn-soft" id="testAlertBtn" title="تجربة الصوت والإشعار البصري">تجربة التنبيه</button>
         <button class="btn-soft" id="copyReportBtn">نسخ ملخص التقرير</button>
         <button class="btn-primary" id="refreshBtn">↻ تحديث</button>
@@ -779,6 +780,14 @@ table.matrix tfoot td:first-child{
     </div>
 
     <div class="mini-stats" id="miniStats"></div>
+
+    <div class="ratio-wrap">
+      <div class="ratio-head">
+        <span>توزيع الحالات</span>
+        <div class="ratio-legend" id="ratioLegend"></div>
+      </div>
+      <div class="ratio-bar" id="ratioBar"></div>
+    </div>
 
     <div class="table-wrap">
       <div class="group-banner" id="bannerLabel">Najaf — Sabah &amp; FOC</div>
@@ -800,7 +809,7 @@ table.matrix tfoot td:first-child{
 
     <div class="report-footer">
       <span id="totalTasksFoot">Total Najaf tasks: 0</span>
-      <span class="by">Governorate: Najaf • Aerial &amp; Field SLA: 24h</span>
+      <span class="by">Governorate: Najaf • Auto-refresh: 60s</span>
     </div>
   </section>
 
@@ -811,7 +820,6 @@ table.matrix tfoot td:first-child{
         <span class="active-filter-pill" id="filterBadge">كل المهام</span>
       </h2>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-soft" id="slaOnlyBtn">⚠️ عابر SLA فقط</button>
         <button class="btn-soft" id="hideDetailsBtn">إخفاء التفاصيل</button>
         <input id="searchInput" class="search-box" type="search" placeholder="بحث بكود، وصف، موقع، مسؤول...">
       </div>
@@ -826,15 +834,14 @@ table.matrix tfoot td:first-child{
 
 <script>
 const BASE_TITLE = "Najaf Tasks Status Report | Sabah & FOC";
-const SLA_HOURS = 24;
 const REFRESH_SEC = 60;
 
 const STAGES = [
-  { key: "New",        label: "New",        cls: "c-new" },
-  { key: "Assigned",   label: "Assigned",   cls: "c-assigned" },
-  { key: "Accepted",   label: "Accepted",   cls: "c-accepted" },
-  { key: "Processing", label: "Processing", cls: "c-processing" },
-  { key: "Done",       label: "Done",       cls: "c-done" },
+  { key: "New",        label: "New",        cls: "c-new",        hex: "#2563eb", emoji: "🔵" },
+  { key: "Assigned",   label: "Assigned",   cls: "c-assigned",   hex: "#ca8a04", emoji: "🟡" },
+  { key: "Accepted",   label: "Accepted",   cls: "c-accepted",   hex: "#16a34a", emoji: "🟢" },
+  { key: "Processing", label: "Processing", cls: "c-processing", hex: "#ea580c", emoji: "🟠" },
+  { key: "Done",       label: "Done",       cls: "c-done",       hex: "#059669", emoji: "✅" },
 ];
 
 const ROWS = [
@@ -844,15 +851,15 @@ const ROWS = [
 
 let najafTasks = [];
 let selectedGroup = "ALL";
-let selectedCell = null; // { board, stage } (stage can be null for full row)
+let selectedCell = null; // { board, stage }
 let selectedLeader = "ALL";
-let slaOnly = false;
 let detailsVisible = false;
 let searchQuery = "";
 let lastGenerated = "";
 let secondsLeft = REFRESH_SEC;
 
 let soundEnabled = localStorage.getItem("g2f_sound") !== "off";
+let darkEnabled = localStorage.getItem("g2f_theme") === "dark";
 let prevSnapshot = null;
 let freshCodes = new Set();
 let flashedCells = new Set();
@@ -875,6 +882,11 @@ function toast(msg){
   window.__toastT = setTimeout(() => el.classList.remove("show"), 2000);
 }
 
+function applyTheme(){
+  document.body.classList.toggle("dark", darkEnabled);
+  $("themeToggleBtn").textContent = darkEnabled ? "☀️ نهاري" : "🌙 ليلي";
+}
+
 function unlockAudio(){
   try {
     if (!audioCtx) {
@@ -887,17 +899,17 @@ function unlockAudio(){
   } catch {}
 }
 
-function playChime(isUrgent = false){
+function playChime(){
   if (!soundEnabled) return;
   try {
     unlockAudio();
     if (!audioCtx) return;
     const now = audioCtx.currentTime;
-    const notes = isUrgent ? [659.25, 523.25, 783.99] : [587.33, 880];
+    const notes = [587.33, 880];
     notes.forEach((freq, idx) => {
       const osc = audioCtx.createOscillator();
       const gain = audioCtx.createGain();
-      osc.type = isUrgent ? "triangle" : "sine";
+      osc.type = "sine";
       osc.frequency.setValueAtTime(freq, now + idx * 0.14);
       gain.gain.setValueAtTime(0.001, now + idx * 0.14);
       gain.gain.exponentialRampToValueAtTime(0.2, now + idx * 0.14 + 0.02);
@@ -910,25 +922,14 @@ function playChime(isUrgent = false){
   } catch {}
 }
 
-function sendDesktopNotification(title, body){
-  try {
-    if ("Notification" in window && Notification.permission === "granted") {
-      new Notification(title, { body, tag: "g2f-najaf-alert" });
-    }
-  } catch {}
-}
-
-function triggerVisualAndSoundAlert(message, playSound = true, urgent = false){
-  const bar = $("alertBar");
+function triggerVisualAndSoundAlert(message, playSound = true){
   $("alertText").textContent = message;
-  bar.classList.toggle("sla-mode", urgent);
-  bar.classList.add("show");
+  $("alertBar").classList.add("show");
   if (document.hidden) {
     unreadAlerts += 1;
     document.title = `(${unreadAlerts}) ${BASE_TITLE}`;
-    sendDesktopNotification("Go2Field Najaf Alert", message);
   }
-  if (playSound) playChime(urgent);
+  if (playSound) playChime();
 }
 
 function updateSoundButton(){
@@ -938,65 +939,16 @@ function updateSoundButton(){
   btn.classList.toggle("off", !soundEnabled);
 }
 
-function updateNotifButton(){
-  const btn = $("notifToggleBtn");
-  if (!("Notification" in window)) {
-    btn.style.display = "none";
-    return;
-  }
-  const granted = Notification.permission === "granted";
-  btn.textContent = granted ? "🖥️ إشعارات الشاشة مفعلة" : "🖥️ تفعيل إشعارات الشاشة";
-  btn.classList.toggle("on", granted);
-}
-
-function parseStartTimestamp(t){
-  if (t.start_iso) {
-    const ms = Date.parse(t.start_iso);
-    if (Number.isFinite(ms)) return ms;
-  }
-  if (t.start_date) {
-    // Format example: "PM 01:16 01-12-2026" or "AM 08:40 23-11-2026"
-    const m = String(t.start_date).trim().match(/^(AM|PM)\s+(\d{1,2}):(\d{2})\s+(\d{2})-(\d{2})-(\d{4})$/i);
-    if (m) {
-      let hh = parseInt(m[2], 10);
-      const mm = parseInt(m[3], 10);
-      const dd = parseInt(m[4], 10);
-      const mo = parseInt(m[5], 10) - 1;
-      const yyyy = parseInt(m[6], 10);
-      const ap = m[1].toUpperCase();
-      if (ap === "PM" && hh < 12) hh += 12;
-      if (ap === "AM" && hh === 12) hh = 0;
-      const d = new Date(yyyy, mo, dd, hh, mm, 0);
-      if (!Number.isNaN(d.getTime())) return d.getTime();
-    }
-  }
-  if (t.stage_changed_at) {
-    const ms = Date.parse(t.stage_changed_at);
-    if (Number.isFinite(ms)) return ms;
-  }
-  return null;
-}
-
-function getTaskAgeHours(t){
-  const startMs = parseStartTimestamp(t);
-  if (!startMs) return 0;
-  return Math.max(0, (Date.now() - startMs) / 3600000);
-}
-
-function formatAgeLabel(hours){
-  if (!hours || hours <= 0) return "";
-  const totalMins = Math.floor(hours * 60);
-  if (totalMins < 60) return `${totalMins}m`;
-  const h = Math.floor(hours);
-  if (h < 24) return `${h}h`;
-  const d = Math.floor(h / 24);
-  const remH = h % 24;
-  return remH ? `${d}d ${remH}h` : `${d}d`;
-}
-
-function isSlaBreached(t){
-  if (!t || t.stage === "Done") return false;
-  return getTaskAgeHours(t) >= SLA_HOURS;
+function getTaskAgeLabel(t){
+  const raw = t.start_iso || t.stage_changed_at;
+  if (!raw) return "";
+  const ms = Date.now() - Date.parse(raw);
+  if (!Number.isFinite(ms) || ms < 0) return "";
+  const mins = Math.floor(ms / 60000);
+  if (mins < 60) return `${mins}m`;
+  const hrs = Math.floor(mins / 60);
+  if (hrs < 24) return `${hrs}h`;
+  return `${Math.floor(hrs / 24)}d`;
 }
 
 function isNajafTask(t){
@@ -1014,14 +966,6 @@ function detectChanges(newTasks){
   if (!prevSnapshot) {
     prevSnapshot = new Map();
     currentMap.forEach((t, k) => prevSnapshot.set(k, t.stage));
-    const initialBreaches = newTasks.filter(isSlaBreached);
-    if (initialBreaches.length) {
-      triggerVisualAndSoundAlert(
-        `تنبيه SLA (24h): يوجد ${initialBreaches.length} تاسك متجاوز للوقت المحدد في النجف`,
-        false,
-        true
-      );
-    }
     return;
   }
 
@@ -1064,7 +1008,7 @@ function detectChanges(newTasks){
           : `تحديث حالة ${stageMoved.length} مهام`
       );
     }
-    triggerVisualAndSoundAlert(parts.join(" • "), true, false);
+    triggerVisualAndSoundAlert(parts.join(" • "), true);
     setTimeout(() => {
       freshCodes.clear();
       flashedCells.clear();
@@ -1086,7 +1030,6 @@ function renderReport(){
 
   const activeCount = scopedTasks.filter(t => t.stage !== "Done").length;
   const doneCount   = scopedTasks.filter(t => t.stage === "Done").length;
-  const slaCount    = scopedTasks.filter(isSlaBreached).length;
 
   $("bannerLabel").textContent =
     selectedGroup === "ALL" ? "Najaf — Sabah & FOC" : `Najaf — ${selectedGroup}`;
@@ -1097,32 +1040,36 @@ function renderReport(){
     <div class="mini-box"><span class="lbl">إجمالي مهام النجف</span><span class="val">${scopedTasks.length}</span></div>
     <div class="mini-box"><span class="lbl">قيد المتابعة</span><span class="val" style="color:var(--c-processing)">${activeCount}</span></div>
     <div class="mini-box"><span class="lbl">مكتملة (24 ساعة)</span><span class="val" style="color:var(--c-done)">${doneCount}</span></div>
-    <div class="mini-box ${slaCount ? "sla-alert-box" : ""}"><span class="lbl">عابر SLA (&gt;24h)</span><span class="val" style="color:${slaCount ? "var(--c-sla)" : "var(--muted)"}">${slaCount}</span></div>
   `;
+
+  // Ratio bar
+  const totalForRatio = Math.max(1, scopedTasks.length);
+  $("ratioBar").innerHTML = STAGES.map(st => {
+    const c = scopedTasks.filter(t => t.stage === st.key).length;
+    const pct = scopedTasks.length ? (c / totalForRatio) * 100 : 0;
+    return `<div class="ratio-seg" style="width:${pct}%;background:${st.hex}" title="${st.label}: ${c}"></div>`;
+  }).join("");
+
+  $("ratioLegend").innerHTML = STAGES.map(st => {
+    const c = scopedTasks.filter(t => t.stage === st.key).length;
+    return `<span class="leg-item" data-jump-stage="${esc(st.key)}"><span class="leg-dot" style="background:${st.hex}"></span>${esc(st.label)}: <strong>${c}</strong></span>`;
+  }).join("");
 
   $("matrixBody").innerHTML = rows.map(r => {
     const rTasks = najafTasks.filter(t => t.board === r.key);
     const isRowSelected = detailsVisible && selectedCell && selectedCell.board === r.key && !selectedCell.stage;
     const cells = STAGES.map(st => {
-      const stageTasks = rTasks.filter(t => t.stage === st.key);
-      const count = stageTasks.length;
-      const breachedInCell = st.key !== "Done" ? stageTasks.filter(isSlaBreached).length : 0;
+      const count = rTasks.filter(t => t.stage === st.key).length;
       const isSelected = detailsVisible && selectedCell && selectedCell.board === r.key && selectedCell.stage === st.key;
       const isFlash = flashedCells.has(`${r.key}|${st.key}`);
       const numCls = `num-display ${count === 0 ? "zero" : st.cls}${isFlash ? " flash" : ""}`;
-      const slaBadge = breachedInCell > 0
-        ? `<span class="sla-pill" title="${breachedInCell} مهام تجاوزت 24 ساعة">⚠️ عابر SLA (${breachedInCell})</span>`
-        : "";
       const actionBtn = count > 0
         ? `<button class="view-btn${isSelected ? " active-view" : ""}" data-board="${esc(r.key)}" data-stage="${esc(st.key)}">${isSelected ? "إخفاء" : "مشاهدة"}</button>`
         : "";
       return `
         <td>
           <div class="cell-box">
-            <div class="num-row">
-              <span class="${numCls}">${count}</span>
-            </div>
-            ${slaBadge}
+            <span class="${numCls}">${count}</span>
             ${actionBtn}
           </div>
         </td>
@@ -1150,15 +1097,8 @@ function renderReport(){
   }).join("");
 
   const footCells = STAGES.map(st => {
-    const stTasks = scopedTasks.filter(t => t.stage === st.key);
-    const sum = stTasks.length;
-    const sumSla = st.key !== "Done" ? stTasks.filter(isSlaBreached).length : 0;
-    return `
-      <td class="${sum === 0 ? "" : st.cls}" style="${sum === 0 ? "color:var(--faint)" : ""}">
-        ${sum}
-        ${sumSla > 0 ? `<span class="foot-sla">⚠️ ${sumSla} عابر SLA</span>` : ""}
-      </td>
-    `;
+    const sum = scopedTasks.filter(t => t.stage === st.key).length;
+    return `<td class="${sum === 0 ? "" : st.cls}" style="${sum === 0 ? "color:var(--faint)" : ""}">${sum}</td>`;
   }).join("");
 
   $("matrixFoot").innerHTML = `
@@ -1168,7 +1108,7 @@ function renderReport(){
     </tr>
   `;
 
-  $("totalTasksFoot").textContent = `Total Najaf tasks: ${scopedTasks.length}${slaCount ? ` • SLA Breached: ${slaCount}` : ""}`;
+  $("totalTasksFoot").textContent = `Total Najaf tasks: ${scopedTasks.length}`;
   renderTaskDrilldown();
 }
 
@@ -1187,16 +1127,16 @@ function renderTaskDrilldown(){
 
   if (selectedCell) {
     baseList = baseList.filter(t =>
-      t.board === selectedCell.board && (!selectedCell.stage || t.stage === selectedCell.stage)
+      (!selectedCell.board || t.board === selectedCell.board) &&
+      (!selectedCell.stage || t.stage === selectedCell.stage)
     );
-    const bTitle = selectedCell.board === "Sabah" ? "Sabah" : "FOC";
+    const bTitle = selectedCell.board ? (selectedCell.board === "Sabah" ? "Sabah" : "FOC") : "الكل";
     const sTitle = selectedCell.stage ? ` • ${selectedCell.stage}` : " • الكل";
     $("filterBadge").textContent = `${bTitle}${sTitle} (${baseList.length})`;
   } else {
     $("filterBadge").textContent = `${selectedGroup === "ALL" ? "الكل" : selectedGroup} (${baseList.length})`;
   }
 
-  // Build quick leader chips from current baseList
   const leaders = [...new Set(baseList.map(t => (t.leader || "").trim()).filter(v => v && v !== "No leader assigned"))];
   const leaderBar = $("leaderBar");
   if (leaders.length) {
@@ -1216,9 +1156,6 @@ function renderTaskDrilldown(){
   if (selectedLeader !== "ALL") {
     list = list.filter(t => (t.leader || "").trim() === selectedLeader);
   }
-  if (slaOnly) {
-    list = list.filter(isSlaBreached);
-  }
   if (q) {
     list = list.filter(t =>
       `${t.code || ""} ${t.description || ""} ${t.sites || ""} ${t.leader || ""} ${t.title || ""}`
@@ -1226,10 +1163,6 @@ function renderTaskDrilldown(){
         .includes(q)
     );
   }
-
-  $("slaOnlyBtn").style.background = slaOnly ? "#fee2e2" : "#fff";
-  $("slaOnlyBtn").style.borderColor = slaOnly ? "#fca5a5" : "var(--line)";
-  $("slaOnlyBtn").style.color = slaOnly ? "#b91c1c" : "var(--ink)";
 
   const box = $("taskList");
   if (!list.length) {
@@ -1242,17 +1175,14 @@ function renderTaskDrilldown(){
     const code = esc(rawCode);
     const boardLbl = t.board === "Sabah" ? "Sabah" : "FOC";
     const isFresh = freshCodes.has(rawCode);
-    const breached = isSlaBreached(t);
-    const ageHrs = getTaskAgeHours(t);
-    const ageText = formatAgeLabel(ageHrs);
+    const ageText = getTaskAgeLabel(t);
     return `
-      <article class="t-card${breached ? " is-sla" : ""}${isFresh ? " is-fresh" : ""}">
+      <article class="t-card${isFresh ? " is-fresh" : ""}">
         <div class="t-top">
           <button class="t-code" onclick="copyText('${code}')" title="نسخ الكود">${code}</button>
           <div class="t-badges">
-            ${breached ? `<span class="t-sla-badge">⚠️ عابر SLA</span>` : ""}
             ${isFresh ? `<span class="t-new-tag">جديد</span>` : ""}
-            ${ageText ? `<span class="t-age" title="مدة البقاء">${esc(ageText)}</span>` : ""}
+            ${ageText ? `<span class="t-age">${esc(ageText)}</span>` : ""}
             <span class="t-stage">${esc(boardLbl)}</span>
             <span class="t-stage">${esc(t.stage)}</span>
           </div>
@@ -1273,18 +1203,13 @@ function copyReportSummary(){
     ? najafTasks
     : najafTasks.filter(t => t.board === selectedGroup);
 
-  const lines = [`Najaf Tasks Status Report (${lastGenerated || "Live"})`];
+  const lines = [`📊 *Najaf Tasks Status Report* (${lastGenerated || "Live"})`];
   activeRows().forEach(r => {
     const sub = najafTasks.filter(t => t.board === r.key);
-    const parts = STAGES.map(s => {
-      const stList = sub.filter(t => t.stage === s.key);
-      const slaN = s.key !== "Done" ? stList.filter(isSlaBreached).length : 0;
-      return `${s.label}: ${stList.length}${slaN ? ` (SLA!: ${slaN})` : ""}`;
-    });
-    lines.push(`- ${r.title}: ${parts.join(" | ")}`);
+    const parts = STAGES.map(s => `${s.emoji} ${s.label}: ${sub.filter(t => t.stage === s.key).length}`);
+    lines.push(`• *${r.title}:* ${parts.join(" | ")}`);
   });
-  const totalSla = scoped.filter(isSlaBreached).length;
-  lines.push(`Total: ${scoped.length}${totalSla ? ` | SLA Breached (>24h): ${totalSla}` : ""}`);
+  lines.push(`📌 *Total:* ${scoped.length}`);
   copyText(lines.join("\n"));
 }
 
@@ -1325,32 +1250,38 @@ $("soundToggleBtn").addEventListener("click", () => {
   localStorage.setItem("g2f_sound", soundEnabled ? "on" : "off");
   updateSoundButton();
   if (soundEnabled) {
-    playChime(false);
+    playChime();
     toast("تم تفعيل التنبيه الصوتي");
   } else {
     toast("تم كتم التنبيه الصوتي");
   }
 });
 
-$("notifToggleBtn").addEventListener("click", async () => {
-  if (!("Notification" in window)) return;
-  const perm = await Notification.requestPermission();
-  updateNotifButton();
-  if (perm === "granted") {
-    toast("تم تفعيل إشعارات الشاشة");
-    sendDesktopNotification("Go2Field Najaf", "تم تفعيل إشعارات المهام بنجاح");
-  } else {
-    toast("لم يتم منح صلاحية الإشعارات من المتصفح");
-  }
+$("themeToggleBtn").addEventListener("click", () => {
+  darkEnabled = !darkEnabled;
+  localStorage.setItem("g2f_theme", darkEnabled ? "dark" : "light");
+  applyTheme();
 });
 
 $("testAlertBtn").addEventListener("click", () => {
   unlockAudio();
-  triggerVisualAndSoundAlert("تجربة التنبيه: هكذا يظهر ويُسمع إشعار المهام الجديدة أو تجاوز SLA", true, false);
+  triggerVisualAndSoundAlert("تجربة التنبيه: هكذا يظهر ويُسمع إشعار المهام الجديدة في النجف", true);
 });
 
 $("dismissAlertBtn").addEventListener("click", () => {
   $("alertBar").classList.remove("show");
+});
+
+$("ratioLegend").addEventListener("click", e => {
+  const item = e.target.closest("[data-jump-stage]");
+  if (!item) return;
+  const st = item.dataset.jumpStage;
+  const boardFilter = selectedGroup === "ALL" ? null : selectedGroup;
+  selectedCell = { board: boardFilter, stage: st };
+  selectedLeader = "ALL";
+  detailsVisible = true;
+  renderReport();
+  $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
 $("groupTabs").addEventListener("click", e => {
@@ -1360,7 +1291,7 @@ $("groupTabs").addEventListener("click", e => {
   btn.classList.add("active");
   selectedGroup = btn.dataset.group;
   selectedLeader = "ALL";
-  if (selectedCell && selectedGroup !== "ALL" && selectedCell.board !== selectedGroup) {
+  if (selectedCell && selectedCell.board && selectedGroup !== "ALL" && selectedCell.board !== selectedGroup) {
     selectedCell = null;
   }
   renderReport();
@@ -1412,16 +1343,10 @@ $("leaderBar").addEventListener("click", e => {
   renderTaskDrilldown();
 });
 
-$("slaOnlyBtn").addEventListener("click", () => {
-  slaOnly = !slaOnly;
-  renderTaskDrilldown();
-});
-
 $("hideDetailsBtn").addEventListener("click", () => {
   detailsVisible = false;
   selectedCell = null;
   selectedLeader = "ALL";
-  slaOnly = false;
   renderReport();
 });
 
@@ -1433,8 +1358,8 @@ $("searchInput").addEventListener("input", e => {
 $("refreshBtn").addEventListener("click", () => loadBoard(true));
 $("copyReportBtn").addEventListener("click", copyReportSummary);
 
+applyTheme();
 updateSoundButton();
-updateNotifButton();
 loadBoard(false);
 
 setInterval(() => {
