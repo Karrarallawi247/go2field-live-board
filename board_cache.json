@@ -33,7 +33,7 @@
     "stage": "New",
     "description": "ارجاع الدير لاين + مع ارجاع العامود الى وضعه طبيعي\nType: Civil Work-(FMS)",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "732afb5a-9473-45fd-bdf5-e9db4322ddf0": {
     "stage": "New",
@@ -54,10 +54,10 @@
     "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
   },
   "aa62a626-68d3-4e3a-8341-8bd4a75669e0": {
-    "stage": "Assigned",
+    "stage": "New",
     "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAKUFA3-RpGwy01 | RNAADALA-RpGwy01  low power",
-    "stage_changed_at": "2026-12-04T11:18:36.920114+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "d718a68f-d30b-421c-8cba-ea5d1fd71346": {
     "stage": "Processing",
@@ -66,28 +66,28 @@
     "last_seen_at": "2026-12-01T15:47:45.174379+03:00"
   },
   "717a275a-1476-41fa-acef-509cae0038d9": {
-    "stage": "Accepted",
+    "stage": "Assigned",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01",
-    "stage_changed_at": "2026-12-05T16:49:26.830960+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "New",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "e3184291-8eef-4a05-ad11-5639a24520ac": {
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -102,10 +102,10 @@
     "last_seen_at": "2026-12-04T11:18:36.920114+03:00"
   },
   "6f59a01c-7d6e-4896-9b13-27e07b47bc39": {
-    "stage": "Accepted",
+    "stage": "Assigned",
     "description": "اصلاح قطع الرنك وارفاق جميع الصور\nType: Fiber Cut-(FMS)",
-    "stage_changed_at": "2026-12-05T16:49:26.830960+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "4e4a383a-dd7f-4d72-b786-99fa20645941": {
     "stage": "New",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -195,12 +195,24 @@
     "stage": "New",
     "description": "Rd-nj39",
     "stage_changed_at": "2026-12-05T16:49:26.830960+03:00",
-    "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   },
   "38cebda8-9565-473d-b4f5-a5172291a795": {
     "stage": "Accepted",
     "description": "Task Created by: Muhammad Layth (muhlayth) \nAction Taken\n                    \n                يرحى ارسال فريق لتجييك المسار بين CRS326 port SFP1 و الربيتر Rawan-2 port XGigabitEthernet0/0/38\nو المسار CRS326 port SFP2 و الربيتر Rawan-2 port XGigabitEthernet0/0/7",
     "stage_changed_at": "2026-12-05T16:49:26.830960+03:00",
     "last_seen_at": "2026-12-05T16:49:26.830960+03:00"
+  },
+  "20458475-a482-4444-93e6-c1eef785a9dd": {
+    "stage": "New",
+    "description": "Task Created by: Muhammad Layth (muhlayth) \nيرجى ارسال فريق لتجييك المسار بين CCR1036 port SFP1 و الربيتر Najaf Optic-2  port XGigabitEthernet0/0/22",
+    "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
+  },
+  "adc6434b-69d3-bfcb-4c6b-83b968ac5493": {
+    "stage": "Processing",
+    "description": "صيانة مسار حلم",
+    "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
+    "last_seen_at": "2026-12-06T00:34:14.308706+03:00"
   }
 }
