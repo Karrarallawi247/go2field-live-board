@@ -34,6 +34,9 @@ TARGET_STAGES = {
     "assigned": "Assigned",
     "accepted": "Accepted",
     "processing": "Processing",
+    "on hold": "On Hold",
+    "on_hold": "On Hold",
+    "onhold": "On Hold",
     "done": "Done",
 }
 
@@ -146,15 +149,8 @@ def fetch_task_description(access_token: str, task_id: str, fallback_task: dict)
             desc = _find_desc_in_obj(detail)
             if desc:
                 return desc
-            print(
-                f"[WARN] Task {task_id}: detail response had no description. "
-                f"Keys: {list(detail.keys()) if isinstance(detail, dict) else type(detail)}"
-            )
-        except urllib.error.HTTPError as e:
-            err_txt = e.read().decode("utf-8", errors="replace")
-            print(f"[WARN] Task {task_id} detail HTTP {e.code} ({url}): {err_txt[:300]}")
-        except Exception as e:
-            print(f"[WARN] Task {task_id} detail error ({url}): {e}")
+        except Exception:
+            pass
 
     fallback_desc = _find_desc_in_obj(fallback_task)
     if fallback_desc:
@@ -353,7 +349,7 @@ def main() -> None:
         {
             "generated_at": now_iso,
             "generated_display": now_dt.strftime("%d-%m-%Y %I:%M:%S %p"),
-            "stages": ["New", "Assigned", "Accepted", "Processing", "Done"],
+            "stages": ["New", "Assigned", "Accepted", "Processing", "On Hold", "Done"],
             "tasks": board_tasks,
         },
     )
