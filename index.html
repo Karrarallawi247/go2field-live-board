@@ -709,7 +709,7 @@ table.matrix tfoot td:first-child{
   border-radius:9px;
   padding:7px 12px;
   font-size:12px;
-  width:230px;
+  width:210px;
   outline:none;
   transition:border-color .18s ease,background-color .18s ease,box-shadow .18s ease;
 }
@@ -960,6 +960,7 @@ table.matrix tfoot td:first-child{
         <span class="active-filter-pill" id="filterBadge">كل المهام</span>
       </h2>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <button class="btn-soft" id="clearSearchBtn" style="display:none">مسح البحث</button>
         <button class="btn-soft" id="hideDetailsBtn">إخفاء التفاصيل</button>
         <input id="searchInput" class="search-box" type="search" placeholder="بحث بكود، وصف، موقع، مسؤول...">
       </div>
@@ -1381,6 +1382,8 @@ function renderTaskDrilldown(){
   panel.classList.add("open");
 
   const q = searchQuery.trim().toLowerCase();
+  $("clearSearchBtn").style.display = q ? "inline-block" : "none";
+
   let baseList = selectedGroup === "ALL"
     ? [...najafTasks]
     : najafTasks.filter(t => t.board === selectedGroup);
@@ -1545,6 +1548,8 @@ $("ratioLegend").addEventListener("click", e => {
   const boardFilter = selectedGroup === "ALL" ? null : selectedGroup;
   selectedCell = { board: boardFilter, stage: st };
   selectedLeader = "ALL";
+  searchQuery = "";
+  $("searchInput").value = "";
   detailsVisible = true;
   renderReport();
   $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1572,6 +1577,8 @@ $("matrixBody").addEventListener("click", e => {
     } else {
       selectedCell = { board: b, stage: null };
       selectedLeader = "ALL";
+      searchQuery = "";
+      $("searchInput").value = "";
       detailsVisible = true;
       renderReport();
       $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1592,6 +1599,8 @@ $("matrixBody").addEventListener("click", e => {
   } else {
     selectedCell = { board: b, stage: s };
     selectedLeader = "ALL";
+    searchQuery = "";
+    $("searchInput").value = "";
     detailsVisible = true;
     renderReport();
     $("tasksPanel").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1608,10 +1617,19 @@ $("leaderBar").addEventListener("click", e => {
   renderTaskDrilldown();
 });
 
+$("clearSearchBtn").addEventListener("click", () => {
+  searchQuery = "";
+  $("searchInput").value = "";
+  syncUrlState();
+  renderTaskDrilldown();
+});
+
 $("hideDetailsBtn").addEventListener("click", () => {
   detailsVisible = false;
   selectedCell = null;
   selectedLeader = "ALL";
+  searchQuery = "";
+  $("searchInput").value = "";
   renderReport();
 });
 
