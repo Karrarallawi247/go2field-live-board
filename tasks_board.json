@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T13:51:30.558703+03:00",
-  "generated_display": "06-12-2026 01:51:30 PM",
+  "generated_at": "2026-12-06T21:55:34.476056+03:00",
+  "generated_display": "06-12-2026 09:55:34 PM",
   "stages": [
     "New",
     "Assigned",
@@ -11,123 +11,38 @@
   ],
   "tasks": [
     {
-      "id": "4166222d-7548-47c6-97e5-5ef33aabea33",
-      "code": "GT-1266733",
+      "id": "9a59e99c-4874-86d6-1698-6c866acd9b9c",
+      "code": "GT-1267017",
       "stage": "Processing",
       "board": "Sabah",
       "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "السهيلية\nLO FAT\nFDT 75\nFAT 1/2/3/4\nType: FAT Down-(FMS) | Number of User Effected: 9",
-      "title": "91082-Helpdesk-37035",
+      "description": "Survey and maintenance 2",
+      "title": "Survey and maintenance 2",
+      "type": "Splitter Issue",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT18-FDT74-Kufa-SHE",
+      "leader": "Yusuf Sameer Al-Sahab, Anwer Haydar Al-Azim, Zayd Hisham al-Timimi",
+      "start_date": "06-12-2026 05:56 PM",
+      "start_iso": "2026-12-06T17:56:39.706000+03:00",
+      "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
+    },
+    {
+      "id": "72c88b73-4195-543c-9bea-fc49e942ead1",
+      "code": "GT-1267015",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Survey and maintenance",
+      "title": "Survey and maintenance ",
       "type": "FAT Down",
       "category": "Al-Sabah FTTH Maintenance",
-      "sites": "FAT01-FDT75-Kufa-SHE",
-      "leader": "Zayd Sami Abu Omran, Layth Muqdad, Ali Mutashar al-Ammari",
-      "start_date": "06-12-2026 12:54 PM",
-      "start_iso": "2026-12-06T12:54:56+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
-    },
-    {
-      "id": "ff7b88a1-d981-addf-ef5b-1ae95f832117",
-      "code": "GT-1266478",
-      "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "survey",
-      "title": "Survey2",
-      "type": "Fiber Cut /Company",
-      "category": "Maintenance",
-      "sites": "Al Sabah comp.",
-      "leader": "Layth Muqdad, Ali Mutashar al-Ammari, Zayd Sami Abu Omran",
-      "start_date": "06-12-2026 09:15 AM",
-      "start_iso": "2026-12-06T09:15:41.769000+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
-    },
-    {
-      "id": "3217f72e-c38e-6faf-024a-6f03cd22b0bc",
-      "code": "GT-1266476",
-      "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "survey",
-      "title": "Survey",
-      "type": "Fiber Cut /Company",
-      "category": "Maintenance",
-      "sites": "Al Sabah comp.",
-      "leader": "Hadi Kadhum al-Juburi, Ahmed Haydar al-Darraji, Mohammad Ali Al-araibi",
-      "start_date": "06-12-2026 09:15 AM",
-      "start_iso": "2026-12-06T09:15:04.485000+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
-    },
-    {
-      "id": "6f59a01c-7d6e-4896-9b13-27e07b47bc39",
-      "code": "GT-1264851",
-      "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "اصلاح قطع الرنك وارفاق جميع الصور\nType: Fiber Cut-(FMS)",
-      "title": "90584-Helpdesk-36766",
-      "type": "Ring Route Fiber Cut",
-      "category": "Al-Sabah FTTH Maintenance",
-      "sites": "FDT75-Kufa-SHE-RNJ05",
-      "leader": "Mohammad Ali Al-araibi, Hadi Kadhum al-Juburi, Ahmed Haydar al-Darraji",
-      "start_date": "03-12-2026 06:01 PM",
-      "start_iso": "2026-12-03T18:01:16+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
-    },
-    {
-      "id": "f3dcbf15-c029-463b-af3f-c8c87492a23e",
-      "code": "GT-1259861",
-      "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "ارجاع الدير لاين + مع ارجاع العامود الى وضعه طبيعي\nType: Civil Work-(FMS)",
-      "title": "89576-Helpdesk-36165",
-      "type": "FDT Issue",
-      "category": "Al-Sabah FTTH Maintenance",
-      "sites": "FAT01-FDT75-Kufa-SHE",
-      "leader": "Ali Mutashar al-Ammari, Zayd Sami Abu Omran, Layth Muqdad",
-      "start_date": "27-11-2026 08:15 PM",
-      "start_iso": "2026-11-27T20:15:47+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
-    },
-    {
-      "id": "a71d23a7-7f54-4e15-8508-96b039e452e9",
-      "code": "GT-1266760",
-      "stage": "New",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNAHIDR2-RpGwy01 | RNAHYDRI-RpGwy01",
-      "title": "Link down",
-      "type": "FOC_Fiber Cut_Impacted_Arial",
-      "category": "Maintenace-EL",
-      "sites": "Al-Haideriyah-2",
-      "leader": "No leader assigned",
-      "start_date": "06-12-2026 01:21 PM",
-      "start_iso": "2026-12-06T13:21:50.287651+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
-    },
-    {
-      "id": "72e5dcba-2311-41ad-a904-6a3b4ded9d62",
-      "code": "GT-1266639",
-      "stage": "Processing",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "Task Created by: Sajjad Salim (sasalim) \nقطع اسيا من ربيتر المكرمة 2 بورت 22",
-      "title": "17602194",
-      "type": "FOC_Fiber Cut_Impacted_Arial",
-      "category": "Maintenace-EL",
-      "sites": "Hai Al-Makrama-2, Tunnel21137032(172.21.137.32)",
-      "leader": "Hasan Qasim, Ali Rasheed, Muhsin Ali Ajmi, Zayd Hamzah",
-      "start_date": "06-12-2026 11:30 AM",
-      "start_iso": "2026-12-06T11:30:23.254872+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "sites": "FAT05-FDT22-SALAM",
+      "leader": "Muntadhar Aziz al-Fatlawi, Nazar Shalan Al-ruwaziq",
+      "start_date": "06-12-2026 05:55 PM",
+      "start_iso": "2026-12-06T17:55:14.739000+03:00",
+      "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "059e186d-7650-4b35-ad6e-670d7daa21f4",
@@ -144,7 +59,7 @@
       "start_date": "06-12-2026 10:42 AM",
       "start_iso": "2026-12-06T10:42:29.464960+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "a63596e8-5f5a-45b4-b330-252b8103d87f",
@@ -161,7 +76,7 @@
       "start_date": "06-12-2026 10:36 AM",
       "start_iso": "2026-12-06T10:36:35.975297+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "ef701b82-a19f-450e-bc9e-b94bad2347ee",
@@ -178,7 +93,7 @@
       "start_date": "06-12-2026 08:49 AM",
       "start_iso": "2026-12-06T08:49:49.377755+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "20458475-a482-4444-93e6-c1eef785a9dd",
@@ -195,29 +110,12 @@
       "start_date": "05-12-2026 06:42 PM",
       "start_iso": "2026-12-05T18:42:42.440364+03:00",
       "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
-    },
-    {
-      "id": "710209e7-9e2f-1351-81a6-d2616839ae5e",
-      "code": "GT-1265988",
-      "stage": "Processing",
-      "board": "FOC Maintenance",
-      "board_title": "GT-FTTH & Fiber- deployment , FM FOC Maintenance",
-      "description": "Rd-nj39",
-      "title": "Rd-nj39",
-      "type": "New Installation",
-      "category": "Installation",
-      "sites": "Najaf 73",
-      "leader": "Dhirgham Suwadi al-Husaini, Raheem Ghilab al-Shiblawi, Muhammad Musa",
-      "start_date": "05-12-2026 04:46 PM",
-      "start_iso": "2026-12-05T16:46:10.229000+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "aa62a626-68d3-4e3a-8341-8bd4a75669e0",
       "code": "GT-1262177",
-      "stage": "New",
+      "stage": "Assigned",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAKUFA3-RpGwy01 | RNAADALA-RpGwy01  low power",
@@ -225,16 +123,16 @@
       "type": "FOC-Path Issue_not Impacted",
       "category": "Maintenace-EL",
       "sites": "Al- Kufa3",
-      "leader": "No leader assigned",
+      "leader": "Faiz Sabah, Ali Abbas, Rasheed Hameed, Hussain Ali",
       "start_date": "30-11-2026 11:30 PM",
       "start_iso": "2026-11-30T23:30:06.812143+03:00",
-      "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "717a275a-1476-41fa-acef-509cae0038d9",
       "code": "GT-1256377",
-      "stage": "Accepted",
+      "stage": "New",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01",
@@ -242,11 +140,11 @@
       "type": "FOC_Fiber Cut_Impacted_Arial",
       "category": "Maintenace-EL",
       "sites": "Al-Shamiya-2",
-      "leader": "Hasan Falih al-Juburi",
+      "leader": "No leader assigned",
       "start_date": "23-11-2026 08:40 AM",
       "start_iso": "2026-11-23T08:40:45.989830+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -263,7 +161,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "c9237b0d-2b74-4566-91c2-fe36e1af92c8",
@@ -280,7 +178,7 @@
       "start_date": "28-09-2026 08:00 AM",
       "start_iso": "2026-09-28T08:00:00+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "e3184291-8eef-4a05-ad11-5639a24520ac",
@@ -297,7 +195,7 @@
       "start_date": "25-09-2026 09:18 AM",
       "start_iso": "2026-09-25T09:18:44.489805+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     },
     {
       "id": "5477dd2f-7c87-409b-94d2-b5c3bee45819",
@@ -314,7 +212,7 @@
       "start_date": "08-01-2026 07:53 AM",
       "start_iso": "2026-01-08T07:53:39.337356+03:00",
       "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-      "updated_at": "2026-12-06T13:51:30.558703+03:00"
+      "updated_at": "2026-12-06T21:55:34.476056+03:00"
     }
   ]
 }
