@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T03:46:01.916878+03:00",
-  "generated_display": "07-12-2026 03:46:01 AM",
+  "generated_at": "2026-12-07T11:59:27.426400+03:00",
+  "generated_display": "07-12-2026 11:59:27 AM",
   "stages": [
     "New",
     "Assigned",
@@ -11,21 +11,55 @@
   ],
   "tasks": [
     {
-      "id": "6c4a1aa5-25fb-44a1-988f-2dfaba4b3536",
-      "code": "GT-1267167",
-      "stage": "New",
+      "id": "83e75b5e-50e6-dbe4-86ea-20a76855bb69",
+      "code": "GT-1267394",
+      "stage": "Processing",
       "board": "Sabah",
       "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "Al-Haydarya\nFAT Down-(FMS)\nFDT80-HYD-RNJ01\nFAT27-80-HYD\nType: FAT Down-(FMS) | Number of User Effected: 9",
-      "title": "91216-Helpdesk-37119",
-      "type": "FAT Down",
-      "category": "Al-Sabah FTTH Maintenance",
-      "sites": "FAT27-FDT80-HYD",
-      "leader": "No leader assigned",
-      "start_date": "06-12-2026 11:21 PM",
-      "start_iso": "2026-12-06T23:21:10+03:00",
-      "stage_changed_at": "2026-12-07T03:46:01.916878+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "description": "survey",
+      "title": "Survey2",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Al Sabah comp.",
+      "leader": "Hadi Kadhum al-Juburi, Mohammad Ali Al-araibi, Ahmed Haydar al-Darraji",
+      "start_date": "07-12-2026 08:27 AM",
+      "start_iso": "2026-12-07T08:27:47.331000+03:00",
+      "stage_changed_at": "2026-12-07T11:59:27.426400+03:00",
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
+    },
+    {
+      "id": "233f5c7a-6bbd-018a-afa1-9b49f9f8dd02",
+      "code": "GT-1267393",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "survey",
+      "title": "Survey",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Al Sabah comp.",
+      "leader": "Ali Mutashar al-Ammari, Layth Muqdad, Zayd Sami Abu Omran",
+      "start_date": "07-12-2026 08:27 AM",
+      "start_iso": "2026-12-07T08:27:07.998000+03:00",
+      "stage_changed_at": "2026-12-07T11:59:27.426400+03:00",
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
+    },
+    {
+      "id": "8df3e896-f66d-31aa-9a03-ddb102372fe7",
+      "code": "GT-1267402",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "لخام رضوية مناذرة",
+      "title": "لحام رضوية مناذرة ",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Al-Manathera",
+      "leader": "Hasan Falih al-Juburi, Hasan Qasim, Zayd Hamzah, Muhsin Ali Ajmi, Ali Rasheed",
+      "start_date": "07-12-2026 08:31 AM",
+      "start_iso": "2026-12-07T08:31:25.419000+03:00",
+      "stage_changed_at": "2026-12-07T11:59:27.426400+03:00",
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "059e186d-7650-4b35-ad6e-670d7daa21f4",
@@ -42,7 +76,7 @@
       "start_date": "06-12-2026 10:42 AM",
       "start_iso": "2026-12-06T10:42:29.464960+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "a63596e8-5f5a-45b4-b330-252b8103d87f",
@@ -59,7 +93,7 @@
       "start_date": "06-12-2026 10:36 AM",
       "start_iso": "2026-12-06T10:36:35.975297+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "ef701b82-a19f-450e-bc9e-b94bad2347ee",
@@ -72,11 +106,11 @@
       "type": "FOC_Fiber Cut_Impacted_Arial",
       "category": "Maintenace-EL",
       "sites": "Al-Manathera",
-      "leader": "Zayd Hamzah, Ali Rasheed, Hasan Qasim",
+      "leader": "Dhirgham Suwadi al-Husaini, Raheem Ghilab al-Shiblawi, Muhammad Musa",
       "start_date": "06-12-2026 08:49 AM",
       "start_iso": "2026-12-06T08:49:49.377755+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "20458475-a482-4444-93e6-c1eef785a9dd",
@@ -93,7 +127,7 @@
       "start_date": "05-12-2026 06:42 PM",
       "start_iso": "2026-12-05T18:42:42.440364+03:00",
       "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "717a275a-1476-41fa-acef-509cae0038d9",
@@ -110,7 +144,7 @@
       "start_date": "23-11-2026 08:40 AM",
       "start_iso": "2026-11-23T08:40:45.989830+03:00",
       "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -127,7 +161,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "c9237b0d-2b74-4566-91c2-fe36e1af92c8",
@@ -144,7 +178,7 @@
       "start_date": "28-09-2026 08:00 AM",
       "start_iso": "2026-09-28T08:00:00+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "e3184291-8eef-4a05-ad11-5639a24520ac",
@@ -161,7 +195,7 @@
       "start_date": "25-09-2026 09:18 AM",
       "start_iso": "2026-09-25T09:18:44.489805+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     },
     {
       "id": "5477dd2f-7c87-409b-94d2-b5c3bee45819",
@@ -178,7 +212,7 @@
       "start_date": "08-01-2026 07:53 AM",
       "start_iso": "2026-01-08T07:53:39.337356+03:00",
       "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-      "updated_at": "2026-12-07T03:46:01.916878+03:00"
+      "updated_at": "2026-12-07T11:59:27.426400+03:00"
     }
   ]
 }
