@@ -69,25 +69,25 @@
     "stage": "New",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01",
     "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "New",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "e3184291-8eef-4a05-ad11-5639a24520ac": {
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -207,7 +207,7 @@
     "stage": "New",
     "description": "Task Created by: Muhammad Layth (muhlayth) \nيرجى ارسال فريق لتجييك المسار بين CCR1036 port SFP1 و الربيتر Najaf Optic-2  port XGigabitEthernet0/0/22",
     "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "adc6434b-69d3-bfcb-4c6b-83b968ac5493": {
     "stage": "Processing",
@@ -249,19 +249,19 @@
     "stage": "New",
     "description": "Task Created by: Haydar Hussain al-Khazali (hkhazali) \nيرجى ارسال تيم لتجييك المسار ساحب من SW/10.236.141.210/p41 - RNASHAMA \nرقم الزبون 07834151643",
     "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "a63596e8-5f5a-45b4-b330-252b8103d87f": {
     "stage": "New",
     "description": "Task Created by: Sarmad Saad Abu al-Saad (sasaad) \nNidaa-3 C3850 port 27\nالوكيل مسلم اسفبي 10G الى المخزن .. يرجى ارسال فني لاستلامها وتجييك نوعها Sopto وتحويل المسار 10G",
     "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "ef701b82-a19f-450e-bc9e-b94bad2347ee": {
     "stage": "Accepted",
     "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNAMNATH-RpGwy01  &  MANTH-BB: Link down",
     "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-    "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   },
   "9a59e99c-4874-86d6-1698-6c866acd9b9c": {
     "stage": "Processing",
@@ -274,5 +274,11 @@
     "description": "Survey and maintenance",
     "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
     "last_seen_at": "2026-12-06T21:55:34.476056+03:00"
+  },
+  "6c4a1aa5-25fb-44a1-988f-2dfaba4b3536": {
+    "stage": "New",
+    "description": "Al-Haydarya\nFAT Down-(FMS)\nFDT80-HYD-RNJ01\nFAT27-80-HYD\nType: FAT Down-(FMS) | Number of User Effected: 9",
+    "stage_changed_at": "2026-12-07T03:46:01.916878+03:00",
+    "last_seen_at": "2026-12-07T03:46:01.916878+03:00"
   }
 }
