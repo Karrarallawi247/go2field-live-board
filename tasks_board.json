@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T01:29:46.778751+03:00",
-  "generated_display": "08-12-2026 01:29:46 AM",
+  "generated_at": "2026-12-08T10:49:41.903975+03:00",
+  "generated_display": "08-12-2026 10:49:41 AM",
   "stages": [
     "New",
     "Assigned",
@@ -11,9 +11,26 @@
   ],
   "tasks": [
     {
+      "id": "f06c07f0-425d-1894-41bf-08596db663c6",
+      "code": "GT-1268358",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "لحام",
+      "title": "لحام كوفة٣- عباسية",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Al- Kufa3",
+      "leader": "Ali Rasheed, Hasan Falih al-Juburi, Hasan Qasim, Muhsin Ali Ajmi",
+      "start_date": "08-12-2026 08:14 AM",
+      "start_iso": "2026-12-08T08:14:29.638000+03:00",
+      "stage_changed_at": "2026-12-08T10:49:41.903975+03:00",
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
+    },
+    {
       "id": "74aedcdb-61b8-49f3-ac2a-14dae99747af",
       "code": "GT-1267811",
-      "stage": "New",
+      "stage": "Assigned",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAMKRMA-RpGwy01 || RNANJF73-RpGwy01- fiber cut",
@@ -21,11 +38,11 @@
       "type": "FOC-Fiber Cut_not Impact",
       "category": "Maintenace-EL",
       "sites": "Najaf 73",
-      "leader": "No leader assigned",
+      "leader": "Ahmad Muhammad al-Karafi, Dhirgham Suwadi al-Husaini, Abbas Munthir",
       "start_date": "07-12-2026 02:22 PM",
       "start_iso": "2026-12-07T14:22:49.678820+03:00",
-      "stage_changed_at": "2026-12-08T01:29:46.778751+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "stage_changed_at": "2026-12-08T10:49:41.903975+03:00",
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "059e186d-7650-4b35-ad6e-670d7daa21f4",
@@ -42,7 +59,7 @@
       "start_date": "06-12-2026 10:42 AM",
       "start_iso": "2026-12-06T10:42:29.464960+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "a63596e8-5f5a-45b4-b330-252b8103d87f",
@@ -59,12 +76,12 @@
       "start_date": "06-12-2026 10:36 AM",
       "start_iso": "2026-12-06T10:36:35.975297+03:00",
       "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "20458475-a482-4444-93e6-c1eef785a9dd",
       "code": "GT-1266092",
-      "stage": "New",
+      "stage": "Accepted",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Muhammad Layth (muhlayth) \nيرجى ارسال فريق لتجييك المسار بين CCR1036 port SFP1 و الربيتر Najaf Optic-2  port XGigabitEthernet0/0/22",
@@ -72,11 +89,11 @@
       "type": "FOC-Fiber Cut_not Impact",
       "category": "Maintenace-EL",
       "sites": "Najaf Shop(Canceled)",
-      "leader": "No leader assigned",
+      "leader": "Sajjad Basheer al-Masudi, Muhammad Musa, Tahir Ghazi al-Masudi, Abbas Fadhil al-Karafi",
       "start_date": "05-12-2026 06:42 PM",
       "start_iso": "2026-12-05T18:42:42.440364+03:00",
-      "stage_changed_at": "2026-12-06T00:34:14.308706+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "stage_changed_at": "2026-12-08T10:49:41.903975+03:00",
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "717a275a-1476-41fa-acef-509cae0038d9",
@@ -93,7 +110,7 @@
       "start_date": "23-11-2026 08:40 AM",
       "start_iso": "2026-11-23T08:40:45.989830+03:00",
       "stage_changed_at": "2026-12-06T21:55:34.476056+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -110,7 +127,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "c9237b0d-2b74-4566-91c2-fe36e1af92c8",
@@ -127,7 +144,7 @@
       "start_date": "28-09-2026 08:00 AM",
       "start_iso": "2026-09-28T08:00:00+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "e3184291-8eef-4a05-ad11-5639a24520ac",
@@ -144,7 +161,7 @@
       "start_date": "25-09-2026 09:18 AM",
       "start_iso": "2026-09-25T09:18:44.489805+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     },
     {
       "id": "5477dd2f-7c87-409b-94d2-b5c3bee45819",
@@ -161,7 +178,7 @@
       "start_date": "08-01-2026 07:53 AM",
       "start_iso": "2026-01-08T07:53:39.337356+03:00",
       "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-      "updated_at": "2026-12-08T01:29:46.778751+03:00"
+      "updated_at": "2026-12-08T10:49:41.903975+03:00"
     }
   ]
 }
