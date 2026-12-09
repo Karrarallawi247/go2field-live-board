@@ -75,19 +75,19 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
-    "stage": "Assigned",
+    "stage": "Accepted",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
-    "stage_changed_at": "2026-12-08T22:49:35.608630+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "stage_changed_at": "2026-12-09T21:02:35.907976+03:00",
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   },
   "e3184291-8eef-4a05-ad11-5639a24520ac": {
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -249,13 +249,13 @@
     "stage": "New",
     "description": "Task Created by: Haydar Hussain al-Khazali (hkhazali) \nيرجى ارسال تيم لتجييك المسار ساحب من SW/10.236.141.210/p41 - RNASHAMA \nرقم الزبون 07834151643",
     "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   },
   "a63596e8-5f5a-45b4-b330-252b8103d87f": {
     "stage": "New",
     "description": "Task Created by: Sarmad Saad Abu al-Saad (sasaad) \nNidaa-3 C3850 port 27\nالوكيل مسلم اسفبي 10G الى المخزن .. يرجى ارسال فني لاستلامها وتجييك نوعها Sopto وتحويل المسار 10G",
     "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   },
   "ef701b82-a19f-450e-bc9e-b94bad2347ee": {
     "stage": "Accepted",
@@ -333,7 +333,7 @@
     "stage": "New",
     "description": "Task Created by: Sayf Muhannad al-Rawi (sayfmuhann) \nيرجى ارسال تيم لتجيك بور المسار:\nCCR1036-SFP2 ------------------- Rawan-2[BT-NJ-10039] -------------- XGigabitEthernet0/0/1",
     "stage_changed_at": "2026-12-08T22:49:35.608630+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   },
   "afca8aae-14aa-4b9d-9a99-416e0f90b7d9": {
     "stage": "New",
@@ -351,6 +351,42 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-09T07:21:21.144592+03:00"
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
+  },
+  "6d691012-6029-caf0-1639-a7c4a0052dca": {
+    "stage": "Processing",
+    "description": "صيانة وكشف كابينات الصباح",
+    "stage_changed_at": "2026-12-09T21:02:35.907976+03:00",
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
+  },
+  "8f7adede-aa1f-edd8-be68-a0141a0900e9": {
+    "stage": "Processing",
+    "description": "كشف وصيانة كابينات الصباح",
+    "stage_changed_at": "2026-12-09T21:02:35.907976+03:00",
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
+  },
+  "36fae7f0-554a-c18e-f737-30e07d1f2f30": {
+    "stage": "Processing",
+    "description": "شفت عمل اضافي",
+    "stage_changed_at": "2026-12-09T21:02:35.907976+03:00",
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
+  },
+  "1ae764c8-755d-933a-ecc6-25843291c718": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم المتضرر",
+    "stage_changed_at": "2026-12-09T21:02:35.907976+03:00",
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
+  },
+  "381d1f6f-add2-bd93-61a6-7d4c7ada70f3": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم المتضرره",
+    "stage_changed_at": "2026-12-09T21:02:35.907976+03:00",
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
+  },
+  "19da3182-4e55-403a-b572-3ff7f19a7339": {
+    "stage": "New",
+    "description": "Task Created by: Muhannad Husam (muhusam) \nتحية طيبة,\nيرجى ارسال تيم لاصلاح القطع في المسار CRS326-SFP1 ------------------ Rawan-2[BT-NJ-10039] بورت 38",
+    "stage_changed_at": "2026-12-09T21:02:35.907976+03:00",
+    "last_seen_at": "2026-12-09T21:02:35.907976+03:00"
   }
 }
