@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T10:30:29.856271+03:00",
-  "generated_display": "10-12-2026 10:30:29 AM",
+  "generated_at": "2026-12-11T03:31:49.751001+03:00",
+  "generated_display": "11-12-2026 03:31:49 AM",
   "stages": [
     "New",
     "Assigned",
@@ -11,38 +11,21 @@
   ],
   "tasks": [
     {
-      "id": "a264e359-b7ce-3acf-3718-3cf2c2fef8b9",
-      "code": "GT-1270167",
+      "id": "37b7a14e-5cf2-0d24-7428-cd71e5c266c5",
+      "code": "GT-1270917",
       "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "صيانة كابينات الصباح",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "صيانة مسارات حلم المتضرره",
       "title": "Maintenance ",
       "type": "Duty",
       "category": "Maintenance",
-      "sites": "FDT84-HUR-RNJ08",
-      "leader": "Ahmed Haydar al-Darraji, Mohammad Ali Al-araibi, Hadi Kadhum al-Juburi",
-      "start_date": "10-12-2026 08:00 AM",
-      "start_iso": "2026-12-10T08:00:00+03:00",
-      "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
-    },
-    {
-      "id": "f1bd2619-8aa1-46f2-945d-450e808d5090",
-      "code": "GT-1270480",
-      "stage": "New",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nالسلام عليكم نحتاج فني مع بكتيله ملتي مود لربط جهاز في غرفة الباكبات",
-      "title": "صرف جهاز من مخزن النجف",
-      "type": "Install",
-      "category": "Support-EL",
       "sites": "Najaf DC2",
-      "leader": "No leader assigned",
-      "start_date": "10-12-2026 09:04 AM",
-      "start_iso": "2026-12-10T09:04:58.433595+03:00",
-      "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "leader": "Rasheed Hameed, Faiz Sabah, Ali Abbas",
+      "start_date": "10-12-2026 04:51 PM",
+      "start_iso": "2026-12-10T16:51:17.991000+03:00",
+      "stage_changed_at": "2026-12-11T03:31:49.751001+03:00",
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "c545ca98-abb6-4812-a74d-de2e2eb6b202",
@@ -59,7 +42,7 @@
       "start_date": "10-12-2026 08:49 AM",
       "start_iso": "2026-12-10T08:49:19.321546+03:00",
       "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "c37a18d8-759d-49ce-af93-1898910d2db7",
@@ -76,58 +59,7 @@
       "start_date": "10-12-2026 08:16 AM",
       "start_iso": "2026-12-10T08:16:30.494075+03:00",
       "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
-    },
-    {
-      "id": "5a6c3e97-075f-7279-7617-fd044d274f6f",
-      "code": "GT-1270174",
-      "stage": "Accepted",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "شفت متابعة اضافي بديل",
-      "title": "Duty",
-      "type": "Duty",
-      "category": "Maintenance",
-      "sites": "Najaf DC2",
-      "leader": "Hasan Falih al-Juburi",
-      "start_date": "10-12-2026 08:00 AM",
-      "start_iso": "2026-12-10T08:00:00+03:00",
-      "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
-    },
-    {
-      "id": "8d1bc713-eb42-d107-af68-f3a366209317",
-      "code": "GT-1270170",
-      "stage": "Processing",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "صيانة مسارات حلم",
-      "title": "Maintenance ",
-      "type": "Duty",
-      "category": "Maintenance",
-      "sites": "Najaf DC2",
-      "leader": "Muhsin Ali Ajmi, Hasan Qasim, Zayd Hamzah",
-      "start_date": "10-12-2026 08:00 AM",
-      "start_iso": "2026-12-10T08:00:00+03:00",
-      "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
-    },
-    {
-      "id": "4bb589f0-f13d-65ee-5aae-deb0afd1bc58",
-      "code": "GT-1270168",
-      "stage": "Processing",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "صيانة مسارات حلم",
-      "title": "Maintenance ",
-      "type": "Duty",
-      "category": "Maintenance",
-      "sites": "Najaf DC2",
-      "leader": "Raheem Ghilab al-Shiblawi, Muhammad Musa, Dhirgham Suwadi al-Husaini",
-      "start_date": "10-12-2026 08:00 AM",
-      "start_iso": "2026-12-10T08:00:00+03:00",
-      "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -144,12 +76,12 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "cc3dff25-6737-4bf2-af15-d593ed35d83f",
       "code": "GT-1268806",
-      "stage": "New",
+      "stage": "Assigned",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Sayf Muhannad al-Rawi (sayfmuhann) \nيرجى ارسال تيم لتجيك بور المسار:\nCCR1036-SFP2 ------------------- Rawan-2[BT-NJ-10039] -------------- XGigabitEthernet0/0/1",
@@ -157,16 +89,16 @@
       "type": "FOC-Path Issue_not Impacted",
       "category": "Maintenace-EL",
       "sites": "Najaf Shop(Canceled)",
-      "leader": "No leader assigned",
+      "leader": "Hasan Falih al-Juburi",
       "start_date": "08-12-2026 03:54 PM",
       "start_iso": "2026-12-08T15:54:23.093775+03:00",
-      "stage_changed_at": "2026-12-08T22:49:35.608630+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "stage_changed_at": "2026-12-11T03:31:49.751001+03:00",
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "a63596e8-5f5a-45b4-b330-252b8103d87f",
       "code": "GT-1266577",
-      "stage": "New",
+      "stage": "Assigned",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Sarmad Saad Abu al-Saad (sasaad) \nNidaa-3 C3850 port 27\nالوكيل مسلم اسفبي 10G الى المخزن .. يرجى ارسال فني لاستلامها وتجييك نوعها Sopto وتحويل المسار 10G",
@@ -174,11 +106,11 @@
       "type": "Smart Hand",
       "category": "Support-EL",
       "sites": "10.150.109.1@najaf10647, Nidaa-3",
-      "leader": "No leader assigned",
+      "leader": "Ali Abbas, Faiz Sabah",
       "start_date": "06-12-2026 10:36 AM",
       "start_iso": "2026-12-06T10:36:35.975297+03:00",
-      "stage_changed_at": "2026-12-06T13:51:30.558703+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "stage_changed_at": "2026-12-11T03:31:49.751001+03:00",
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -195,24 +127,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
-    },
-    {
-      "id": "c9237b0d-2b74-4566-91c2-fe36e1af92c8",
-      "code": "GT-1205247",
-      "stage": "Assigned",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nRNAABAS2-RpGwy01  |  RNAKUFA3-RpGwy01",
-      "title": "\tRNAABAS2-RpGwy01\tInterface TwentyFiveGigE0/0/0/20(25G-RNAKUFA3-RpGwy01-Twe1/0/23-BX): Link down",
-      "type": "FOC-Fiber Cut_not Impact",
-      "category": "Maintenace-EL",
-      "sites": "Al-Abassiya-2",
-      "leader": "Rasheed Hameed, Faiz Sabah, Hussain Ali",
-      "start_date": "28-09-2026 08:00 AM",
-      "start_iso": "2026-09-28T08:00:00+03:00",
-      "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "e3184291-8eef-4a05-ad11-5639a24520ac",
@@ -229,7 +144,7 @@
       "start_date": "25-09-2026 09:18 AM",
       "start_iso": "2026-09-25T09:18:44.489805+03:00",
       "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     },
     {
       "id": "5477dd2f-7c87-409b-94d2-b5c3bee45819",
@@ -246,7 +161,7 @@
       "start_date": "08-01-2026 07:53 AM",
       "start_iso": "2026-01-08T07:53:39.337356+03:00",
       "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-      "updated_at": "2026-12-10T10:30:29.856271+03:00"
+      "updated_at": "2026-12-11T03:31:49.751001+03:00"
     }
   ]
 }
