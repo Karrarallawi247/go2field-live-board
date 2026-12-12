@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -87,7 +87,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -255,7 +255,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Sarmad Saad Abu al-Saad (sasaad) \nNidaa-3 C3850 port 27\nالوكيل مسلم اسفبي 10G الى المخزن .. يرجى ارسال فني لاستلامها وتجييك نوعها Sopto وتحويل المسار 10G",
     "stage_changed_at": "2026-12-11T03:31:49.751001+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   },
   "ef701b82-a19f-450e-bc9e-b94bad2347ee": {
     "stage": "Accepted",
@@ -333,7 +333,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Sayf Muhannad al-Rawi (sayfmuhann) \nيرجى ارسال تيم لتجيك بور المسار:\nCCR1036-SFP2 ------------------- Rawan-2[BT-NJ-10039] -------------- XGigabitEthernet0/0/1",
     "stage_changed_at": "2026-12-11T03:31:49.751001+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   },
   "afca8aae-14aa-4b9d-9a99-416e0f90b7d9": {
     "stage": "New",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -411,7 +411,7 @@
     "stage": "New",
     "description": "Task Created by: Ahmad Mohammad (ahmamohamm) \nيرجى ارسال تيم لتجييك القطع\nCRS326-SFP1 --------> Nidaa-3[BT-NJ-10043] ---------> XGigabitEthernet0/0/40",
     "stage_changed_at": "2026-12-10T10:30:29.856271+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   },
   "5a6c3e97-075f-7279-7617-fd044d274f6f": {
     "stage": "Accepted",
@@ -459,6 +459,36 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNAMHNYA-RpGwy01  -  RNASHAM2-RpGwy01",
     "stage_changed_at": "2026-12-11T18:38:07.642477+03:00",
-    "last_seen_at": "2026-12-11T18:38:07.642477+03:00"
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+  },
+  "30f34253-21fe-430e-b249-8f627768714c": {
+    "stage": "Assigned",
+    "description": "يرجى المتابعه الكابينه الي قبلها عليها يوزر ومضرر مسارها بسبب الحفريات الي يم هاي الكابينه\nجان الأبي يذب ماي قليل حافره ابو البيت رايد يسوي اثناء الحفر\n\nType: Civil Work-(FMS)",
+    "stage_changed_at": "2026-12-12T10:50:26.626044+03:00",
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+  },
+  "6c96e211-1a64-5f57-658b-8aa34ceb3f38": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-12T10:50:26.626044+03:00",
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+  },
+  "48eb7dd7-cc5f-cff6-2838-e22c5c63d238": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-12T10:50:26.626044+03:00",
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+  },
+  "8707620c-5208-7ade-9f5d-1cfc121a73d2": {
+    "stage": "Processing",
+    "description": "متابعة اعمال الصيانه",
+    "stage_changed_at": "2026-12-12T10:50:26.626044+03:00",
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+  },
+  "41b98ac0-1250-47f1-8651-1f55de703e23": {
+    "stage": "Processing",
+    "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAMNATH-RpGwy01 RNAMNTH2-RpGwy01",
+    "stage_changed_at": "2026-12-12T10:50:26.626044+03:00",
+    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
   }
 }
