@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+    "last_seen_at": "2026-12-13T02:25:00.332861+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -87,7 +87,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+    "last_seen_at": "2026-12-13T02:25:00.332861+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+    "last_seen_at": "2026-12-13T02:25:00.332861+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -255,7 +255,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Sarmad Saad Abu al-Saad (sasaad) \nNidaa-3 C3850 port 27\nالوكيل مسلم اسفبي 10G الى المخزن .. يرجى ارسال فني لاستلامها وتجييك نوعها Sopto وتحويل المسار 10G",
     "stage_changed_at": "2026-12-11T03:31:49.751001+03:00",
-    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+    "last_seen_at": "2026-12-13T02:25:00.332861+03:00"
   },
   "ef701b82-a19f-450e-bc9e-b94bad2347ee": {
     "stage": "Accepted",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+    "last_seen_at": "2026-12-13T02:25:00.332861+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -490,5 +490,17 @@
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAMNATH-RpGwy01 RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-12T10:50:26.626044+03:00",
     "last_seen_at": "2026-12-12T10:50:26.626044+03:00"
+  },
+  "4e00e092-186b-5c4c-56ff-6428fbb53bbc": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-13T02:25:00.332861+03:00",
+    "last_seen_at": "2026-12-13T02:25:00.332861+03:00"
+  },
+  "b5bc445d-ef92-4a2f-88f0-de352b47287c": {
+    "stage": "New",
+    "description": "Task Created by: Abid Allah Abid al-Majeed al-Rawi (abmajeed) \nمتابعة ارسال فني لاستبدال ال sfp  من الربيتر بورت  15\nرقم الوكيل 7803290050 \nالسيريال  الحالي SP1992918078",
+    "stage_changed_at": "2026-12-13T02:25:00.332861+03:00",
+    "last_seen_at": "2026-12-13T02:25:00.332861+03:00"
   }
 }
