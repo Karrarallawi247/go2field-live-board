@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -87,7 +87,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -255,7 +255,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Sarmad Saad Abu al-Saad (sasaad) \nNidaa-3 C3850 port 27\nالوكيل مسلم اسفبي 10G الى المخزن .. يرجى ارسال فني لاستلامها وتجييك نوعها Sopto وتحويل المسار 10G",
     "stage_changed_at": "2026-12-11T03:31:49.751001+03:00",
-    "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   },
   "ef701b82-a19f-450e-bc9e-b94bad2347ee": {
     "stage": "Accepted",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -504,15 +504,45 @@
     "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
   },
   "d3190822-326b-4c32-bf7f-51699508c1dc": {
-    "stage": "New",
+    "stage": "Accepted",
     "description": "Task Created by: Abid Allah Abid al-Majeed al-Rawi (abmajeed) \nمتابعة ارسال فني لتحويل المسار من الهواوي للسسكو  WS-C3650   port Te1/1/4",
-    "stage_changed_at": "2026-12-14T04:46:53.066932+03:00",
-    "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
+    "stage_changed_at": "2026-12-14T19:24:05.995345+03:00",
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   },
   "942fb5f0-c61a-40c1-a23c-31c5e0ebed2d": {
     "stage": "New",
     "description": "Task Created by: Ammar Maan al-Hadi (amaan) \nRNAKUFA3-RpGwy01 Interface Twe1/0/22(25G-RNAABAS2-RpGwy01-TwentyFiveGigE0/0/0/20-BX): Link down",
     "stage_changed_at": "2026-12-14T04:46:53.066932+03:00",
     "last_seen_at": "2026-12-14T04:46:53.066932+03:00"
+  },
+  "8745a21d-773f-4050-981b-3cd5f5bbf1e5": {
+    "stage": "Processing",
+    "description": "fat down\nFDT77 FAT26 FAT27 FAT28\nType: FAT Down-(FMS) | Number of User Effected: 17",
+    "stage_changed_at": "2026-12-14T19:24:05.995345+03:00",
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
+  },
+  "bc45e490-81ad-4586-8840-05f07b8f9c1e": {
+    "stage": "New",
+    "description": "تعديل الكابينة وحسب الايميل المرفق\nType: Civil Work-(FMS)",
+    "stage_changed_at": "2026-12-14T19:24:05.995345+03:00",
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
+  },
+  "26068dc1-40e9-04a5-faa0-88a6aace5f1d": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم المتضرره",
+    "stage_changed_at": "2026-12-14T19:24:05.995345+03:00",
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
+  },
+  "2a7b207f-0627-490d-af02-01b40eecbfda": {
+    "stage": "New",
+    "description": "Task Created by: Huthaifa Muhammad Saeed al-Raheem (hmuhammads) \nيرجى ارسال تيم لتجييك القطع في مبيت النجف يعمل على مسار واحد وطافي من البارحة \nCRS326-SFP1 ---------------------- Nidaa-3[BT-NJ-10043] -- XGigabitEthernet0/0/40",
+    "stage_changed_at": "2026-12-14T19:24:05.995345+03:00",
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
+  },
+  "8b6b1cfc-e331-4314-ac9d-3a3cd60fe6ef": {
+    "stage": "New",
+    "description": "Task Created by: Sayf Muhannad al-Rawi (sayfmuhann) \nيرجى ارسال تيم لتجيك المسار:\nCCR1036-SFP1 ------------ Najaf Optic-2[BT-NJ-10032] ---------- XGigabitEthernet0/0/22",
+    "stage_changed_at": "2026-12-14T19:24:05.995345+03:00",
+    "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   }
 }
