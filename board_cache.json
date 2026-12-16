@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -570,10 +570,10 @@
     "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
   },
   "067bbf0d-06cc-4428-b8b6-0c0c55310f4f": {
-    "stage": "New",
+    "stage": "Accepted",
     "description": "Task Created by: Muhammad Basim al-Humaydawi (mubasim) \nHigh power 16 - \n\nfrom HUrria port 13",
-    "stage_changed_at": "2026-12-15T15:52:02.316600+03:00",
-    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
   },
   "f478cee3-15f9-451a-aefb-0e4a99226b6e": {
     "stage": "Processing",
@@ -598,5 +598,53 @@
     "description": "survey",
     "stage_changed_at": "2026-12-16T09:09:30.569829+03:00",
     "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
+  },
+  "7f55fe5d-89eb-416f-84f6-5cc6d77c9105": {
+    "stage": "New",
+    "description": "يوزريه اونلاين و طبيعي بورات\nفقط تثبيت\nfat box\nType: Replace Damage Item / LM-(FMS)",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
+  },
+  "c59e6c5f-53f0-d8ee-64af-e4b7fb354a9a": {
+    "stage": "Processing",
+    "description": "اعادة المسارات من الهواىي الى الاندر",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
+  },
+  "9cd1eedc-91cb-30b9-6582-1772fd5995df": {
+    "stage": "Accepted",
+    "description": "صيانة مسارات حلم",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
+  },
+  "855071c7-47f6-476a-9995-d9d252758ad7": {
+    "stage": "Processing",
+    "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNANJF73-RpGwy01 | RNANIDA2-RpGwy01",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
+  },
+  "8591e86f-e007-4a92-a191-b21ea54f7922": {
+    "stage": "New",
+    "description": "Task Created by: Muhannad Waleed (muhanwalee) \nيرجى ارسال فني فايبر مع فني البور الى سايت الحيدرية باكبون لربط الجهاز الجديد موعد الدخول الساعة 10 صباحاً حسب التنسيق مع حسن \nوارسال معه بكتيلات ملتي مود عدد 2\nيرجى التواصل مع الرقم 07870053005",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
+  },
+  "b4d3a062-0663-2da3-2efd-870ba2e91bb5": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
+  },
+  "8263d529-57e4-49c6-b188-1418d036ddf1": {
+    "stage": "Processing",
+    "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAMHNYA-RpGwy01 -RNAHURIA-RpGwy01",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
+  },
+  "9f0c174a-eabc-4422-b704-348e95ca3290": {
+    "stage": "New",
+    "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
+    "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
+    "last_seen_at": "2026-12-16T20:04:39.593016+03:00"
   }
 }
