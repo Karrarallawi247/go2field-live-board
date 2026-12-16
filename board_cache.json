@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -87,7 +87,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 low power",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
   },
   "d06a7d03-2baf-4687-aa24-b7437547a8ed": {
     "stage": "New",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -540,10 +540,10 @@
     "last_seen_at": "2026-12-14T19:24:05.995345+03:00"
   },
   "8b6b1cfc-e331-4314-ac9d-3a3cd60fe6ef": {
-    "stage": "Processing",
+    "stage": "Accepted",
     "description": "Task Created by: Sayf Muhannad al-Rawi (sayfmuhann) \nيرجى ارسال تيم لتجيك المسار:\nCCR1036-SFP1 ------------ Najaf Optic-2[BT-NJ-10032] ---------- XGigabitEthernet0/0/22",
-    "stage_changed_at": "2026-12-15T15:52:02.316600+03:00",
-    "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
+    "stage_changed_at": "2026-12-16T09:09:30.569829+03:00",
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
   },
   "a0ae8471-41f5-44e1-8b3c-ff6324b26401": {
     "stage": "Processing",
@@ -573,7 +573,7 @@
     "stage": "New",
     "description": "Task Created by: Muhammad Basim al-Humaydawi (mubasim) \nHigh power 16 - \n\nfrom HUrria port 13",
     "stage_changed_at": "2026-12-15T15:52:02.316600+03:00",
-    "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
   },
   "f478cee3-15f9-451a-aefb-0e4a99226b6e": {
     "stage": "Processing",
@@ -586,5 +586,17 @@
     "description": "0000",
     "stage_changed_at": "2026-12-15T15:52:02.316600+03:00",
     "last_seen_at": "2026-12-15T15:52:02.316600+03:00"
+  },
+  "b6e43428-c3ac-ba2d-23a6-dfbc95d4f458": {
+    "stage": "Accepted",
+    "description": "survey",
+    "stage_changed_at": "2026-12-16T09:09:30.569829+03:00",
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
+  },
+  "1eabf062-afb6-6e44-ed4b-1ded96d3f18c": {
+    "stage": "Assigned",
+    "description": "survey",
+    "stage_changed_at": "2026-12-16T09:09:30.569829+03:00",
+    "last_seen_at": "2026-12-16T09:09:30.569829+03:00"
   }
 }
