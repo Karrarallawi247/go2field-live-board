@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-01T15:34:24.290100+03:00",
-    "last_seen_at": "2026-12-17T13:07:41.525989+03:00"
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -171,7 +171,7 @@
     "stage": "On Hold",
     "description": "Task Created by: Dhuha Harith al-Azzawi (dharith) \nLink down\nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-05T05:07:27.839587+03:00",
-    "last_seen_at": "2026-12-17T13:07:41.525989+03:00"
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
   },
   "076b3945-dd41-424d-b27d-2708f5c2fe66": {
     "stage": "New",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-17T13:07:41.525989+03:00"
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,13 +645,13 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-17T13:07:41.525989+03:00"
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
     "description": "ارجاع المسار underground\nType: Civil Work-(FMS)",
     "stage_changed_at": "2026-12-17T13:07:41.525989+03:00",
-    "last_seen_at": "2026-12-17T13:07:41.525989+03:00"
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
   },
   "31880e8e-09d5-86fe-2e59-9f037bc2aab6": {
     "stage": "Processing",
@@ -666,9 +666,33 @@
     "last_seen_at": "2026-12-17T13:07:41.525989+03:00"
   },
   "7736f651-f924-4ebd-aef8-205a6d5f0090": {
-    "stage": "Accepted",
+    "stage": "Assigned",
     "description": "سحب الاسفبيات بورت 8 وبورت 20\nSP1807178174\nSP2005074181",
-    "stage_changed_at": "2026-12-17T13:07:41.525989+03:00",
-    "last_seen_at": "2026-12-17T13:07:41.525989+03:00"
+    "stage_changed_at": "2026-12-17T19:28:14.644730+03:00",
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
+  },
+  "20d84f14-e333-47a7-897a-21f48479946c": {
+    "stage": "Accepted",
+    "description": "الجامعة\nHigh power\nFDT 15\nFAT 25\nIN -14\nOUT LOW\nType: FAT High Power-(FMS) | Number of User Effected: 6",
+    "stage_changed_at": "2026-12-17T19:28:14.644730+03:00",
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
+  },
+  "777fb2a7-7f87-2b73-b781-7b8a298912b7": {
+    "stage": "Processing",
+    "description": "ارجاع العمود دفن",
+    "stage_changed_at": "2026-12-17T19:28:14.644730+03:00",
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
+  },
+  "11c296fe-8dab-48c3-92c7-ee287fdde5a8": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم",
+    "stage_changed_at": "2026-12-17T19:28:14.644730+03:00",
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
+  },
+  "1fb62880-e828-b722-04ce-2abe2d82cc35": {
+    "stage": "Processing",
+    "description": "صيانة مسارات حلم",
+    "stage_changed_at": "2026-12-17T19:28:14.644730+03:00",
+    "last_seen_at": "2026-12-17T19:28:14.644730+03:00"
   }
 }
