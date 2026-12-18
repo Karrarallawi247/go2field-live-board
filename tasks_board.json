@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T02:52:31.507494+03:00",
-  "generated_display": "18-12-2026 02:52:31 AM",
+  "generated_at": "2026-12-18T05:48:10.620170+03:00",
+  "generated_display": "18-12-2026 05:48:10 AM",
   "stages": [
     "New",
     "Assigned",
@@ -10,23 +10,6 @@
     "Done"
   ],
   "tasks": [
-    {
-      "id": "7736f651-f924-4ebd-aef8-205a6d5f0090",
-      "code": "GT-1276263",
-      "stage": "Processing",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "سحب الاسفبيات بورت 8 وبورت 20\nSP1807178174\nSP2005074181",
-      "title": "&#1587;&#1581;&#1576; &#1575;&#1587;&#1601;&#1576;&#1610;",
-      "type": "Dismantle",
-      "category": "Support-EL",
-      "sites": "Al- Kufa4",
-      "leader": "Ali Abbas, Sajjad Ahmad, Zayd Salim",
-      "start_date": "17-12-2026 11:28 AM",
-      "start_iso": "2026-12-17T11:28:00+03:00",
-      "stage_changed_at": "2026-12-18T02:52:31.507494+03:00",
-      "updated_at": "2026-12-18T02:52:31.507494+03:00"
-    },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
       "code": "GT-1275505",
@@ -42,7 +25,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-18T02:52:31.507494+03:00"
+      "updated_at": "2026-12-18T05:48:10.620170+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -59,7 +42,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-18T02:52:31.507494+03:00"
+      "updated_at": "2026-12-18T05:48:10.620170+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -76,7 +59,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-18T02:52:31.507494+03:00",
-      "updated_at": "2026-12-18T02:52:31.507494+03:00"
+      "updated_at": "2026-12-18T05:48:10.620170+03:00"
     }
   ]
 }
