@@ -75,7 +75,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-18T02:52:31.507494+03:00",
-    "last_seen_at": "2026-12-18T05:48:10.620170+03:00"
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-18T05:48:10.620170+03:00"
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-18T05:48:10.620170+03:00"
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -694,5 +694,35 @@
     "description": "صيانة مسارات حلم",
     "stage_changed_at": "2026-12-17T19:28:14.644730+03:00",
     "last_seen_at": "2026-12-17T23:41:14.679162+03:00"
+  },
+  "ebc877a1-9717-9e5b-a474-0a8192ff74b7": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-18T11:52:40.262906+03:00",
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
+  },
+  "521d1ce0-ff86-4e53-881c-404b3eef5478": {
+    "stage": "New",
+    "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAKUFA3-RpGwy01 | RNAKUFA5-RpGwy01 Cut",
+    "stage_changed_at": "2026-12-18T11:52:40.262906+03:00",
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
+  },
+  "2ffc23e1-602a-3481-8fdf-b3af868e5309": {
+    "stage": "Processing",
+    "description": "متابعة اعمال الصيانة",
+    "stage_changed_at": "2026-12-18T11:52:40.262906+03:00",
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
+  },
+  "ecf776b1-50d2-4710-994b-9815f764fcf9": {
+    "stage": "New",
+    "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNAABAS2-RpGwy01 | RNAKUFA3-RpGwy01",
+    "stage_changed_at": "2026-12-18T11:52:40.262906+03:00",
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
+  },
+  "e2cb9161-7996-4cf1-8eb5-ccdf0c96b742": {
+    "stage": "Processing",
+    "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNAKUFA4-RpGwy01 | RNAKUFA5-RpGwy01",
+    "stage_changed_at": "2026-12-18T11:52:40.262906+03:00",
+    "last_seen_at": "2026-12-18T11:52:40.262906+03:00"
   }
 }
