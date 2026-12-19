@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:36:18.092618+03:00",
-  "generated_display": "19-12-2026 04:36:18 PM",
+  "generated_at": "2026-12-19T20:50:39.262371+03:00",
+  "generated_display": "19-12-2026 08:50:39 PM",
   "stages": [
     "New",
     "Assigned",
@@ -11,9 +11,43 @@
   ],
   "tasks": [
     {
+      "id": "ca68b8d1-4479-46da-8922-2db80c44aa68",
+      "code": "GT-1278091",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Mesan\nFAT Down-(FMS)\nFDT59-MYS-RNJ07\nFAT17-59-MYS\nType: FAT Down-(FMS)",
+      "title": "93179-Helpdesk-38249",
+      "type": "FAT Down",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT17-FDT59-MYS",
+      "leader": "Muntadhar Aziz al-Fatlawi, Nazar Shalan Al-ruwaziq",
+      "start_date": "19-12-2026 07:35 PM",
+      "start_iso": "2026-12-19T19:35:35+03:00",
+      "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
+    },
+    {
+      "id": "0f37e66d-ff19-42b6-b9ce-56202d12456c",
+      "code": "GT-1278084",
+      "stage": "Assigned",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "بوكس القات قريب على كيبلات كهرباء\n32.0824125,44.3465208\n\nقص مسافة 50 سم\nType: Civil Work-(FMS)",
+      "title": "93170-Helpdesk-38247",
+      "type": "FDT Issue",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT16-FDT58-MYS",
+      "leader": "Muntadhar Aziz al-Fatlawi, Nazar Shalan Al-ruwaziq",
+      "start_date": "19-12-2026 07:22 PM",
+      "start_iso": "2026-12-19T19:22:05+03:00",
+      "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
+    },
+    {
       "id": "daf4e1c7-790a-2809-22c4-beaeeed493c0",
       "code": "GT-1277955",
-      "stage": "Accepted",
+      "stage": "Processing",
       "board": "Sabah",
       "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
       "description": "Survey and Maintenance Al-Sabah FDT's",
@@ -24,25 +58,59 @@
       "leader": "Muntadhar Aziz al-Fatlawi, Nazar Shalan Al-ruwaziq",
       "start_date": "19-12-2026 04:35 PM",
       "start_iso": "2026-12-19T16:35:53.269000+03:00",
-      "stage_changed_at": "2026-12-19T16:36:18.092618+03:00",
-      "updated_at": "2026-12-19T16:36:18.092618+03:00"
+      "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
     },
     {
-      "id": "3726263c-8e73-0f1d-3278-eba340ac29a8",
-      "code": "GT-1277712",
+      "id": "0b483a2a-4fd3-481a-8043-36ea4569cfc6",
+      "code": "GT-1278095",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Ali Salah al-Musawi (asmahdi) \nDNANJDC2-DisSw02  |  BNANAJAF-BbL3s01 \nشباب المسار ديفلب وماثر عل اسيا  بسبب اعمال الصيانه وماكو اي تبليغ من جانبكم بصيانة المسار",
+      "title": "17637293",
+      "type": "FOC-Path Issue_impact",
+      "category": "Maintenace-EL",
+      "sites": "Hai Al-Makrama-2, Tunnel21138097(172.21.138.97)",
+      "leader": "No leader assigned",
+      "start_date": "19-12-2026 07:57 PM",
+      "start_iso": "2026-12-19T19:57:19.351045+03:00",
+      "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
+    },
+    {
+      "id": "58824fe4-6b7c-7233-edf0-32003e8e180c",
+      "code": "GT-1277960",
       "stage": "Processing",
       "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance, FM Radio Maintenance",
-      "description": "Survey and maintenance",
-      "title": "Survey and maintenance ",
-      "type": "FOC-Cut-Not Impact",
-      "category": "Al-Watani Compound (only)",
-      "sites": "Hay Al-Adalaa",
-      "leader": "Zayd Hamzah, Muhsin Ali Ajmi",
-      "start_date": "19-12-2026 10:52 AM",
-      "start_iso": "2026-12-19T10:52:43.828000+03:00",
-      "stage_changed_at": "2026-12-19T16:36:18.092618+03:00",
-      "updated_at": "2026-12-19T16:36:18.092618+03:00"
+      "board_title": "FM FOC Maintenance",
+      "description": "Inspection and Maintenance of Damaged Hulum Paths",
+      "title": "Maintenance ",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Hussain Ali, Faiz Sabah, Rasheed Hameed",
+      "start_date": "19-12-2026 04:39 PM",
+      "start_iso": "2026-12-19T16:39:45.500000+03:00",
+      "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
+    },
+    {
+      "id": "200bf9a6-9de7-e262-114e-a230f538c274",
+      "code": "GT-1277959",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Inspection and Maintenance of Damaged Hulum Paths",
+      "title": "Maintenance ",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Zayd Salim, Ali Abbas, Sajjad Ahmad",
+      "start_date": "19-12-2026 04:38 PM",
+      "start_iso": "2026-12-19T16:38:39.741000+03:00",
+      "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -59,7 +127,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-19T16:36:18.092618+03:00"
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -76,7 +144,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-19T16:36:18.092618+03:00"
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -93,7 +161,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-      "updated_at": "2026-12-19T16:36:18.092618+03:00"
+      "updated_at": "2026-12-19T20:50:39.262371+03:00"
     }
   ]
 }
