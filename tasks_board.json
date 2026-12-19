@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:04:24.420544+03:00",
-  "generated_display": "19-12-2026 05:04:24 AM",
+  "generated_at": "2026-12-19T10:44:03.358026+03:00",
+  "generated_display": "19-12-2026 10:44:03 AM",
   "stages": [
     "New",
     "Assigned",
@@ -11,21 +11,89 @@
   ],
   "tasks": [
     {
-      "id": "1371a241-8236-4e17-a4f6-1198d1df7de8",
-      "code": "GT-1277271",
+      "id": "abf00e70-6f46-33e4-aae8-ccc07250a6a2",
+      "code": "GT-1277525",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Survey and maintenance",
+      "title": "Survey and maintenance ",
+      "type": "Splitter Issue",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT30-FDT75-Kufa-SHE",
+      "leader": "Ahmed Haydar al-Darraji, Mohammad Ali Al-araibi",
+      "start_date": "19-12-2026 07:51 AM",
+      "start_iso": "2026-12-19T07:51:16.759000+03:00",
+      "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
+    },
+    {
+      "id": "048f6548-6ba8-a73a-2bd6-411ea2d92c38",
+      "code": "GT-1277522",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Survey and maintenance",
+      "title": "Survey and maintenance ",
+      "type": "FAT Down",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT15-FDT10-WAFA",
+      "leader": "Ali Mutashar al-Ammari, Layth Muqdad, Zayd Sami Abu Omran",
+      "start_date": "19-12-2026 07:49 AM",
+      "start_iso": "2026-12-19T07:49:20.238000+03:00",
+      "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
+    },
+    {
+      "id": "80d3e5db-74ec-912e-4480-0d652e8038d6",
+      "code": "GT-1277643",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Inspection and Maintenance of Damaged Hulum Paths",
+      "title": "Supervision ",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Hasan Falih al-Juburi",
+      "start_date": "19-12-2026 09:22 AM",
+      "start_iso": "2026-12-19T09:22:52.941000+03:00",
+      "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
+    },
+    {
+      "id": "a93d0bdb-d00d-47ad-934f-37b5404197fb",
+      "code": "GT-1277641",
       "stage": "Accepted",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
-      "description": "Task Created by: Ahmad Raad (ahmadraad) \nيرجى ارسال فريق لاستبدال الـsfp الى 10 كيكا Najaf 73 [BT-NJ-10022] \nوالاسفيات جاهز 10G سوفتو\nمن يطلع التيم يتصل على الرقم\n07728895353",
-      "title": "Redline company",
-      "type": "Smart Hand",
-      "category": "Support-EL",
-      "sites": "Najaf 73",
-      "leader": "Sajjad Ahmad, Hussain Ali, Faiz Sabah, Zayd Salim, Rasheed Hameed",
-      "start_date": "19-12-2026 08:00 AM",
-      "start_iso": "2026-12-19T08:00:00+03:00",
-      "stage_changed_at": "2026-12-18T22:53:57.802369+03:00",
-      "updated_at": "2026-12-19T05:04:24.420544+03:00"
+      "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAMESAN-RpGwy01 || SNAJM3IA-SrGwy01-fiber cut",
+      "title": "RNAMESAN-RpGwy01\tInterface Hu1/0/52(100G-SNAJM3IA-SrGwy01-Hu1/0/2-LR): Link down",
+      "type": "FOC-Fiber Cut_not Impact",
+      "category": "Maintenace-EL",
+      "sites": "Hay Maysan",
+      "leader": "Raheem Ghilab al-Shiblawi, Muhammad Musa, Dhirgham Suwadi al-Husaini",
+      "start_date": "19-12-2026 09:19 AM",
+      "start_iso": "2026-12-19T09:19:44.576794+03:00",
+      "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
+    },
+    {
+      "id": "eb265b50-66f9-cab9-1b01-878bc27108b9",
+      "code": "GT-1277636",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Inspection and Maintenance of Damaged Hulum Paths",
+      "title": "Maintenance ",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Raheem Ghilab al-Shiblawi, Muhammad Musa, Dhirgham Suwadi al-Husaini",
+      "start_date": "19-12-2026 09:13 AM",
+      "start_iso": "2026-12-19T09:13:57.868000+03:00",
+      "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -42,7 +110,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-19T05:04:24.420544+03:00"
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -59,12 +127,12 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-19T05:04:24.420544+03:00"
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
       "code": "GT-1240870",
-      "stage": "Assigned",
+      "stage": "New",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
@@ -72,11 +140,11 @@
       "type": "FOC-Fiber Cut_not Impact",
       "category": "Maintenace-EL",
       "sites": "Najaf DC2",
-      "leader": "Hasan Falih al-Juburi",
+      "leader": "No leader assigned",
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
-      "stage_changed_at": "2026-12-18T02:52:31.507494+03:00",
-      "updated_at": "2026-12-19T05:04:24.420544+03:00"
+      "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+      "updated_at": "2026-12-19T10:44:03.358026+03:00"
     }
   ]
 }

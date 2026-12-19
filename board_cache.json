@@ -72,10 +72,10 @@
     "last_seen_at": "2026-12-08T22:49:35.608630+03:00"
   },
   "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
-    "stage": "Assigned",
+    "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
-    "stage_changed_at": "2026-12-18T02:52:31.507494+03:00",
-    "last_seen_at": "2026-12-19T05:04:24.420544+03:00"
+    "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-19T05:04:24.420544+03:00"
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-19T05:04:24.420544+03:00"
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -754,5 +754,35 @@
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNANJAF8-RpGwy01 | DNANJDC2-DisSw01 Cut",
     "stage_changed_at": "2026-12-18T18:25:53.590309+03:00",
     "last_seen_at": "2026-12-18T18:25:53.590309+03:00"
+  },
+  "abf00e70-6f46-33e4-aae8-ccc07250a6a2": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
+  },
+  "048f6548-6ba8-a73a-2bd6-411ea2d92c38": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
+  },
+  "80d3e5db-74ec-912e-4480-0d652e8038d6": {
+    "stage": "Processing",
+    "description": "Inspection and Maintenance of Damaged Hulum Paths",
+    "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
+  },
+  "a93d0bdb-d00d-47ad-934f-37b5404197fb": {
+    "stage": "Accepted",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAMESAN-RpGwy01 || SNAJM3IA-SrGwy01-fiber cut",
+    "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
+  },
+  "eb265b50-66f9-cab9-1b01-878bc27108b9": {
+    "stage": "Processing",
+    "description": "Inspection and Maintenance of Damaged Hulum Paths",
+    "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
+    "last_seen_at": "2026-12-19T10:44:03.358026+03:00"
   }
 }
