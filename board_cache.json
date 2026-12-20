@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -858,10 +858,10 @@
     "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "1c9d9e00-674c-47e3-fd70-a43c74e74cfc": {
-    "stage": "Accepted",
+    "stage": "Processing",
     "description": "0000",
-    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
-    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
   },
   "9deff691-bfd9-43db-805e-28d310ba42c6": {
     "stage": "New",
@@ -876,10 +876,10 @@
     "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "4328faf8-c110-f80f-847b-6db4fb4b4465": {
-    "stage": "Accepted",
+    "stage": "Processing",
     "description": "survey",
-    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
-    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
   },
   "5b720b8a-1521-34f4-c942-9d01625e4e18": {
     "stage": "Processing",
@@ -892,5 +892,35 @@
     "description": "survey",
     "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
     "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "76208e00-3279-4462-a43b-931e187a1a41": {
+    "stage": "New",
+    "description": "Task Created by: Abid Allah Abid al-Majeed al-Rawi (abmajeed) \nمتابعة ارسال  فني  لسحب ال sfp  من بورت 30 بلهواوي  من النجف اوبتك 2\nالسيريال  SP2050740185  وارجاعه بالركوست RTN25600",
+    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+  },
+  "3d38598f-6aa0-412d-8b16-32a31aa225fd": {
+    "stage": "New",
+    "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNANIDA3-RpGwy01 Interface FortyGigE0/0/0/28(40G-RNAMKRM2-RpGwy01-Hu1/0/52-LR): Link down",
+    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+  },
+  "a959326f-7c79-4be4-991d-4c7942774dfe": {
+    "stage": "Accepted",
+    "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nDNANJDC2-DisSw02 Interface Hu1/0/27(100G-BNANAJAF-BbL3s01-Hu1/0/1-LR): Link down",
+    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+  },
+  "f92a859c-7183-4f65-bff7-a369268b3658": {
+    "stage": "Accepted",
+    "description": "Task Created by: Ali Moteyam al-Hayali (amoteyam) \nيرجى ارسال فني لتجييك مسار النجف بكب مع الباكبون بورت 2",
+    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+  },
+  "5aa07f0e-1d0f-4ca1-92a4-c7e19ad5fc66": {
+    "stage": "New",
+    "description": "Material Name : \nSerial Number : SP1807178174",
+    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
+    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
   }
 }
