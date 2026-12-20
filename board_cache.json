@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-    "last_seen_at": "2026-12-20T02:26:29.626896+03:00"
+    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-20T02:26:29.626896+03:00"
+    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-20T02:26:29.626896+03:00"
+    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -789,7 +789,7 @@
     "stage": "Processing",
     "description": "Survey and Maintenance Al-Sabah FDT's",
     "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
-    "last_seen_at": "2026-12-20T02:26:29.626896+03:00"
+    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
   },
   "3726263c-8e73-0f1d-3278-eba340ac29a8": {
     "stage": "Processing",
@@ -807,7 +807,7 @@
     "stage": "Assigned",
     "description": "بوكس القات قريب على كيبلات كهرباء\n32.0824125,44.3465208\n\nقص مسافة 50 سم\nType: Civil Work-(FMS)",
     "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
-    "last_seen_at": "2026-12-20T02:26:29.626896+03:00"
+    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
   },
   "0b483a2a-4fd3-481a-8043-36ea4569cfc6": {
     "stage": "New",
@@ -825,7 +825,7 @@
     "stage": "Processing",
     "description": "Inspection and Maintenance of Damaged Hulum Paths",
     "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
-    "last_seen_at": "2026-12-20T02:26:29.626896+03:00"
+    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
   },
   "9602eb95-939e-47fd-9131-70ce16919965": {
     "stage": "Processing",
