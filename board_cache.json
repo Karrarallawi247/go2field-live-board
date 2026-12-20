@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -804,10 +804,10 @@
     "last_seen_at": "2026-12-19T20:50:39.262371+03:00"
   },
   "0f37e66d-ff19-42b6-b9ce-56202d12456c": {
-    "stage": "Assigned",
+    "stage": "Processing",
     "description": "بوكس القات قريب على كيبلات كهرباء\n32.0824125,44.3465208\n\nقص مسافة 50 سم\nType: Civil Work-(FMS)",
-    "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
-    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "0b483a2a-4fd3-481a-8043-36ea4569cfc6": {
     "stage": "New",
@@ -825,12 +825,72 @@
     "stage": "Processing",
     "description": "Inspection and Maintenance of Damaged Hulum Paths",
     "stage_changed_at": "2026-12-19T20:50:39.262371+03:00",
-    "last_seen_at": "2026-12-20T05:03:17.640885+03:00"
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "9602eb95-939e-47fd-9131-70ce16919965": {
     "stage": "Processing",
     "description": "Task Created by: Ali Salah al-Musawi (asmahdi) \nRNARDHWY-RpGwy01 | RNAMNTH2-RpGwy01",
     "stage_changed_at": "2026-12-19T23:35:47.938365+03:00",
     "last_seen_at": "2026-12-19T23:35:47.938365+03:00"
+  },
+  "60cb6f67-7d2c-ed92-d566-2f7cb3fdb118": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "c1da116c-b7d2-ab31-592f-4de1add39573": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "3e15e6c3-26a9-3f87-b9e0-05c8b32b45ac": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "8aa1899c-ad5b-638d-1c92-c267a85aa027": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "1c9d9e00-674c-47e3-fd70-a43c74e74cfc": {
+    "stage": "Accepted",
+    "description": "0000",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "9deff691-bfd9-43db-805e-28d310ba42c6": {
+    "stage": "New",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNAMKRMA-RpGwy01 || -RNAMESAN-RpGwy01 low power",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "dc40ea12-80ab-3854-04d4-bf79b88410ae": {
+    "stage": "Accepted",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "4328faf8-c110-f80f-847b-6db4fb4b4465": {
+    "stage": "Accepted",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "5b720b8a-1521-34f4-c942-9d01625e4e18": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
+  },
+  "8088303c-7733-dd90-f66d-36a33c6e428c": {
+    "stage": "Accepted",
+    "description": "survey",
+    "stage_changed_at": "2026-12-20T10:53:32.373200+03:00",
+    "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   }
 }
