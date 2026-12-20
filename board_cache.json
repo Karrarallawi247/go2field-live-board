@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -861,7 +861,7 @@
     "stage": "Processing",
     "description": "0000",
     "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
   },
   "9deff691-bfd9-43db-805e-28d310ba42c6": {
     "stage": "New",
@@ -897,7 +897,7 @@
     "stage": "New",
     "description": "Task Created by: Abid Allah Abid al-Majeed al-Rawi (abmajeed) \nمتابعة ارسال  فني  لسحب ال sfp  من بورت 30 بلهواوي  من النجف اوبتك 2\nالسيريال  SP2050740185  وارجاعه بالركوست RTN25600",
     "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
   },
   "3d38598f-6aa0-412d-8b16-32a31aa225fd": {
     "stage": "New",
@@ -921,6 +921,42 @@
     "stage": "New",
     "description": "Material Name : \nSerial Number : SP1807178174",
     "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-    "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
+  },
+  "e62875e4-a60e-4516-92c9-e7cd5ed0f9f2": {
+    "stage": "New",
+    "description": "FDT59 FAT34\n32.0774149,44.3474290\nاسلاك الكهرباء اقصر من العامود\nيقص العمود بمسافة 2 م\nType: Civil Work-(FMS)",
+    "stage_changed_at": "2026-12-20T20:58:19.152601+03:00",
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
+  },
+  "dd769f39-f87c-356f-a5ec-e370c7e27e6a": {
+    "stage": "Processing",
+    "description": "Survey and Maintenance Al-Sabah FDT's",
+    "stage_changed_at": "2026-12-20T20:58:19.152601+03:00",
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
+  },
+  "021fd992-58c0-cffc-c6dc-f810ef3387c0": {
+    "stage": "Processing",
+    "description": "Survey and Maintenance Al-Sabah FDT's",
+    "stage_changed_at": "2026-12-20T20:58:19.152601+03:00",
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
+  },
+  "bb66a346-3716-43aa-969b-ebd261667e45": {
+    "stage": "Processing",
+    "description": "Task Created by: Ali Moteyam al-Hayali (amoteyam) \nيرجى ارسال تيم الى الداتا سنتر النجف المحافطة كلها داون",
+    "stage_changed_at": "2026-12-20T20:58:19.152601+03:00",
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
+  },
+  "9fcc3212-4287-463d-941b-e35464d73e78": {
+    "stage": "Accepted",
+    "description": "Task Created by: Ammar Maan al-Hadi (amaan) \nRNAMESAN-RpGwy01 Interface Hu1/0/52(100G-SNAJM3IA-SrGwy01-Hu1/0/2-LR): Link down",
+    "stage_changed_at": "2026-12-20T20:58:19.152601+03:00",
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
+  },
+  "12708e14-4146-559d-db8a-4405682cd3a5": {
+    "stage": "Processing",
+    "description": "Inspection and Maintenance of Damaged Hulum Paths",
+    "stage_changed_at": "2026-12-20T20:58:19.152601+03:00",
+    "last_seen_at": "2026-12-20T20:58:19.152601+03:00"
   }
 }
