@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-    "last_seen_at": "2026-12-21T08:35:51.496120+03:00"
+    "last_seen_at": "2026-12-21T16:28:22.931526+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-21T08:35:51.496120+03:00"
+    "last_seen_at": "2026-12-21T16:28:22.931526+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-21T08:35:51.496120+03:00"
+    "last_seen_at": "2026-12-21T16:28:22.931526+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -897,7 +897,7 @@
     "stage": "New",
     "description": "Task Created by: Abid Allah Abid al-Majeed al-Rawi (abmajeed) \nمتابعة ارسال  فني  لسحب ال sfp  من بورت 30 بلهواوي  من النجف اوبتك 2\nالسيريال  SP2050740185  وارجاعه بالركوست RTN25600",
     "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-    "last_seen_at": "2026-12-21T08:35:51.496120+03:00"
+    "last_seen_at": "2026-12-21T16:28:22.931526+03:00"
   },
   "3d38598f-6aa0-412d-8b16-32a31aa225fd": {
     "stage": "New",
@@ -921,7 +921,7 @@
     "stage": "New",
     "description": "Material Name : \nSerial Number : SP1807178174",
     "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-    "last_seen_at": "2026-12-21T08:35:51.496120+03:00"
+    "last_seen_at": "2026-12-21T16:28:22.931526+03:00"
   },
   "e62875e4-a60e-4516-92c9-e7cd5ed0f9f2": {
     "stage": "New",
@@ -964,5 +964,11 @@
     "description": "main down\nbackup swap\n**32°04'39.3\"N 44°20'44.9\"E**\nالمين طافي\nالبكب بي سواب\nFDT58/FAT28\n\nType: Clearance-(FMS)",
     "stage_changed_at": "2026-12-21T00:00:15.384358+03:00",
     "last_seen_at": "2026-12-21T00:00:15.384358+03:00"
+  },
+  "2fe85f1c-1e23-49e1-813d-e0526d148669": {
+    "stage": "New",
+    "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNAKUFA2-RpGwy01 | RNARWAN2-RpGwy01",
+    "stage_changed_at": "2026-12-21T16:28:22.931526+03:00",
+    "last_seen_at": "2026-12-21T16:28:22.931526+03:00"
   }
 }
