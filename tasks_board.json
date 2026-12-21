@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:28:22.931526+03:00",
-  "generated_display": "21-12-2026 04:28:22 PM",
+  "generated_at": "2026-12-22T00:46:52.167114+03:00",
+  "generated_display": "22-12-2026 12:46:52 AM",
   "stages": [
     "New",
     "Assigned",
@@ -11,21 +11,21 @@
   ],
   "tasks": [
     {
-      "id": "2fe85f1c-1e23-49e1-813d-e0526d148669",
-      "code": "GT-1279531",
-      "stage": "New",
+      "id": "e131bf74-17da-eda6-43c5-bbd2fa8a2ed8",
+      "code": "GT-1280146",
+      "stage": "Processing",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
-      "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNAKUFA2-RpGwy01 | RNARWAN2-RpGwy01",
-      "title": "Link down",
-      "type": "FOC-Fiber Cut_not Impact",
-      "category": "Maintenace-EL",
-      "sites": "AL-kufa2",
-      "leader": "No leader assigned",
-      "start_date": "21-12-2026 09:46 AM",
-      "start_iso": "2026-12-21T09:46:03.211059+03:00",
-      "stage_changed_at": "2026-12-21T16:28:22.931526+03:00",
-      "updated_at": "2026-12-21T16:28:22.931526+03:00"
+      "description": "مهام اضافية في الفجري لاكمال الريكوست في الريفرنس نمبر",
+      "title": "Duty",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Ali Abbas, Sajjad Ahmad, Zayd Salim",
+      "start_date": "21-12-2026 11:52 PM",
+      "start_iso": "2026-12-21T23:52:29.569000+03:00",
+      "stage_changed_at": "2026-12-22T00:46:52.167114+03:00",
+      "updated_at": "2026-12-22T00:46:52.167114+03:00"
     },
     {
       "id": "76208e00-3279-4462-a43b-931e187a1a41",
@@ -42,12 +42,12 @@
       "start_date": "20-12-2026 04:48 PM",
       "start_iso": "2026-12-20T16:48:19.732240+03:00",
       "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-      "updated_at": "2026-12-21T16:28:22.931526+03:00"
+      "updated_at": "2026-12-22T00:46:52.167114+03:00"
     },
     {
       "id": "5aa07f0e-1d0f-4ca1-92a4-c7e19ad5fc66",
       "code": "GT-1278738",
-      "stage": "New",
+      "stage": "Assigned",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Material Name : \nSerial Number : SP1807178174",
@@ -55,11 +55,11 @@
       "type": "Return Item",
       "category": "Maintenace-EL",
       "sites": "Al- Kufa4",
-      "leader": "No leader assigned",
+      "leader": "Hasan Falih al-Juburi",
       "start_date": "20-12-2026 03:47 PM",
       "start_iso": "2026-12-20T15:47:00+03:00",
-      "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-      "updated_at": "2026-12-21T16:28:22.931526+03:00"
+      "stage_changed_at": "2026-12-22T00:46:52.167114+03:00",
+      "updated_at": "2026-12-22T00:46:52.167114+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -76,7 +76,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-21T16:28:22.931526+03:00"
+      "updated_at": "2026-12-22T00:46:52.167114+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -93,7 +93,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-21T16:28:22.931526+03:00"
+      "updated_at": "2026-12-22T00:46:52.167114+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -110,7 +110,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-      "updated_at": "2026-12-21T16:28:22.931526+03:00"
+      "updated_at": "2026-12-22T00:46:52.167114+03:00"
     }
   ]
 }
