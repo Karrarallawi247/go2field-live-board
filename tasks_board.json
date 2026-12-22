@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T05:53:24.166683+03:00",
-  "generated_display": "22-12-2026 05:53:24 AM",
+  "generated_at": "2026-12-22T12:38:08.458602+03:00",
+  "generated_display": "22-12-2026 12:38:08 PM",
   "stages": [
     "New",
     "Assigned",
@@ -10,6 +10,125 @@
     "Done"
   ],
   "tasks": [
+    {
+      "id": "7f7960d4-c216-bac0-f9b4-23e600cc1976",
+      "code": "GT-1280401",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "survey",
+      "title": "Survey and Maintenance2",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Al Sabah comp.",
+      "leader": "Ahmed Haydar al-Darraji, Hadi Kadhum al-Juburi, Mohammad Ali Al-araibi",
+      "start_date": "22-12-2026 08:50 AM",
+      "start_iso": "2026-12-22T08:50:03.967000+03:00",
+      "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
+    },
+    {
+      "id": "bf9c6f91-485d-227b-31e4-402915a290a9",
+      "code": "GT-1280394",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "survey",
+      "title": "Survey and Maintenance",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Al Sabah comp.",
+      "leader": "Ali Mutashar al-Ammari, Layth Muqdad, Zayd Sami Abu Omran",
+      "start_date": "22-12-2026 08:48 AM",
+      "start_iso": "2026-12-22T08:48:16.188000+03:00",
+      "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
+    },
+    {
+      "id": "264c638a-74c5-4609-8cfe-9ba6cca152af",
+      "code": "GT-1280610",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNANJF78-RpGwy01|RNANIDA2-RpGwy01 Cut",
+      "title": "LINK DOWN",
+      "type": "FOC_Fiber Cut_Impacted_Arial",
+      "category": "Maintenace-EL",
+      "sites": "Najaf 78",
+      "leader": "No leader assigned",
+      "start_date": "22-12-2026 11:49 AM",
+      "start_iso": "2026-12-22T11:49:08.248124+03:00",
+      "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
+    },
+    {
+      "id": "1386e1bc-e132-4961-b1f0-476c486ac708",
+      "code": "GT-1280607",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAKUFA3-RpGwy01|RNAKUFA5-RpGwy01",
+      "title": "LINK DOWN",
+      "type": "FOC_Fiber Cut_Impacted_Arial",
+      "category": "Maintenace-EL",
+      "sites": "Al- Kufa3",
+      "leader": "No leader assigned",
+      "start_date": "22-12-2026 11:43 AM",
+      "start_iso": "2026-12-22T11:43:45.943191+03:00",
+      "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
+    },
+    {
+      "id": "8da71806-e862-494a-b765-fcaa61687d99",
+      "code": "GT-1280529",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Abbas Kareem (abbaskaree) \nيرجى ارسال فني لتجيك المسار 07821685285 BR - 10.236.138.3",
+      "title": "Zabbix-Enterprise-Monitor:1075715784-ENT",
+      "type": "FOC_Fiber Cut_Impacted_Arial",
+      "category": "Maintenace-EL",
+      "sites": "Najaf, Tunnel21003-224(172.21.3.225)",
+      "leader": "No leader assigned",
+      "start_date": "22-12-2026 10:19 AM",
+      "start_iso": "2026-12-22T10:19:03.266758+03:00",
+      "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
+    },
+    {
+      "id": "d43d7ab3-11ae-7514-f4ab-a1dc5fe8dffa",
+      "code": "GT-1280411",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "survey",
+      "title": "Najaf 78 - DC ",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Dhirgham Suwadi al-Husaini, Raheem Ghilab al-Shiblawi, Muhammad Musa",
+      "start_date": "22-12-2026 08:53 AM",
+      "start_iso": "2026-12-22T08:53:36.295000+03:00",
+      "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
+    },
+    {
+      "id": "74791f68-3270-afc1-dbc6-266d7fde62f4",
+      "code": "GT-1280404",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "survey",
+      "title": "Najaf78 - DC2",
+      "type": "Fiber Cut /Company",
+      "category": "Maintenance",
+      "sites": "Najaf78 Ring",
+      "leader": "Hasan Qasim, Zayd Hamzah, Muhsin Ali Ajmi, Ali Rasheed",
+      "start_date": "22-12-2026 08:51 AM",
+      "start_iso": "2026-12-22T08:51:52.161000+03:00",
+      "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
+    },
     {
       "id": "76208e00-3279-4462-a43b-931e187a1a41",
       "code": "GT-1278962",
@@ -25,7 +144,7 @@
       "start_date": "20-12-2026 04:48 PM",
       "start_iso": "2026-12-20T16:48:19.732240+03:00",
       "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-      "updated_at": "2026-12-22T05:53:24.166683+03:00"
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
     },
     {
       "id": "5aa07f0e-1d0f-4ca1-92a4-c7e19ad5fc66",
@@ -42,7 +161,7 @@
       "start_date": "20-12-2026 03:47 PM",
       "start_iso": "2026-12-20T15:47:00+03:00",
       "stage_changed_at": "2026-12-22T00:46:52.167114+03:00",
-      "updated_at": "2026-12-22T05:53:24.166683+03:00"
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -59,7 +178,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-22T05:53:24.166683+03:00"
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -76,7 +195,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-22T05:53:24.166683+03:00"
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -93,7 +212,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-      "updated_at": "2026-12-22T05:53:24.166683+03:00"
+      "updated_at": "2026-12-22T12:38:08.458602+03:00"
     }
   ]
 }
