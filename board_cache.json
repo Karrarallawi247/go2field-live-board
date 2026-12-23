@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -894,10 +894,10 @@
     "last_seen_at": "2026-12-20T10:53:32.373200+03:00"
   },
   "76208e00-3279-4462-a43b-931e187a1a41": {
-    "stage": "New",
+    "stage": "Assigned",
     "description": "Task Created by: Abid Allah Abid al-Majeed al-Rawi (abmajeed) \nمتابعة ارسال  فني  لسحب ال sfp  من بورت 30 بلهواوي  من النجف اوبتك 2\nالسيريال  SP2050740185  وارجاعه بالركوست RTN25600",
-    "stage_changed_at": "2026-12-20T16:50:59.431457+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "3d38598f-6aa0-412d-8b16-32a31aa225fd": {
     "stage": "New",
@@ -918,10 +918,10 @@
     "last_seen_at": "2026-12-20T16:50:59.431457+03:00"
   },
   "5aa07f0e-1d0f-4ca1-92a4-c7e19ad5fc66": {
-    "stage": "Assigned",
+    "stage": "Accepted",
     "description": "Material Name : \nSerial Number : SP1807178174",
-    "stage_changed_at": "2026-12-22T00:46:52.167114+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "e62875e4-a60e-4516-92c9-e7cd5ed0f9f2": {
     "stage": "New",
@@ -993,7 +993,7 @@
     "stage": "Accepted",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNANJF78-RpGwy01|RNANIDA2-RpGwy01 Cut",
     "stage_changed_at": "2026-12-23T00:55:59.602199+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "1386e1bc-e132-4961-b1f0-476c486ac708": {
     "stage": "New",
@@ -1005,7 +1005,7 @@
     "stage": "New",
     "description": "Task Created by: Abbas Kareem (abbaskaree) \nيرجى ارسال فني لتجيك المسار 07821685285 BR - 10.236.138.3",
     "stage_changed_at": "2026-12-22T12:38:08.458602+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "d43d7ab3-11ae-7514-f4ab-a1dc5fe8dffa": {
     "stage": "Processing",
@@ -1041,18 +1041,48 @@
     "stage": "New",
     "description": "Task Created by: Muhammad Natheer al-Ubaydi (mnatheer) \nRNAADALA-RpGwy01|RNAKUFA3-RpGwy01",
     "stage_changed_at": "2026-12-22T20:12:18.444060+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "bb96fd3c-7e3c-43f2-9dbe-e616eff0f048": {
     "stage": "New",
     "description": "Task Created by: Muhammad Natheer al-Ubaydi (mnatheer) \nRNASHAMA-RpGwy01|SHAM-A-NCS55A2 \nImpact",
     "stage_changed_at": "2026-12-23T00:55:59.602199+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   },
   "51db59b2-848d-4b06-bfae-db6c1eb7bc03": {
-    "stage": "New",
+    "stage": "Processing",
     "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNAHYDRI-RpGwy01|RNAHIDR2-RpGwy01",
-    "stage_changed_at": "2026-12-22T20:12:18.444060+03:00",
-    "last_seen_at": "2026-12-23T04:51:11.429929+03:00"
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
+  },
+  "277e7f22-5f70-e948-4d43-0b187fde4931": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
+  },
+  "23fc3493-e9f2-437f-8cba-e0b76aa6611d": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
+  },
+  "4d031528-7f9f-4f72-b856-6bc4bae32fce": {
+    "stage": "Assigned",
+    "description": "Task Created by: Muhammad Haydar (muhahaydar) \nقطع  اسيا من  حيدريه بورت 16",
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
+  },
+  "aec7e86b-ff64-63ab-3175-0124353ec753": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
+  },
+  "849347d3-70b3-4963-83dc-799e70a851aa": {
+    "stage": "New",
+    "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAADALA-RpGwy01 Interface Hu1/0/8(100G-RNARWAN2-RpGwy01-Hu1/0/3-LR): Link down",
+    "stage_changed_at": "2026-12-23T10:55:33.252030+03:00",
+    "last_seen_at": "2026-12-23T10:55:33.252030+03:00"
   }
 }
