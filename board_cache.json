@@ -75,7 +75,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-19T10:44:03.358026+03:00",
-    "last_seen_at": "2026-12-24T09:50:09.741264+03:00"
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-24T09:50:09.741264+03:00"
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-24T09:50:09.741264+03:00"
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1098,10 +1098,10 @@
     "last_seen_at": "2026-12-23T18:18:21.561999+03:00"
   },
   "179125f6-52dd-4145-9ac5-dc776b959f95": {
-    "stage": "New",
+    "stage": "Accepted",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAHYDRI-RpGwy01|RNAHIDR2-RpGwy01",
-    "stage_changed_at": "2026-12-24T03:52:05.305850+03:00",
-    "last_seen_at": "2026-12-24T09:50:09.741264+03:00"
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
   },
   "d42a62a0-321b-1dc8-edee-f13133378914": {
     "stage": "Processing",
@@ -1110,10 +1110,10 @@
     "last_seen_at": "2026-12-23T23:44:55.751906+03:00"
   },
   "62742195-7462-4d05-b6db-bee70cf3d67f": {
-    "stage": "New",
+    "stage": "Processing",
     "description": "Task Created by: Abid Allah Khalid (abidkhalid) \nيرجى ارسال تيم لتجييك المسار ساحب من SW/10.236.141.210/p41 - RNASHAMA\nرقم الزبون 07834151643",
-    "stage_changed_at": "2026-12-23T23:44:55.751906+03:00",
-    "last_seen_at": "2026-12-24T09:50:09.741264+03:00"
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
   },
   "cc9f8e21-6715-4a3d-bc62-fa73a12d2181": {
     "stage": "Processing",
@@ -1125,7 +1125,7 @@
     "stage": "New",
     "description": "Task Created by: Qasim Muhammad al-Qaysi (qmuhammad) \nيرجى ارجاع الماده  SP2050740185  بالركوست RTN25600 الى المخزن",
     "stage_changed_at": "2026-12-23T23:44:55.751906+03:00",
-    "last_seen_at": "2026-12-24T09:50:09.741264+03:00"
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
   },
   "32fd08c4-039a-ddb8-512d-231b92ce0bfb": {
     "stage": "Processing",
@@ -1138,5 +1138,47 @@
     "description": "0000",
     "stage_changed_at": "2026-12-24T09:50:09.741264+03:00",
     "last_seen_at": "2026-12-24T09:50:09.741264+03:00"
+  },
+  "91cd60b3-cc35-2268-b7d3-da2d5ccc23f4": {
+    "stage": "Processing",
+    "description": "Survey and Maintenance Al-Sabah FDT's",
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
+  },
+  "fecf1ff0-1409-8d33-81e6-6a3e01145490": {
+    "stage": "Processing",
+    "description": "Survey and Maintenance Al-Sabah FDT's",
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
+  },
+  "fab94298-571c-9c6e-4b88-822284311630": {
+    "stage": "Processing",
+    "description": "Inspection and Maintenance of Damaged Hulum Paths",
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
+  },
+  "2869def0-1041-3cca-5800-42380423e7ad": {
+    "stage": "Accepted",
+    "description": "Inspection and Maintenance of Damaged Hulum Paths",
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
+  },
+  "ad6eb3da-06c5-c66f-e93b-ccdfcb102635": {
+    "stage": "Processing",
+    "description": "0000",
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
+  },
+  "92f6ff15-2b69-471e-87ea-bf5388b66f2d": {
+    "stage": "Processing",
+    "description": "سحب الاسفبي بورت 13\nSP1807178533",
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
+  },
+  "7de20c34-122e-4a76-996f-72b913da71a3": {
+    "stage": "Processing",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nتوقف مسار نجف مشخاب",
+    "stage_changed_at": "2026-12-24T17:27:41.826838+03:00",
+    "last_seen_at": "2026-12-24T17:27:41.826838+03:00"
   }
 }
