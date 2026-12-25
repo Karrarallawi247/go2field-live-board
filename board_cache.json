@@ -75,7 +75,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-25T03:05:11.584595+03:00",
-    "last_seen_at": "2026-12-25T08:44:19.259340+03:00"
+    "last_seen_at": "2026-12-25T15:38:49.025104+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-25T08:44:19.259340+03:00"
+    "last_seen_at": "2026-12-25T15:38:49.025104+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-25T08:44:19.259340+03:00"
+    "last_seen_at": "2026-12-25T15:38:49.025104+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1209,18 +1209,24 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNAHYDRI-RpGwy01   -   RNAHIDR2-RpGwy01",
     "stage_changed_at": "2026-12-25T03:05:11.584595+03:00",
-    "last_seen_at": "2026-12-25T08:44:19.259340+03:00"
+    "last_seen_at": "2026-12-25T15:38:49.025104+03:00"
   },
   "18210ee0-c6b0-8c29-a1c6-f72f18e0a120": {
-    "stage": "Assigned",
+    "stage": "Processing",
     "description": "Survey and maintenance",
-    "stage_changed_at": "2026-12-25T08:44:19.259340+03:00",
-    "last_seen_at": "2026-12-25T08:44:19.259340+03:00"
+    "stage_changed_at": "2026-12-25T15:38:49.025104+03:00",
+    "last_seen_at": "2026-12-25T15:38:49.025104+03:00"
   },
   "c154f025-b834-4c7d-865a-9732c30f3608": {
-    "stage": "Assigned",
+    "stage": "Processing",
     "description": "متابعة أعمال الصيانة",
-    "stage_changed_at": "2026-12-25T08:44:19.259340+03:00",
-    "last_seen_at": "2026-12-25T08:44:19.259340+03:00"
+    "stage_changed_at": "2026-12-25T15:38:49.025104+03:00",
+    "last_seen_at": "2026-12-25T15:38:49.025104+03:00"
+  },
+  "ee347010-78e8-4802-b261-ed0fb1217737": {
+    "stage": "Processing",
+    "description": "Task Created by: Muhammad Natheer al-Ubaydi (mnatheer) \nDown\nRNANJF99-RpGwy01|RNAABAS2-RpGwy01",
+    "stage_changed_at": "2026-12-25T15:38:49.025104+03:00",
+    "last_seen_at": "2026-12-25T15:38:49.025104+03:00"
   }
 }
