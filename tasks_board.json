@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T03:05:11.584595+03:00",
-  "generated_display": "25-12-2026 03:05:11 AM",
+  "generated_at": "2026-12-25T08:44:19.259340+03:00",
+  "generated_display": "25-12-2026 08:44:19 AM",
   "stages": [
     "New",
     "Assigned",
@@ -11,38 +11,38 @@
   ],
   "tasks": [
     {
-      "id": "9fe5241d-0c96-4102-b65b-9228b956a774",
-      "code": "GT-1282882",
-      "stage": "Processing",
+      "id": "18210ee0-c6b0-8c29-a1c6-f72f18e0a120",
+      "code": "GT-1282942",
+      "stage": "Assigned",
       "board": "Sabah",
       "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "الحيدرية\nLow FAT\nFDT 06\nFAT 44/45/46\nType: FAT Down-(FMS) | Number of User Effected: 16",
-      "title": "93890-Helpdesk-38721",
-      "type": "FAT Down",
+      "description": "Survey and maintenance",
+      "title": "Survey and maintenance ",
+      "type": "Splitter Issue",
       "category": "Al-Sabah FTTH Maintenance",
-      "sites": "FAT44-FDT06-HYD",
-      "leader": "Anwer Haydar Al-Azim, Zayd Hisham al-Timimi, Yusuf Sameer Al-Sahab",
-      "start_date": "24-12-2026 11:51 PM",
-      "start_iso": "2026-12-24T23:51:23+03:00",
-      "stage_changed_at": "2026-12-25T03:05:11.584595+03:00",
-      "updated_at": "2026-12-25T03:05:11.584595+03:00"
+      "sites": "FAT17-FDT15-ADALA",
+      "leader": "Zayd Sami Abu Omran, Ali Mutashar al-Ammari, Layth Muqdad",
+      "start_date": "25-12-2026 07:59 AM",
+      "start_iso": "2026-12-25T07:59:02.640000+03:00",
+      "stage_changed_at": "2026-12-25T08:44:19.259340+03:00",
+      "updated_at": "2026-12-25T08:44:19.259340+03:00"
     },
     {
-      "id": "1d373fc3-55bc-4100-81f3-434654d45781",
-      "code": "GT-1282851",
-      "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "FDT06 FAT46\nType: FAT Down-(FMS) | Number of User Effected: 4",
-      "title": "93883-Helpdesk-38719",
-      "type": "FAT Down",
-      "category": "Al-Sabah FTTH Maintenance",
-      "sites": "FAT46-FDT06-HYD",
-      "leader": "Nazar Shalan Al-ruwaziq, Muntadhar Aziz al-Fatlawi",
-      "start_date": "24-12-2026 10:47 PM",
-      "start_iso": "2026-12-24T22:47:43+03:00",
-      "stage_changed_at": "2026-12-25T03:05:11.584595+03:00",
-      "updated_at": "2026-12-25T03:05:11.584595+03:00"
+      "id": "c154f025-b834-4c7d-865a-9732c30f3608",
+      "code": "GT-1282950",
+      "stage": "Assigned",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "متابعة أعمال الصيانة",
+      "title": "متابعة أعمال الصيانة ",
+      "type": "Power Loss",
+      "category": "Maintenance",
+      "sites": "Najaf Online - Datacenter",
+      "leader": "Hasan Falih al-Juburi",
+      "start_date": "25-12-2026 08:16 AM",
+      "start_iso": "2026-12-25T08:16:45.803000+03:00",
+      "stage_changed_at": "2026-12-25T08:44:19.259340+03:00",
+      "updated_at": "2026-12-25T08:44:19.259340+03:00"
     },
     {
       "id": "1c27170f-7e89-4045-a4ad-230e489100a2",
@@ -59,7 +59,7 @@
       "start_date": "24-12-2026 11:58 PM",
       "start_iso": "2026-12-24T23:58:17.761587+03:00",
       "stage_changed_at": "2026-12-25T03:05:11.584595+03:00",
-      "updated_at": "2026-12-25T03:05:11.584595+03:00"
+      "updated_at": "2026-12-25T08:44:19.259340+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -76,7 +76,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-25T03:05:11.584595+03:00"
+      "updated_at": "2026-12-25T08:44:19.259340+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -93,7 +93,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-25T03:05:11.584595+03:00"
+      "updated_at": "2026-12-25T08:44:19.259340+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -106,11 +106,11 @@
       "type": "FOC-Fiber Cut_not Impact",
       "category": "Maintenace-EL",
       "sites": "Najaf DC2",
-      "leader": "Zayd Salim",
+      "leader": "Ali Rasheed, Muhsin Ali Ajmi, Hasan Qasim, Zayd Hamzah",
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-25T03:05:11.584595+03:00",
-      "updated_at": "2026-12-25T03:05:11.584595+03:00"
+      "updated_at": "2026-12-25T08:44:19.259340+03:00"
     }
   ]
 }
