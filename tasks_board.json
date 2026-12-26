@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T06:03:37.566613+03:00",
-  "generated_display": "26-12-2026 06:03:37 AM",
+  "generated_at": "2026-12-26T12:41:35.567245+03:00",
+  "generated_display": "26-12-2026 12:41:35 PM",
   "stages": [
     "New",
     "Assigned",
@@ -11,9 +11,111 @@
   ],
   "tasks": [
     {
+      "id": "ef34c1f3-bedc-07c2-a694-046302225a03",
+      "code": "GT-1283488",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Survey and maintenance",
+      "title": "Survey and maintenance ",
+      "type": "Splitter Issue",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT25-FDT11-ADALA",
+      "leader": "Zayd Sami Abu Omran, Layth Muqdad, Ali Mutashar al-Ammari",
+      "start_date": "26-12-2026 09:44 AM",
+      "start_iso": "2026-12-26T09:44:39.850000+03:00",
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
+    },
+    {
+      "id": "b9c9fc67-2fb2-ca08-7b7b-780480a16bfc",
+      "code": "GT-1283401",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Survey and maintenance",
+      "title": "Survey and maintenance ",
+      "type": "Splitter Issue",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT17-FDT13-JAM",
+      "leader": "Hadi Kadhum al-Juburi, Mohammad Ali Al-araibi, Ahmed Haydar al-Darraji",
+      "start_date": "26-12-2026 08:09 AM",
+      "start_iso": "2026-12-26T08:09:54.631000+03:00",
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
+    },
+    {
+      "id": "88cebca7-bf35-4595-a828-39c222c0e9db",
+      "code": "GT-1283601",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNANJF78-RpGwy01 | RNANIDA2-RpGwy01 fiber cut",
+      "title": "Link Down",
+      "type": "FOC_Fiber Cut_Impacted_Arial",
+      "category": "Maintenace-EL",
+      "sites": "Najaf 78",
+      "leader": "No leader assigned",
+      "start_date": "26-12-2026 12:19 PM",
+      "start_iso": "2026-12-26T12:19:05.161835+03:00",
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
+    },
+    {
+      "id": "b9ccd0f6-a348-e726-708a-26e4a0137cf6",
+      "code": "GT-1283542",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
+      "title": "link down",
+      "type": "FOC-Fiber Cut_not Impact",
+      "category": "Maintenace-EL",
+      "sites": "Najaf DC2",
+      "leader": "Dhirgham Suwadi al-Husaini, Muhammad Musa, Abbas Fadhil al-Karafi, Sajjad Basheer al-Masudi",
+      "start_date": "26-12-2026 11:00 AM",
+      "start_iso": "2026-12-26T11:00:52.470000+03:00",
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
+    },
+    {
+      "id": "5a5b06c0-10b1-4e81-834e-05fbcd058532",
+      "code": "GT-1283502",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Material Name : \nSerial Number : SP1807178533",
+      "title": "&#1575;&#1585;&#1580;&#1575;&#1593;",
+      "type": "Return Item",
+      "category": "Maintenace-EL",
+      "sites": "Rawan-2",
+      "leader": "No leader assigned",
+      "start_date": "26-12-2026 12:59 PM",
+      "start_iso": "2026-12-26T12:59:00+03:00",
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
+    },
+    {
+      "id": "5695c17c-426f-0a97-8739-61a70698f084",
+      "code": "GT-1283499",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "متابعة اعمال الحيدرية",
+      "title": "متابعة اعمال الحيدرية",
+      "type": "Path Survey",
+      "category": "Maintenance",
+      "sites": "Al-Haydaria",
+      "leader": "Hasan Falih al-Juburi",
+      "start_date": "26-12-2026 09:56 AM",
+      "start_iso": "2026-12-26T09:56:23.301000+03:00",
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
+    },
+    {
       "id": "262ce29b-dd7a-49ca-8b15-7e5d7b9b6539",
       "code": "GT-1283297",
-      "stage": "New",
+      "stage": "Processing",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAHYDRI-RpGwy01 - RNAHIDR2-RpGwy01 LOW POWER",
@@ -21,11 +123,11 @@
       "type": "FOC-Path Issue_not Impacted",
       "category": "Maintenace-EL",
       "sites": "Al-Haidariya",
-      "leader": "No leader assigned",
+      "leader": "Muhsin Ali Ajmi, Rasul Muhammad al-Sarraj, Zayd Hamzah, Abbas Munthir, Ahmad Muhammad al-Karafi",
       "start_date": "25-12-2026 11:55 PM",
       "start_iso": "2026-12-25T23:55:37.508348+03:00",
-      "stage_changed_at": "2026-12-26T02:16:13.656073+03:00",
-      "updated_at": "2026-12-26T06:03:37.566613+03:00"
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -42,7 +144,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-26T06:03:37.566613+03:00"
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -59,12 +161,12 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-26T06:03:37.566613+03:00"
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
       "code": "GT-1240870",
-      "stage": "New",
+      "stage": "Processing",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
@@ -72,11 +174,11 @@
       "type": "FOC-Fiber Cut_not Impact",
       "category": "Maintenace-EL",
       "sites": "Najaf DC2",
-      "leader": "No leader assigned",
+      "leader": "Muhammad Musa, Abbas Fadhil al-Karafi, Sajjad Basheer al-Masudi, Dhirgham Suwadi al-Husaini",
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
-      "stage_changed_at": "2026-12-26T02:16:13.656073+03:00",
-      "updated_at": "2026-12-26T06:03:37.566613+03:00"
+      "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+      "updated_at": "2026-12-26T12:41:35.567245+03:00"
     }
   ]
 }

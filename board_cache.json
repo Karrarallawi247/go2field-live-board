@@ -72,10 +72,10 @@
     "last_seen_at": "2026-12-08T22:49:35.608630+03:00"
   },
   "cfb1b4ea-6958-4656-bb74-288bba0cb75a": {
-    "stage": "New",
+    "stage": "Processing",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
-    "stage_changed_at": "2026-12-26T02:16:13.656073+03:00",
-    "last_seen_at": "2026-12-26T06:03:37.566613+03:00"
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-26T06:03:37.566613+03:00"
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-26T06:03:37.566613+03:00"
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1242,9 +1242,45 @@
     "last_seen_at": "2026-12-25T21:58:27.676220+03:00"
   },
   "262ce29b-dd7a-49ca-8b15-7e5d7b9b6539": {
-    "stage": "New",
+    "stage": "Processing",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAHYDRI-RpGwy01 - RNAHIDR2-RpGwy01 LOW POWER",
-    "stage_changed_at": "2026-12-26T02:16:13.656073+03:00",
-    "last_seen_at": "2026-12-26T06:03:37.566613+03:00"
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
+  },
+  "ef34c1f3-bedc-07c2-a694-046302225a03": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
+  },
+  "b9c9fc67-2fb2-ca08-7b7b-780480a16bfc": {
+    "stage": "Processing",
+    "description": "Survey and maintenance",
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
+  },
+  "88cebca7-bf35-4595-a828-39c222c0e9db": {
+    "stage": "New",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNANJF78-RpGwy01 | RNANIDA2-RpGwy01 fiber cut",
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
+  },
+  "b9ccd0f6-a348-e726-708a-26e4a0137cf6": {
+    "stage": "Processing",
+    "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
+  },
+  "5a5b06c0-10b1-4e81-834e-05fbcd058532": {
+    "stage": "New",
+    "description": "Material Name : \nSerial Number : SP1807178533",
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
+  },
+  "5695c17c-426f-0a97-8739-61a70698f084": {
+    "stage": "Processing",
+    "description": "متابعة اعمال الحيدرية",
+    "stage_changed_at": "2026-12-26T12:41:35.567245+03:00",
+    "last_seen_at": "2026-12-26T12:41:35.567245+03:00"
   }
 }
