@@ -75,7 +75,7 @@
     "stage": "Processing",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1305,13 +1305,13 @@
     "stage": "New",
     "description": "Task Created by: Humam Ali (humali) \nاتصل الزبون 07880004166 بخصوص انقطاع خدمة الفايبر داون ساحب من\nFiber-from بورت 44 بالهواوي 10.236.189.210 ربيتر الروان 2\nاذا امكن ارسال فريق لتجييك المسار متواجد من 8 الى 2 ظهرا",
     "stage_changed_at": "2026-12-26T18:53:45.235387+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "1d19d219-575c-49db-b20d-19dad5c758c3": {
     "stage": "Processing",
     "description": "Task Created by: Usamah Tariq (ustariq) \nيرجى ارسال تيم لاصلاح القطع\nNajaf Optic-2 - Hauawi- Port 15\n07864594494\nدوامه لل 4",
     "stage_changed_at": "2026-12-27T23:16:26.835159+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "0d6b2896-99c9-2c9a-847b-b0c1f6568f3f": {
     "stage": "Processing",
@@ -1359,13 +1359,13 @@
     "stage": "Processing",
     "description": "Survey and Maintenance Al-Sabah FDT's",
     "stage_changed_at": "2026-12-27T23:16:26.835159+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "8c9563b3-38a4-97e4-2eab-569d24e9c21c": {
     "stage": "Processing",
     "description": "Survey and Maintenance Al-Sabah FDT's",
     "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "f0d4688f-5985-4f9b-840d-451be8eccd75": {
     "stage": "Processing",
@@ -1377,13 +1377,13 @@
     "stage": "Processing",
     "description": "Inspection and Maintenance of Damaged Hulum Paths",
     "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "7362664f-2f64-432a-b1ce-997b813cd7c3": {
     "stage": "New",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAHYDRI-RpGwy01 | RNAHIDR2-RpGwy01 low power",
     "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   },
   "6db2f225-c371-4251-954e-0f4a832f51e3": {
     "stage": "Processing",
@@ -1395,6 +1395,18 @@
     "stage": "Processing",
     "description": "Inspection and Maintenance of Damaged Hulum Paths",
     "stage_changed_at": "2026-12-27T23:16:26.835159+03:00",
-    "last_seen_at": "2026-12-27T23:16:26.835159+03:00"
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
+  },
+  "910fb0e0-cc6b-411f-8a20-720e15e42845": {
+    "stage": "New",
+    "description": "Task Created by: Sayf Amir (sayamir) \nRNAADALA-RpGwy01 | RNARWAN2-RpGwy01",
+    "stage_changed_at": "2026-12-28T02:57:42.061378+03:00",
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
+  },
+  "8bb39955-5b94-4c4e-88ab-f26c8a1db672": {
+    "stage": "New",
+    "description": "Task Created by: Mustafa Rabeea al-Ubaydi (mrabeea) \nFiber Cut\nRNAKUFA3-RpGwy01 Interface Hu1/0/49(100G-RNAKUFA4-RpGwy01-Hu1/0/50-LR): Link down",
+    "stage_changed_at": "2026-12-28T02:57:42.061378+03:00",
+    "last_seen_at": "2026-12-28T02:57:42.061378+03:00"
   }
 }

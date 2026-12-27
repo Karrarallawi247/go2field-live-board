@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T23:16:26.835159+03:00",
-  "generated_display": "27-12-2026 11:16:26 PM",
+  "generated_at": "2026-12-28T02:57:42.061378+03:00",
+  "generated_display": "28-12-2026 02:57:42 AM",
   "stages": [
     "New",
     "Assigned",
@@ -25,7 +25,7 @@
       "start_date": "27-12-2026 05:19 PM",
       "start_iso": "2026-12-27T17:19:51.394000+03:00",
       "stage_changed_at": "2026-12-27T23:16:26.835159+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "8c9563b3-38a4-97e4-2eab-569d24e9c21c",
@@ -42,7 +42,41 @@
       "start_date": "27-12-2026 05:18 PM",
       "start_iso": "2026-12-27T17:18:08.626000+03:00",
       "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
+    },
+    {
+      "id": "910fb0e0-cc6b-411f-8a20-720e15e42845",
+      "code": "GT-1284997",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Sayf Amir (sayamir) \nRNAADALA-RpGwy01 | RNARWAN2-RpGwy01",
+      "title": "Link down",
+      "type": "FOC-Fiber Cut_not Impact",
+      "category": "Maintenace-EL",
+      "sites": "Al-Adala",
+      "leader": "No leader assigned",
+      "start_date": "28-12-2026 02:43 AM",
+      "start_iso": "2026-12-28T02:43:05.085523+03:00",
+      "stage_changed_at": "2026-12-28T02:57:42.061378+03:00",
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
+    },
+    {
+      "id": "8bb39955-5b94-4c4e-88ab-f26c8a1db672",
+      "code": "GT-1284929",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Mustafa Rabeea al-Ubaydi (mrabeea) \nFiber Cut\nRNAKUFA3-RpGwy01 Interface Hu1/0/49(100G-RNAKUFA4-RpGwy01-Hu1/0/50-LR): Link down",
+      "title": "Fiber Cut",
+      "type": "FOC-Path Issue_not Impacted",
+      "category": "Maintenace-EL",
+      "sites": "Al- Kufa3",
+      "leader": "No leader assigned",
+      "start_date": "27-12-2026 11:20 PM",
+      "start_iso": "2026-12-27T23:20:45.121113+03:00",
+      "stage_changed_at": "2026-12-28T02:57:42.061378+03:00",
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "56145d5a-b97a-883b-b5e5-80f899a067be",
@@ -59,7 +93,7 @@
       "start_date": "27-12-2026 07:32 PM",
       "start_iso": "2026-12-27T19:32:28.515000+03:00",
       "stage_changed_at": "2026-12-27T23:16:26.835159+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "ef84e385-5053-12ab-1337-5e73c10be43d",
@@ -76,7 +110,7 @@
       "start_date": "27-12-2026 05:16 PM",
       "start_iso": "2026-12-27T17:16:09.794000+03:00",
       "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "7362664f-2f64-432a-b1ce-997b813cd7c3",
@@ -93,7 +127,7 @@
       "start_date": "27-12-2026 03:39 PM",
       "start_iso": "2026-12-27T15:39:47.416778+03:00",
       "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "33c42b97-bb8c-4462-91d9-cae8661dbdb5",
@@ -110,7 +144,7 @@
       "start_date": "26-12-2026 02:12 PM",
       "start_iso": "2026-12-26T14:12:59.918688+03:00",
       "stage_changed_at": "2026-12-26T18:53:45.235387+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "1d19d219-575c-49db-b20d-19dad5c758c3",
@@ -127,7 +161,7 @@
       "start_date": "26-12-2026 12:54 PM",
       "start_iso": "2026-12-26T12:54:22.930210+03:00",
       "stage_changed_at": "2026-12-27T23:16:26.835159+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -144,7 +178,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -161,7 +195,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
@@ -178,7 +212,7 @@
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
       "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-      "updated_at": "2026-12-27T23:16:26.835159+03:00"
+      "updated_at": "2026-12-28T02:57:42.061378+03:00"
     }
   ]
 }
