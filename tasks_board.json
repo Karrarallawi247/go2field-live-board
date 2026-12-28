@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T16:05:21.271254+03:00",
-  "generated_display": "28-12-2026 04:05:21 PM",
+  "generated_at": "2026-12-29T02:18:34.363487+03:00",
+  "generated_display": "29-12-2026 02:18:34 AM",
   "stages": [
     "New",
     "Assigned",
@@ -11,72 +11,21 @@
   ],
   "tasks": [
     {
-      "id": "6cbd7a8e-bc4a-3ec9-69e0-e1ee105736fa",
-      "code": "GT-1285088",
-      "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "survey",
-      "title": "Survey and Maintenance2",
-      "type": "Fiber Cut /Company",
-      "category": "Maintenance",
-      "sites": "Al Sabah comp.",
-      "leader": "Mohammad Ali Al-araibi, Hadi Kadhum al-Juburi, Ahmed Haydar al-Darraji",
-      "start_date": "28-12-2026 08:07 AM",
-      "start_iso": "2026-12-28T08:07:07.934000+03:00",
-      "stage_changed_at": "2026-12-28T16:05:21.271254+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
-    },
-    {
-      "id": "c8135c4b-a5be-c960-c08b-4cad3c4a0b89",
-      "code": "GT-1285085",
-      "stage": "Processing",
-      "board": "Sabah",
-      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
-      "description": "survey",
-      "title": "Survey and Maintenance1",
-      "type": "Fiber Cut /Company",
-      "category": "Maintenance",
-      "sites": "Al Sabah comp.",
-      "leader": "Ali Mutashar al-Ammari, Layth Muqdad, Zayd Sami Abu Omran",
-      "start_date": "28-12-2026 08:05 AM",
-      "start_iso": "2026-12-28T08:05:58.432000+03:00",
-      "stage_changed_at": "2026-12-28T16:05:21.271254+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
-    },
-    {
-      "id": "8c6ed4e7-3cb7-6e5f-eb46-f4e0dd10743f",
-      "code": "GT-1285106",
+      "id": "142cfc5b-60fe-f9b9-e112-8161e7808190",
+      "code": "GT-1286018",
       "stage": "Processing",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
-      "description": "survey",
-      "title": "Survey and Maintenance",
-      "type": "Fiber Cut /Company",
+      "description": "Data Center Operation",
+      "title": "Duty ",
+      "type": "Duty",
       "category": "Maintenance",
-      "sites": "Rawan-2",
-      "leader": "Dhirgham Suwadi al-Husaini, Muhsin Ali Ajmi, Muhammad Musa",
-      "start_date": "28-12-2026 08:12 AM",
-      "start_iso": "2026-12-28T08:12:28.089000+03:00",
-      "stage_changed_at": "2026-12-28T16:05:21.271254+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
-    },
-    {
-      "id": "a5965a7f-12e7-e27f-1da4-51d1d48183b2",
-      "code": "GT-1285099",
-      "stage": "Accepted",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "survey",
-      "title": "Survey and Maintenance",
-      "type": "Fiber Cut /Company",
-      "category": "Maintenance",
-      "sites": "Al-Ansar",
-      "leader": "Hasan Qasim, Zayd Hamzah, Ali Rasheed",
-      "start_date": "28-12-2026 08:10 AM",
-      "start_iso": "2026-12-28T08:10:52.878000+03:00",
-      "stage_changed_at": "2026-12-28T16:05:21.271254+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
+      "sites": "Najaf DC2",
+      "leader": "Sajjad Ahmad, Ali Abbas, Zayd Salim",
+      "start_date": "29-12-2026 12:00 AM",
+      "start_iso": "2026-12-29T00:00:00+03:00",
+      "stage_changed_at": "2026-12-29T02:18:34.363487+03:00",
+      "updated_at": "2026-12-29T02:18:34.363487+03:00"
     },
     {
       "id": "910fb0e0-cc6b-411f-8a20-720e15e42845",
@@ -93,7 +42,7 @@
       "start_date": "28-12-2026 02:43 AM",
       "start_iso": "2026-12-28T02:43:05.085523+03:00",
       "stage_changed_at": "2026-12-28T02:57:42.061378+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
+      "updated_at": "2026-12-29T02:18:34.363487+03:00"
     },
     {
       "id": "7362664f-2f64-432a-b1ce-997b813cd7c3",
@@ -110,24 +59,7 @@
       "start_date": "27-12-2026 03:39 PM",
       "start_iso": "2026-12-27T15:39:47.416778+03:00",
       "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
-    },
-    {
-      "id": "1d19d219-575c-49db-b20d-19dad5c758c3",
-      "code": "GT-1283634",
-      "stage": "Processing",
-      "board": "FOC Maintenance",
-      "board_title": "FM FOC Maintenance",
-      "description": "Task Created by: Usamah Tariq (ustariq) \nيرجى ارسال تيم لاصلاح القطع\nNajaf Optic-2 - Hauawi- Port 15\n07864594494\nدوامه لل 4",
-      "title": "Check",
-      "type": "FOC_Fiber Cut_Impacted_Arial",
-      "category": "Maintenace-EL",
-      "sites": "Tunnel21117(172.21.117.1), Najaf Optic-2",
-      "leader": "Dhirgham Suwadi al-Husaini, Muhammad Musa, Muhsin Ali Ajmi",
-      "start_date": "26-12-2026 12:54 PM",
-      "start_iso": "2026-12-26T12:54:22.930210+03:00",
-      "stage_changed_at": "2026-12-27T23:16:26.835159+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
+      "updated_at": "2026-12-29T02:18:34.363487+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -144,7 +76,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
+      "updated_at": "2026-12-29T02:18:34.363487+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -161,12 +93,12 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
+      "updated_at": "2026-12-29T02:18:34.363487+03:00"
     },
     {
       "id": "cfb1b4ea-6958-4656-bb74-288bba0cb75a",
       "code": "GT-1240870",
-      "stage": "Processing",
+      "stage": "Assigned",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
@@ -174,11 +106,11 @@
       "type": "FOC-Fiber Cut_not Impact",
       "category": "Maintenace-EL",
       "sites": "Najaf DC2",
-      "leader": "Ali Rasheed, Zayd Hamzah, Hasan Qasim, Muhsin Ali Ajmi",
+      "leader": "Ali Rasheed",
       "start_date": "04-11-2026 06:36 AM",
       "start_iso": "2026-11-04T06:36:52.738773+03:00",
-      "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-      "updated_at": "2026-12-28T16:05:21.271254+03:00"
+      "stage_changed_at": "2026-12-29T02:18:34.363487+03:00",
+      "updated_at": "2026-12-29T02:18:34.363487+03:00"
     }
   ]
 }
