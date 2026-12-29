@@ -75,7 +75,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nDNANJDC2-DisSw01 -RNANJF78-RpGwy01",
     "stage_changed_at": "2026-12-29T02:18:34.363487+03:00",
-    "last_seen_at": "2026-12-29T07:40:45.911624+03:00"
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
   },
   "c9237b0d-2b74-4566-91c2-fe36e1af92c8": {
     "stage": "Assigned",
@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-29T07:40:45.911624+03:00"
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-29T07:40:45.911624+03:00"
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1380,10 +1380,10 @@
     "last_seen_at": "2026-12-28T07:14:31.194599+03:00"
   },
   "7362664f-2f64-432a-b1ce-997b813cd7c3": {
-    "stage": "New",
+    "stage": "Processing",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAHYDRI-RpGwy01 | RNAHIDR2-RpGwy01 low power",
-    "stage_changed_at": "2026-12-27T18:56:45.382698+03:00",
-    "last_seen_at": "2026-12-29T07:40:45.911624+03:00"
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
   },
   "6db2f225-c371-4251-954e-0f4a832f51e3": {
     "stage": "Processing",
@@ -1398,10 +1398,10 @@
     "last_seen_at": "2026-12-28T07:14:31.194599+03:00"
   },
   "910fb0e0-cc6b-411f-8a20-720e15e42845": {
-    "stage": "New",
+    "stage": "Processing",
     "description": "Task Created by: Sayf Amir (sayamir) \nRNAADALA-RpGwy01 | RNARWAN2-RpGwy01",
-    "stage_changed_at": "2026-12-28T02:57:42.061378+03:00",
-    "last_seen_at": "2026-12-29T07:40:45.911624+03:00"
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
   },
   "8bb39955-5b94-4c4e-88ab-f26c8a1db672": {
     "stage": "New",
@@ -1444,5 +1444,53 @@
     "description": "Data Center Operation",
     "stage_changed_at": "2026-12-29T02:18:34.363487+03:00",
     "last_seen_at": "2026-12-29T02:18:34.363487+03:00"
+  },
+  "a962ffd9-5bcf-e20b-0b3a-484de7041fcf": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
+  },
+  "64d7f166-088e-c6fc-ccb8-2de1715e9a4b": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
+  },
+  "f6319551-f70a-6c21-eb88-acde8eb7dc27": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
+  },
+  "c64c546e-d78f-4a5b-bf0b-e73120957b03": {
+    "stage": "Processing",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNANJF78-RpGwy01 | RNANIDA2-RpGwy01 fiber cut",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
+  },
+  "79a5feef-0a6e-4776-b2a3-1c0aab936ae4": {
+    "stage": "Assigned",
+    "description": "Task Created by: Ali Saeed Dalfi (aldalfi) \nRNANIDA2-RpGwy01 | RNANIDA3-RpGwy01 low power",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
+  },
+  "7b6c84fb-62b2-4460-9b06-d912a04668b3": {
+    "stage": "New",
+    "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNANJF73-RpGwy01 | RNANIDA2-RpGwy01 Cut",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
+  },
+  "777bf2d4-720a-34ca-e400-ff1b577b7761": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
+  },
+  "40c04c67-aff0-5ce9-0303-91861b99c48f": {
+    "stage": "Processing",
+    "description": "survey",
+    "stage_changed_at": "2026-12-29T16:03:03.173163+03:00",
+    "last_seen_at": "2026-12-29T16:03:03.173163+03:00"
   }
 }
