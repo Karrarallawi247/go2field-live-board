@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-30T04:37:28.199386+03:00"
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-30T04:37:28.199386+03:00"
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1383,7 +1383,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAHYDRI-RpGwy01 | RNAHIDR2-RpGwy01 low power",
     "stage_changed_at": "2026-12-29T23:42:46.589194+03:00",
-    "last_seen_at": "2026-12-30T04:37:28.199386+03:00"
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
   },
   "6db2f225-c371-4251-954e-0f4a832f51e3": {
     "stage": "Processing",
@@ -1500,15 +1500,39 @@
     "last_seen_at": "2026-12-29T23:42:46.589194+03:00"
   },
   "01070fee-6806-43a3-88cd-fbd52011e594": {
-    "stage": "Assigned",
+    "stage": "Processing",
     "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNARWAN2-RpGwy01 Interface Hu1/0/3(100G-RNAADALA-RpGwy01-Hu1/0/8-LR): Link down",
-    "stage_changed_at": "2026-12-30T04:37:28.199386+03:00",
-    "last_seen_at": "2026-12-30T04:37:28.199386+03:00"
+    "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
   },
   "cab9c743-cf4e-a479-f599-fb4b64f79e9c": {
     "stage": "Processing",
     "description": "Inspection and Maintenance of Damaged Hulum Paths",
     "stage_changed_at": "2026-12-29T23:42:46.589194+03:00",
     "last_seen_at": "2026-12-29T23:42:46.589194+03:00"
+  },
+  "3d544f56-3b78-d71b-941d-389fc600a62b": {
+    "stage": "Processing",
+    "description": "0000",
+    "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+  },
+  "be7a4a21-65f2-9727-ff98-0350a64a64ba": {
+    "stage": "Processing",
+    "description": "0000",
+    "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+  },
+  "70451256-cd0b-27fa-377e-f8677701b5e4": {
+    "stage": "Processing",
+    "description": "Maintenance",
+    "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+  },
+  "f60790a4-4dd2-6602-6def-4513f0dfb8b6": {
+    "stage": "Processing",
+    "description": "Maintenance",
+    "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
+    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
   }
 }
