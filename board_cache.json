@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1383,7 +1383,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAHYDRI-RpGwy01 | RNAHIDR2-RpGwy01 low power",
     "stage_changed_at": "2026-12-29T23:42:46.589194+03:00",
-    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
   },
   "6db2f225-c371-4251-954e-0f4a832f51e3": {
     "stage": "Processing",
@@ -1503,7 +1503,7 @@
     "stage": "Processing",
     "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNARWAN2-RpGwy01 Interface Hu1/0/3(100G-RNAADALA-RpGwy01-Hu1/0/8-LR): Link down",
     "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
-    "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
   },
   "cab9c743-cf4e-a479-f599-fb4b64f79e9c": {
     "stage": "Processing",
@@ -1534,5 +1534,35 @@
     "description": "Maintenance",
     "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
     "last_seen_at": "2026-12-30T11:33:36.480481+03:00"
+  },
+  "e8a909fd-c83f-90da-6ebc-66add67a1e16": {
+    "stage": "Processing",
+    "description": "Survey and Maintenance Al-Sabah FDT's",
+    "stage_changed_at": "2026-12-30T19:27:08.927349+03:00",
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+  },
+  "68c0bfd7-03f4-7d80-d8d2-2ffcce3acd7d": {
+    "stage": "Processing",
+    "description": "Survey and Maintenance Al-Sabah FDT's",
+    "stage_changed_at": "2026-12-30T19:27:08.927349+03:00",
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+  },
+  "e6f81fff-07f4-4b8e-8cd1-e8a37b9459da": {
+    "stage": "Processing",
+    "description": "Task Created by: Huthaifa Muhammad Saeed al-Raheem (hmuhammads) \nيرجى ارسال تيم لتجييك المسار في اوفيس النجف\nXGigabitEthernet0/0/1 --Rawan-2[BT-NJ-10039] -------------------------------------------- CCR1036-SFP2",
+    "stage_changed_at": "2026-12-30T19:27:08.927349+03:00",
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+  },
+  "4c2d223c-f15d-4586-a3f4-3c085484bbc2": {
+    "stage": "Processing",
+    "description": "Task Created by: Muhammad Hussain (mhkareem) \nالفايبر داون ساحب من\nFiber-from بورت 44 بالهواوي 10.236.189.210 ربيتر الروان 2\nاذا امكن ارسال فريق لتجييك المسار متواجد من 8 الى 2 ظهرا \n07880004166",
+    "stage_changed_at": "2026-12-30T19:27:08.927349+03:00",
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+  },
+  "ccb23fd0-5503-4236-9c79-8d70b336994a": {
+    "stage": "Processing",
+    "description": "Task Created by: Mustafa Mahmud al-Nasrawi (mustmahmud) \nfiber cut \n RNAANSAR-RpGwy01 | RNAADALA-RpGwy01",
+    "stage_changed_at": "2026-12-30T19:27:08.927349+03:00",
+    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
   }
 }
