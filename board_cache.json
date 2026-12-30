@@ -351,7 +351,7 @@
     "stage": "New",
     "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNASHAM2-RpGwy01 | RNAMHNYA-RpGwy01 ...",
     "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+    "last_seen_at": "2026-12-31T01:15:59.974142+03:00"
   },
   "6d691012-6029-caf0-1639-a7c4a0052dca": {
     "stage": "Processing",
@@ -645,7 +645,7 @@
     "stage": "New",
     "description": "Task Created by: Muhannad Waleed (muhanwalee) \nRNAADALA-RpGwy01 | RNAMESAN-RpGwy01 Fiber Cut",
     "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+    "last_seen_at": "2026-12-31T01:15:59.974142+03:00"
   },
   "901669f4-e2eb-4b0f-a39c-350d6072bc6b": {
     "stage": "Processing",
@@ -1383,7 +1383,7 @@
     "stage": "Assigned",
     "description": "Task Created by: Manar Kamal al-Sudani (makamal) \nRNAHYDRI-RpGwy01 | RNAHIDR2-RpGwy01 low power",
     "stage_changed_at": "2026-12-29T23:42:46.589194+03:00",
-    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+    "last_seen_at": "2026-12-31T01:15:59.974142+03:00"
   },
   "6db2f225-c371-4251-954e-0f4a832f51e3": {
     "stage": "Processing",
@@ -1500,10 +1500,10 @@
     "last_seen_at": "2026-12-29T23:42:46.589194+03:00"
   },
   "01070fee-6806-43a3-88cd-fbd52011e594": {
-    "stage": "Processing",
+    "stage": "New",
     "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNARWAN2-RpGwy01 Interface Hu1/0/3(100G-RNAADALA-RpGwy01-Hu1/0/8-LR): Link down",
-    "stage_changed_at": "2026-12-30T11:33:36.480481+03:00",
-    "last_seen_at": "2026-12-30T19:27:08.927349+03:00"
+    "stage_changed_at": "2026-12-31T01:15:59.974142+03:00",
+    "last_seen_at": "2026-12-31T01:15:59.974142+03:00"
   },
   "cab9c743-cf4e-a479-f599-fb4b64f79e9c": {
     "stage": "Processing",
