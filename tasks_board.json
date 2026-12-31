@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T05:44:19.262405+03:00",
-  "generated_display": "31-12-2026 05:44:19 AM",
+  "generated_at": "2026-12-31T20:33:30.860545+03:00",
+  "generated_display": "31-12-2026 08:33:30 PM",
   "stages": [
     "New",
     "Assigned",
@@ -11,9 +11,111 @@
   ],
   "tasks": [
     {
+      "id": "7f75cb0d-9db7-f9a8-021c-6c1af57d9d98",
+      "code": "GT-1288230",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Survey and Maintenance Al-Sabah FDT's",
+      "title": "Survey & Maintenance ",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "FDT73-Kufa-SEH",
+      "leader": "Yusuf Sameer Al-Sahab, Zayd Hisham al-Timimi, Nazar Shalan Al-ruwaziq, Muntadhar Aziz al-Fatlawi",
+      "start_date": "31-12-2026 07:49 PM",
+      "start_iso": "2026-12-31T19:49:22.963000+03:00",
+      "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
+    },
+    {
+      "id": "fd057d10-88ab-4fbf-8f35-a6622f835c99",
+      "code": "GT-1288184",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Abid Allah Abid al-Majeed al-Rawi (abmajeed) \nمتابعة ارسال فني لربط المسار  بورت 3 بلهواوي   \n07816220201",
+      "title": "check",
+      "type": "FOC-Fiber Cut_not Impact",
+      "category": "Maintenace-EL",
+      "sites": "10.90.79.1@najaf649, Al-Ansar",
+      "leader": "No leader assigned",
+      "start_date": "31-12-2026 06:05 PM",
+      "start_iso": "2026-12-31T18:05:00.489986+03:00",
+      "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
+    },
+    {
+      "id": "0c6605ac-690b-42c4-b1e3-9bf17b2c6a6e",
+      "code": "GT-1288140",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Abid al-Rahman Khaldun al-Janabi (rkhaldun) \nRNAKUFA3-RpGwy01 | RNAADALA-RpGwy01",
+      "title": "Port Down",
+      "type": "FOC-Fiber Cut_not Impact",
+      "category": "Maintenace-EL",
+      "sites": "Al- Kufa3",
+      "leader": "Zayd Salim, Rasheed Hameed, Faiz Sabah, Sajjad Ahmad",
+      "start_date": "31-12-2026 04:53 PM",
+      "start_iso": "2026-12-31T16:53:39.216260+03:00",
+      "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
+    },
+    {
+      "id": "d5df3a9a-fb6c-90c5-01d1-0cc7c4645311",
+      "code": "GT-1288135",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Inspection and Maintenance of Damaged Hulum Paths",
+      "title": "Maintenance ",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Rasheed Hameed, Faiz Sabah",
+      "start_date": "31-12-2026 04:47 PM",
+      "start_iso": "2026-12-31T16:47:51.616000+03:00",
+      "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
+    },
+    {
+      "id": "39513b72-4dbc-e4cf-cf1d-c10b18565db3",
+      "code": "GT-1288117",
+      "stage": "Processing",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Inspection and Maintenance of Damaged Hulum Paths",
+      "title": "Maintenance ",
+      "type": "Duty",
+      "category": "Maintenance",
+      "sites": "Najaf DC2",
+      "leader": "Ali Abbas, Zayd Salim, Sajjad Ahmad",
+      "start_date": "31-12-2026 04:41 PM",
+      "start_iso": "2026-12-31T16:41:58.400000+03:00",
+      "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
+    },
+    {
+      "id": "7224c4d7-85fe-43c9-86c6-00c53254cfe3",
+      "code": "GT-1288012",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Ali Salah al-Musawi (asmahdi) \nRNAANSAR-RpGwy01 | RNAADALA-RpGwy01",
+      "title": " High error rate",
+      "type": "FOC-Path Issue_not Impacted",
+      "category": "Maintenace-EL",
+      "sites": "Al-Ansar",
+      "leader": "No leader assigned",
+      "start_date": "31-12-2026 12:29 PM",
+      "start_iso": "2026-12-31T12:29:34.599646+03:00",
+      "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
+    },
+    {
       "id": "01070fee-6806-43a3-88cd-fbd52011e594",
       "code": "GT-1286871",
-      "stage": "New",
+      "stage": "Processing",
       "board": "FOC Maintenance",
       "board_title": "FM FOC Maintenance",
       "description": "Task Created by: Ahmad Jasim al-Ubaydi (ahmajasim) \nRNARWAN2-RpGwy01 Interface Hu1/0/3(100G-RNAADALA-RpGwy01-Hu1/0/8-LR): Link down",
@@ -21,11 +123,11 @@
       "type": "FOC-Fiber Cut_not Impact",
       "category": "Maintenace-EL",
       "sites": "Rawan-2",
-      "leader": "No leader assigned",
+      "leader": "Dhirgham Suwadi al-Husaini, Muhammad Musa, Hasan Qasim",
       "start_date": "29-12-2026 10:40 PM",
       "start_iso": "2026-12-29T22:40:35.060889+03:00",
-      "stage_changed_at": "2026-12-31T01:15:59.974142+03:00",
-      "updated_at": "2026-12-31T05:44:19.262405+03:00"
+      "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
     },
     {
       "id": "7362664f-2f64-432a-b1ce-997b813cd7c3",
@@ -42,7 +144,7 @@
       "start_date": "27-12-2026 03:39 PM",
       "start_iso": "2026-12-27T15:39:47.416778+03:00",
       "stage_changed_at": "2026-12-29T23:42:46.589194+03:00",
-      "updated_at": "2026-12-31T05:44:19.262405+03:00"
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -59,7 +161,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2026-12-31T05:44:19.262405+03:00"
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -76,7 +178,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2026-12-31T05:44:19.262405+03:00"
+      "updated_at": "2026-12-31T20:33:30.860545+03:00"
     }
   ]
 }
