@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T06:18:10.129425+03:00",
-  "generated_display": "01-01-2027 06:18:10 AM",
+  "generated_at": "2027-01-01T14:15:38.313356+03:00",
+  "generated_display": "01-01-2027 02:15:38 PM",
   "stages": [
     "New",
     "Assigned",
@@ -10,6 +10,57 @@
     "Done"
   ],
   "tasks": [
+    {
+      "id": "5e9ab428-c1f2-d0bf-51f0-c63674af47ab",
+      "code": "GT-1288404",
+      "stage": "Processing",
+      "board": "Sabah",
+      "board_title": "GT-FTTH Fiber Maintenance (Sabah)",
+      "description": "Survey and maintenance",
+      "title": "Maintenance",
+      "type": "Splitter Issue",
+      "category": "Al-Sabah FTTH Maintenance",
+      "sites": "FAT24-FDT12-ADALA",
+      "leader": "Ali Mutashar al-Ammari, Zayd Sami Abu Omran, Ahmed Haydar al-Darraji",
+      "start_date": "01-01-2027 10:00 AM",
+      "start_iso": "2027-01-01T10:00:30.306000+03:00",
+      "stage_changed_at": "2027-01-01T14:15:38.313356+03:00",
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
+    },
+    {
+      "id": "f99bbe6e-34fe-4030-92b8-48ad485ca1f8",
+      "code": "GT-1288415",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Task Created by: Ammar Maan al-Hadi (amaan) \nBNANAJAF-BbL3s01 Interface Hu1/0/31(100G-RNAABAS2-RpGwy01-HundredGigE0/0/0/28-LR): Link down",
+      "title": "Down",
+      "type": "FOC-Fiber Cut_not Impact",
+      "category": "Maintenace-EL",
+      "sites": "Al-Abassiya-2",
+      "leader": "No leader assigned",
+      "start_date": "01-01-2027 10:35 AM",
+      "start_iso": "2027-01-01T10:35:05.196668+03:00",
+      "stage_changed_at": "2027-01-01T14:15:38.313356+03:00",
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
+    },
+    {
+      "id": "94886457-e3ef-4fe0-93dd-78e71dfe6b49",
+      "code": "GT-1288389",
+      "stage": "New",
+      "board": "FOC Maintenance",
+      "board_title": "FM FOC Maintenance",
+      "description": "Material Name : \nSerial Number : SP1807178533",
+      "title": "&#1575;&#1585;&#1580;&#1575;&#1593;",
+      "type": "Return Item",
+      "category": "Maintenace-EL",
+      "sites": "Rawan-2",
+      "leader": "No leader assigned",
+      "start_date": "01-01-2027 12:03 PM",
+      "start_iso": "2027-01-01T12:03:00+03:00",
+      "stage_changed_at": "2027-01-01T14:15:38.313356+03:00",
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
+    },
     {
       "id": "7319ba25-693b-4c5d-9a9d-952ffe45ab5c",
       "code": "GT-1288301",
@@ -25,7 +76,7 @@
       "start_date": "01-01-2027 12:13 AM",
       "start_iso": "2027-01-01T00:13:19.653742+03:00",
       "stage_changed_at": "2027-01-01T01:48:07.128403+03:00",
-      "updated_at": "2027-01-01T06:18:10.129425+03:00"
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
     },
     {
       "id": "fd057d10-88ab-4fbf-8f35-a6622f835c99",
@@ -42,7 +93,7 @@
       "start_date": "31-12-2026 06:05 PM",
       "start_iso": "2026-12-31T18:05:00.489986+03:00",
       "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
-      "updated_at": "2027-01-01T06:18:10.129425+03:00"
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
     },
     {
       "id": "7224c4d7-85fe-43c9-86c6-00c53254cfe3",
@@ -59,7 +110,7 @@
       "start_date": "31-12-2026 12:29 PM",
       "start_iso": "2026-12-31T12:29:34.599646+03:00",
       "stage_changed_at": "2026-12-31T20:33:30.860545+03:00",
-      "updated_at": "2027-01-01T06:18:10.129425+03:00"
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
     },
     {
       "id": "01070fee-6806-43a3-88cd-fbd52011e594",
@@ -76,7 +127,7 @@
       "start_date": "29-12-2026 10:40 PM",
       "start_iso": "2026-12-29T22:40:35.060889+03:00",
       "stage_changed_at": "2027-01-01T01:48:07.128403+03:00",
-      "updated_at": "2027-01-01T06:18:10.129425+03:00"
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
     },
     {
       "id": "7362664f-2f64-432a-b1ce-997b813cd7c3",
@@ -93,7 +144,7 @@
       "start_date": "27-12-2026 03:39 PM",
       "start_iso": "2026-12-27T15:39:47.416778+03:00",
       "stage_changed_at": "2026-12-29T23:42:46.589194+03:00",
-      "updated_at": "2027-01-01T06:18:10.129425+03:00"
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
     },
     {
       "id": "9f0c174a-eabc-4422-b704-348e95ca3290",
@@ -110,7 +161,7 @@
       "start_date": "16-12-2026 09:57 AM",
       "start_iso": "2026-12-16T09:57:40.578164+03:00",
       "stage_changed_at": "2026-12-16T20:04:39.593016+03:00",
-      "updated_at": "2027-01-01T06:18:10.129425+03:00"
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
     },
     {
       "id": "5f038ff2-23fb-4530-a324-fa81fb94c8fc",
@@ -127,7 +178,7 @@
       "start_date": "08-12-2026 11:30 PM",
       "start_iso": "2026-12-08T23:30:21.345521+03:00",
       "stage_changed_at": "2026-12-09T07:21:21.144592+03:00",
-      "updated_at": "2027-01-01T06:18:10.129425+03:00"
+      "updated_at": "2027-01-01T14:15:38.313356+03:00"
     }
   ]
 }
